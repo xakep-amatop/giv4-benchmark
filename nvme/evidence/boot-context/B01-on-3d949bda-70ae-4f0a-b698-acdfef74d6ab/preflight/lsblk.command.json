@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "lsblk",
+    "-b",
+    "-O",
+    "-J"
+  ],
+  "returncode": 0,
+  "error": null,
+  "elapsed_ns": 8248910
+}

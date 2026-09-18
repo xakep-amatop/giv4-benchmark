@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="515.2755905511812" height="220" preserveAspectRatio="xMinYMin meet" viewBox="0 0 515 220" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="515.2755905511812" height="220"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-220)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="3.0" y="185" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 9px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,370) scale(1,-1)">Single volume: IOPS (thousands)</text>
+			<g transform="">
+				<g transform="">
+					<g transform="">
+						<path d="M 44,35 L 238.637795,35 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 44,35 L 44,30 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 108.879265,35 L 108.879265,30 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 173.75853,35 L 173.75853,30 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 238.637795,35 L 238.637795,30 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,44,30)">
+							<text x="-4.45361328125" y="-7.000000000000001" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-14) scale(1,-1)">16</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,108.879265,30)">
+							<text x="-4.45361328125" y="-7.000000000000001" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-14) scale(1,-1)">32</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,173.75853,30)">
+							<text x="-4.45361328125" y="-7.000000000000001" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-14) scale(1,-1)">48</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,238.637795,30)">
+							<text x="-4.45361328125" y="-7.000000000000001" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-14) scale(1,-1)">64</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 44,35 L 44,160 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 44,35 L 39,35 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 44,76.666667 L 39,76.666667 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 44,118.333333 L 39,118.333333 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 44,160 L 39,160 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,39,35)">
+							<text x="-4.45361328125" y="-2.8000000000000007" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-5) scale(1,-1)">0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,39,76.666667)">
+							<text x="-8.9072265625" y="-2.8000000000000007" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-5) scale(1,-1)">30</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,39,118.333333)">
+							<text x="-8.9072265625" y="-2.8000000000000007" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-5) scale(1,-1)">60</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,39,160)">
+							<text x="-8.9072265625" y="-2.8000000000000007" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-5) scale(1,-1)">90</text>
+						</g>
+					</g>
+				</g>
+				<path d="M 44,76.666667 L 238.637795,76.666667 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.3;"/>
+				<path d="M 44,118.333333 L 238.637795,118.333333 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.3;"/>
+				<path d="M 44,160 L 238.637795,160 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.3;"/>
+				<g transform="">
+					<polyline points="44 73.64751, 108.8793 111.5352, 173.7585 146.2709, 238.6378 146.271" style="stroke: rgb(32%,42%,50%); stroke-linecap: round; stroke-width: 1.6; fill: None; fill-rule: evenodd;"/>
+					<circle cx="44.0" cy="73.64750905694444" r="2.5" style="stroke: rgb(32%,42%,50%); stroke-linecap: butt; stroke-width: 0.1; fill: rgb(32%,42%,50%); fill-rule: evenodd;"/>
+					<circle cx="108.87926509186353" cy="111.535161225" r="2.5" style="stroke: rgb(32%,42%,50%); stroke-linecap: butt; stroke-width: 0.1; fill: rgb(32%,42%,50%); fill-rule: evenodd;"/>
+					<circle cx="173.75853018372706" cy="146.27090960555554" r="2.5" style="stroke: rgb(32%,42%,50%); stroke-linecap: butt; stroke-width: 0.1; fill: rgb(32%,42%,50%); fill-rule: evenodd;"/>
+					<circle cx="238.63779527559058" cy="146.27104849444441" r="2.5" style="stroke: rgb(32%,42%,50%); stroke-linecap: butt; stroke-width: 0.1; fill: rgb(32%,42%,50%); fill-rule: evenodd;"/>
+					<polyline points="44 73.78947, 108.8793 111.8198, 173.7585 146.2709, 238.6378 146.271" style="stroke: rgb(0%,52%,45%); stroke-linecap: round; stroke-width: 1.6; fill: None; fill-rule: evenodd; stroke-dasharray: 4, 2;"/>
+					<circle cx="44.0" cy="73.78946814444444" r="3.5" style="stroke: rgb(0%,52%,45%); stroke-linecap: butt; stroke-width: 0.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+					<circle cx="108.87926509186353" cy="111.81975069305555" r="3.5" style="stroke: rgb(0%,52%,45%); stroke-linecap: butt; stroke-width: 0.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+					<circle cx="173.75853018372706" cy="146.27093275416667" r="3.5" style="stroke: rgb(0%,52%,45%); stroke-linecap: butt; stroke-width: 0.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+					<circle cx="238.63779527559058" cy="146.27102534583332" r="3.5" style="stroke: rgb(0%,52%,45%); stroke-linecap: butt; stroke-width: 0.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				</g>
+			</g>
+			<text x="90.58061638779529" y="9" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8px;fill: rgb(31%,38%,44%); stroke:none;" transform="translate(0,18) scale(1,-1)">Total queue depth</text>
+			<text x="260.6377952755906" y="185" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 9px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,370) scale(1,-1)">Four volumes: IOPS (thousands)</text>
+			<g transform="">
+				<g transform="">
+					<g transform="">
+						<path d="M 301.637795,35 L 496.275591,35 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 301.637795,35 L 301.637795,30 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 366.51706,35 L 366.51706,30 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 431.396325,35 L 431.396325,30 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 496.275591,35 L 496.275591,30 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,301.637795,30)">
+							<text x="-4.45361328125" y="-7.000000000000001" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-14) scale(1,-1)">16</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,366.51706,30)">
+							<text x="-4.45361328125" y="-7.000000000000001" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-14) scale(1,-1)">32</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,431.396325,30)">
+							<text x="-4.45361328125" y="-7.000000000000001" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-14) scale(1,-1)">48</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,496.275591,30)">
+							<text x="-4.45361328125" y="-7.000000000000001" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-14) scale(1,-1)">64</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 301.637795,35 L 301.637795,160 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 301.637795,35 L 296.637795,35 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 301.637795,76.666667 L 296.637795,76.666667 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 301.637795,118.333333 L 296.637795,118.333333 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 301.637795,160 L 296.637795,160 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,296.637795,35)">
+							<text x="-4.45361328125" y="-2.8000000000000007" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-5) scale(1,-1)">0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,296.637795,76.666667)">
+							<text x="-8.9072265625" y="-2.8000000000000007" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-5) scale(1,-1)">30</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,296.637795,118.333333)">
+							<text x="-8.9072265625" y="-2.8000000000000007" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-5) scale(1,-1)">60</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,296.637795,160)">
+							<text x="-8.9072265625" y="-2.8000000000000007" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-5) scale(1,-1)">90</text>
+						</g>
+					</g>
+				</g>
+				<path d="M 301.637795,76.666667 L 496.275591,76.666667 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.3;"/>
+				<path d="M 301.637795,118.333333 L 496.275591,118.333333 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.3;"/>
+				<path d="M 301.637795,160 L 496.275591,160 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.3;"/>
+				<g transform="">
+					<polyline points="301.6378 73.47723, 366.5171 110.9592, 431.3963 146.2648, 496.2756 146.2631" style="stroke: rgb(32%,42%,50%); stroke-linecap: round; stroke-width: 1.6; fill: None; fill-rule: evenodd;"/>
+					<circle cx="301.6377952755906" cy="73.47722880555555" r="2.5" style="stroke: rgb(32%,42%,50%); stroke-linecap: butt; stroke-width: 0.1; fill: rgb(32%,42%,50%); fill-rule: evenodd;"/>
+					<circle cx="366.5170603674541" cy="110.95920302777778" r="2.5" style="stroke: rgb(32%,42%,50%); stroke-linecap: butt; stroke-width: 0.1; fill: rgb(32%,42%,50%); fill-rule: evenodd;"/>
+					<circle cx="431.3963254593176" cy="146.26479770694442" r="2.5" style="stroke: rgb(32%,42%,50%); stroke-linecap: butt; stroke-width: 0.1; fill: rgb(32%,42%,50%); fill-rule: evenodd;"/>
+					<circle cx="496.27559055118115" cy="146.26313632361112" r="2.5" style="stroke: rgb(32%,42%,50%); stroke-linecap: butt; stroke-width: 0.1; fill: rgb(32%,42%,50%); fill-rule: evenodd;"/>
+					<polyline points="301.6378 73.61567, 366.5171 111.2812, 431.3963 146.2636, 496.2756 146.2632" style="stroke: rgb(0%,52%,45%); stroke-linecap: round; stroke-width: 1.6; fill: None; fill-rule: evenodd; stroke-dasharray: 4, 2;"/>
+					<circle cx="301.6377952755906" cy="73.61567256111111" r="3.5" style="stroke: rgb(0%,52%,45%); stroke-linecap: butt; stroke-width: 0.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+					<circle cx="366.5170603674541" cy="111.28118121666667" r="3.5" style="stroke: rgb(0%,52%,45%); stroke-linecap: butt; stroke-width: 0.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+					<circle cx="431.3963254593176" cy="146.26359238194442" r="3.5" style="stroke: rgb(0%,52%,45%); stroke-linecap: butt; stroke-width: 0.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+					<circle cx="496.27559055118115" cy="146.26315175555555" r="3.5" style="stroke: rgb(0%,52%,45%); stroke-linecap: butt; stroke-width: 0.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				</g>
+			</g>
+			<text x="348.21841166338584" y="9" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8px;fill: rgb(31%,38%,44%); stroke:none;" transform="translate(0,18) scale(1,-1)">Total queue depth</text>
+			<rect x="393.27559055118115" y="206" width="10.0" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,42%,50%); fill-rule: evenodd;"/>
+			<text x="408.27559055118115" y="207" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8px;fill: rgb(31%,38%,44%); stroke:none;" transform="translate(0,414) scale(1,-1)">OFF</text>
+			<rect x="453.27559055118115" y="206" width="10.0" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,52%,45%); fill-rule: evenodd;"/>
+			<text x="468.27559055118115" y="207" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8px;fill: rgb(31%,38%,44%); stroke:none;" transform="translate(0,414) scale(1,-1)">ON</text>
+		</g>
+	</g>
+</svg>

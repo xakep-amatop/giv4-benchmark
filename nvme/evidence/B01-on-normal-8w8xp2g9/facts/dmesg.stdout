@@ -1,0 +1,1747 @@
+[    0.000000]   node   0: [mem 0x0000001780000000-0x00000017bfffffff]
+[    0.000000]   node   0: [mem 0x0000001800000000-0x000000183fffffff]
+[    0.000000]   node   0: [mem 0x0000001880000000-0x00000018bfffffff]
+[    0.000000]   node   0: [mem 0x0000001da8000000-0x0000001dffffffff]
+[    0.000000]   node   0: [mem 0x0000001e40000000-0x0000001ebfffffff]
+[    0.000000]   node   0: [mem 0x0000001f00000000-0x0000001f3fffffff]
+[    0.000000]   node   0: [mem 0x0000001f80000000-0x0000001fffffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000008000000-0x0000001fffffffff]
+[    0.000000] On node 0, zone DMA: 21793 pages in unavailable ranges
+[    0.000000] On node 0, zone DMA: 2285 pages in unavailable ranges
+[    0.000000] On node 0, zone DMA: 8672 pages in unavailable ranges
+[    0.000000] percpu: Embedded 34 pages/cpu s102232 r8192 d28840 u139264
+[    0.000000] pcpu-alloc: s102232 r8192 d28840 u139264 alloc=34*4096
+[    0.000000] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 [0] 4 [0] 5 [0] 6 [0] 7 
+[    0.000000] Detected PIPT I-cache on CPU0
+[    0.000000] CPU features: detected: GICv3 CPU interface
+[    0.000000] CPU features: detected: Spectre-v4
+[    0.000000] CPU features: detected: Spectre-BHB
+[    0.000000] CPU features: kernel page table isolation forced ON by KASLR
+[    0.000000] CPU features: detected: Kernel page table isolation (KPTI)
+[    0.000000] CPU features: detected: SSBS not fully self-synchronizing
+[    0.000000] alternatives: applying boot alternatives
+[    0.000000] Kernel command line: root=PARTUUID=6860156a-17bb-492c-bd24-6420a30cd2cd rw rootfstype=ext4 rootwait console=hvc0 loglevel=3 ignore_loglevel clk_ignore_unused no_console_suspend initcall_blacklist=armv8_pmu_driver_init,serial8250_pci_init 8250_core.nr_uarts=0 8250.nr_uarts=0 iommu.passthrough=1
+[    0.000000] blacklisting initcall armv8_pmu_driver_init
+[    0.000000] blacklisting initcall serial8250_pci_init
+[    0.000000] random: crng init done
+[    0.000000] printk: log buffer data + meta data: 131072 + 557056 = 688128 bytes
+[    0.000000] Dentry cache hash table entries: 8388608 (order: 14, 67108864 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 4194304 (order: 13, 33554432 bytes, linear)
+[    0.000000] software IO TLB: area num 8.
+[    0.000000] software IO TLB: mapped [mem 0x0000000078000000-0x000000007c000000] (64MB)
+[    0.000000] Fallback order for Node 0: 0 
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 16777234
+[    0.000000] Policy zone: Normal
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=8, Nodes=1
+[    0.000000] ftrace: allocating 46498 entries in 184 pages
+[    0.000000] ftrace: allocated 184 pages with 4 groups
+[    0.000000] rcu: Hierarchical RCU implementation.
+[    0.000000] rcu: 	RCU restricting CPUs from NR_CPUS=512 to nr_cpu_ids=8.
+[    0.000000] 	Trampoline variant of Tasks RCU enabled.
+[    0.000000] 	Rude variant of Tasks RCU enabled.
+[    0.000000] 	Tracing variant of Tasks RCU enabled.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.000000] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=8
+[    0.000000] RCU Tasks: Setting shift to 3 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=8.
+[    0.000000] RCU Tasks Rude: Setting shift to 3 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=8.
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv3: 960 SPIs implemented
+[    0.000000] GICv3: 128 Extended SPIs implemented
+[    0.000000] Root IRQ handler: gic_handle_irq
+[    0.000000] GICv3: GICv3 features: 16 PPIs
+[    0.000000] GICv3: GICD_CTLR.DS=0, SCR_EL3.FIQ=0
+[    0.000000] GICv3: Enabling SGIs without active state
+[    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x000000b800140000
+[    0.000000] SRAT: PXM 0 -> ITS 1 -> Node 0
+[    0.000000] ITS [mem 0xbc00100000-0xbc0011ffff]
+[    0.000000] ITS@0x000000bc00100000: allocated 262144 Devices @200800000 (flat, esz 8, psz 64K, shr 1)
+[    0.000000] ITS@0x000000bc00100000: allocated 32768 Interrupt Collections @200240000 (flat, esz 2, psz 64K, shr 1)
+[    0.000000] ------------[ cut here ]------------
+[    0.000000] WARNING: drivers/irqchip/irq-gic-v3-its.c:2345 at its_init+0x768/0x838, CPU#0: swapper/0/0
+[    0.000000] Modules linked in:
+[    0.000000] CPU: 0 UID: 0 PID: 0 Comm: swapper/0 Not tainted 7.0.0-rc1+ #5 PREEMPTLAZY 
+[    0.000000] pstate: 600000c5 (nZCv daIF -PAN -UAO -TCO -DIT -SSBS BTYPE=--)
+[    0.000000] pc : its_init+0x768/0x838
+[    0.000000] lr : its_init+0x730/0x838
+[    0.000000] sp : ffffd092c3b13ab0
+[    0.000000] x29: ffffd092c3b13b10 x28: 0000000000000002 x27: ffff000200188600
+[    0.000000] x26: ffff000200036180 x25: ffffd092c3b23478 x24: ffffd092c3c6adb8
+[    0.000000] x23: ffffd092c3e6b000 x22: ffffd092c3426000 x21: ffffd092c32f9c88
+[    0.000000] x20: ffffd092c3e6bc20 x19: ffffd092c3b23478 x18: 00000000ffffffff
+[    0.000000] x17: 324020736e6f6974 x16: 63656c6c6f432074 x15: ffffd092c3b13500
+[    0.000000] x14: ffff0002000312bd x13: ffff0002000312bb x12: 0101010101010101
+[    0.000000] x11: 0000000000000000 x10: ffff001ff7fc28c0 x9 : ffffd092c2ec359c
+[    0.000000] x8 : ffff000200260000 x7 : 8282828282828282 x6 : fff0000000000000
+[    0.000000] x5 : ffffc1ffc0000000 x4 : ffffd092c3b25a00 x3 : ffffff1000000000
+[    0.000000] x2 : 000000000000ffff x1 : 0000000000010000 x0 : 00000000ffffffed
+[    0.000000] Call trace:
+[    0.000000]  its_init+0x768/0x838 (P)
+[    0.000000]  gic_init_bases+0x52c/0x710
+[    0.000000]  gic_acpi_init+0x154/0x340
+[    0.000000]  acpi_match_madt+0x54/0x88
+[    0.000000]  acpi_parse_entries_array+0x1ec/0x2d0
+[    0.000000]  acpi_table_parse_entries_array+0xac/0x168
+[    0.000000]  acpi_table_parse_madt+0x68/0xa0
+[    0.000000]  __acpi_probe_device_table+0xd8/0x128
+[    0.000000]  irqchip_init+0x3c/0x50
+[    0.000000]  init_IRQ+0xa8/0xc8
+[    0.000000]  start_kernel+0x414/0x8b0
+[    0.000000]  __primary_switched+0x88/0x98
+[    0.000000] ---[ end trace 0000000000000000 ]---
+[    0.000000] GICv3: using LPI property table @0x0000000200250000
+[    0.000000] GICv3: CPU0: using allocated LPI pending table @0x0000000200260000
+[    0.000000] ------------[ cut here ]------------
+[    0.000000] WARNING: drivers/irqchip/irq-gic-v3-its.c:5467 at its_cpu_memreserve_lpi+0x114/0x148, CPU#0: swapper/0/0
+[    0.000000] Modules linked in:
+[    0.000000] CPU: 0 UID: 0 PID: 0 Comm: swapper/0 Tainted: G        W           7.0.0-rc1+ #5 PREEMPTLAZY 
+[    0.000000] Tainted: [W]=WARN
+[    0.000000] pstate: 600000c5 (nZCv daIF -PAN -UAO -TCO -DIT -SSBS BTYPE=--)
+[    0.000000] pc : its_cpu_memreserve_lpi+0x114/0x148
+[    0.000000] lr : its_cpu_memreserve_lpi+0x110/0x148
+[    0.000000] sp : ffffd092c3b139b0
+[    0.000000] x29: ffffd092c3b139b0 x28: ffffd092c3b200e0 x27: ffff2f8d3482a000
+[    0.000000] x26: 0000000000000000 x25: ffffd092c28a43f0 x24: ffff001ff7e8f148
+[    0.000000] x23: 00000000000000ed x22: 0000000000000000 x21: 00000000000000c1
+[    0.000000] x20: 0000000000000000 x19: ffffd092c3e6b000 x18: 0000000000000010
+[    0.000000] x17: 3030363230303230 x16: 3030303030307830 x15: 4020656c62617420
+[    0.000000] x14: ffffffffffffffff x13: 0000000000000008 x12: 0101010101010101
+[    0.000000] x11: 7f7f7f7f7f7f7f7f x10: ffffd092c3bbcd30 x9 : ffffd092c2ec359c
+[    0.000000] x8 : 0000000000000001 x7 : 0000000000017fe8 x6 : 00000000ffffffff
+[    0.000000] x5 : ffffc1ffc0000000 x4 : 0000000000000010 x3 : 000000000000ffff
+[    0.000000] x2 : 0000000000010000 x1 : 0000000000010000 x0 : 00000000ffffffed
+[    0.000000] Call trace:
+[    0.000000]  its_cpu_memreserve_lpi+0x114/0x148 (P)
+[    0.000000]  cpuhp_invoke_callback+0x150/0x818
+[    0.000000]  cpuhp_issue_call+0x1d0/0x1e8
+[    0.000000]  __cpuhp_setup_state_cpuslocked+0x120/0x2d8
+[    0.000000]  __cpuhp_setup_state+0x58/0x88
+[    0.000000]  its_lpi_memreserve_init+0x78/0xa8
+[    0.000000]  gic_init_bases+0x534/0x710
+[    0.000000]  gic_acpi_init+0x154/0x340
+[    0.000000]  acpi_match_madt+0x54/0x88
+[    0.000000]  acpi_parse_entries_array+0x1ec/0x2d0
+[    0.000000]  acpi_table_parse_entries_array+0xac/0x168
+[    0.000000]  acpi_table_parse_madt+0x68/0xa0
+[    0.000000]  __acpi_probe_device_table+0xd8/0x128
+[    0.000000]  irqchip_init+0x3c/0x50
+[    0.000000]  init_IRQ+0xa8/0xc8
+[    0.000000]  start_kernel+0x414/0x8b0
+[    0.000000]  __primary_switched+0x88/0x98
+[    0.000000] ---[ end trace 0000000000000000 ]---
+[    0.000000] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.000000] arch_timer: cp15 timer running at 1050.00MHz (virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0x1fffffffffffffff max_cycles: 0xf2298382b6, max_idle_ns: 440795208269 ns
+[    0.000000] sched_clock: 61 bits at 1050MHz, resolution 0ns, wraps every 2199023255551ns
+[    0.000262] Console: colour dummy device 80x25
+[    0.000267] printk: legacy console [hvc0] enabled
+[    0.001136] ACPI: Core revision 20251212
+[    0.001174] Calibrating delay loop (skipped), value calculated using timer frequency.. 2100.00 BogoMIPS (lpj=4200000)
+[    0.001182] pid_max: default: 32768 minimum: 301
+[    0.001273] landlock: Up and running.
+[    0.001277] Yama: becoming mindful.
+[    0.001356] AppArmor: AppArmor initialized
+[    0.001387] TOMOYO Linux initialized
+[    0.001589] LSM support for eBPF active
+[    0.001682] Mount-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    0.001707] Mountpoint-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    0.001778] VFS: Finished mounting rootfs on nullfs
+[    0.002294] xen:grant_table: Grant tables using version 1 layout
+[    0.002306] Grant table initialized
+[    0.002317] xen:events: Using FIFO-based ABI
+[    0.002327] Xen: initializing cpu0
+[    0.002367] rcu: Hierarchical SRCU implementation.
+[    0.002372] rcu: 	Max phase no-delay instances is 1000.
+[    0.002405] Timer migration: 1 hierarchy levels; 8 children per group; 1 crossnode level
+[    0.002576] xen:unpopulated: Cannot initialize target resource
+[    0.002586] EFI runtime services access via paravirt.
+[    0.002643] smp: Bringing up secondary CPUs ...
+[    0.002759] Detected PIPT I-cache on CPU1
+[    0.002778] GICv3: CPU1: found redistributor 1 region 0:0x000000b800160000
+[    0.002806] GICv3: CPU1: using allocated LPI pending table @0x0000000200270000
+[    0.002823] Xen: initializing cpu1
+[    0.002842] CPU1: Booted secondary processor 0x0000000001 [0x411fd401]
+[    0.002900] ------------[ cut here ]------------
+[    0.002924] WARNING: drivers/irqchip/irq-gic-v3-its.c:5467 at its_cpu_memreserve_lpi+0x114/0x148, CPU#1: cpuhp/1/20
+[    0.002935] Modules linked in:
+[    0.002940] CPU: 1 UID: 0 PID: 20 Comm: cpuhp/1 Tainted: G        W           7.0.0-rc1+ #5 PREEMPTLAZY 
+[    0.002948] Tainted: [W]=WARN
+[    0.002951] pstate: 60000005 (nZCv daif -PAN -UAO -TCO -DIT -SSBS BTYPE=--)
+[    0.002957] pc : its_cpu_memreserve_lpi+0x114/0x148
+[    0.002962] lr : its_cpu_memreserve_lpi+0x110/0x148
+[    0.002968] sp : ffff8000802cbd80
+[    0.002971] x29: ffff8000802cbd80 x28: 0000000000000000 x27: ffff2f8d3484c000
+[    0.002978] x26: 0000000000000000 x25: ffffd092c28a43f0 x24: ffff001ff7eb1148
+[    0.002985] x23: 00000000000000ed x22: ffff001ff7eb1170 x21: 00000000000000c1
+[    0.002992] x20: 0000000000000000 x19: ffffd092c3e6b000 x18: ffff8000802cbc70
+[    0.002999] x17: 3030373230303230 x16: 0000000000000018 x15: 0000000000000040
+[    0.003006] x14: ffffd092c3b41900 x13: 0000000000000228 x12: 0000000000000000
+[    0.003012] x11: 1fffe000400440e1 x10: ffff0002003c9530 x9 : ffffd092c28a4500
+[    0.003019] x8 : ffff00020003f970 x7 : 0000000000000000 x6 : 00000000ffffffff
+[    0.003026] x5 : ffffc1ffc0000000 x4 : 0000000000000010 x3 : 000000000000ffff
+[    0.003033] x2 : 0000000000010000 x1 : 0000000000010000 x0 : 00000000ffffffed
+[    0.003040] Call trace:
+[    0.003042]  its_cpu_memreserve_lpi+0x114/0x148 (P)
+[    0.003048]  cpuhp_invoke_callback+0x150/0x818
+[    0.003054]  cpuhp_thread_fun+0xb8/0x1a8
+[    0.003058]  smpboot_thread_fn+0x1a8/0x2c8
+[    0.003063]  kthread+0x138/0x150
+[    0.003068]  ret_from_fork+0x10/0x20
+[    0.003072] ---[ end trace 0000000000000000 ]---
+[    0.003185] Detected PIPT I-cache on CPU2
+[    0.003203] GICv3: CPU2: found redistributor 2 region 1:0x000000b800180000
+[    0.003231] GICv3: CPU2: using allocated LPI pending table @0x0000000200280000
+[    0.003248] Xen: initializing cpu2
+[    0.003267] CPU2: Booted secondary processor 0x0000000002 [0x411fd401]
+[    0.003311] ------------[ cut here ]------------
+[    0.003336] WARNING: drivers/irqchip/irq-gic-v3-its.c:5467 at its_cpu_memreserve_lpi+0x114/0x148, CPU#2: cpuhp/2/25
+[    0.003347] Modules linked in:
+[    0.003352] CPU: 2 UID: 0 PID: 25 Comm: cpuhp/2 Tainted: G        W           7.0.0-rc1+ #5 PREEMPTLAZY 
+[    0.003360] Tainted: [W]=WARN
+[    0.003363] pstate: 60000005 (nZCv daif -PAN -UAO -TCO -DIT -SSBS BTYPE=--)
+[    0.003368] pc : its_cpu_memreserve_lpi+0x114/0x148
+[    0.003374] lr : its_cpu_memreserve_lpi+0x110/0x148
+[    0.003379] sp : ffff8000802f3d80
+[    0.003383] x29: ffff8000802f3d80 x28: 0000000000000000 x27: ffff2f8d3486e000
+[    0.003390] x26: 0000000000000000 x25: ffffd092c28a43f0 x24: ffff001ff7ed3148
+[    0.003397] x23: 00000000000000ed x22: ffff001ff7ed3170 x21: 00000000000000c1
+[    0.003404] x20: 0000000000000000 x19: ffffd092c3e6b000 x18: ffff8000802f3c70
+[    0.003411] x17: 3030383230303230 x16: 0000000000000018 x15: 0000000000000040
+[    0.003418] x14: ffffd092c3b41900 x13: 0000000000000228 x12: 0000000000000000
+[    0.003425] x11: 1fffe000400440e1 x10: ffff0002003c9530 x9 : ffffd092c28a4500
+[    0.003431] x8 : ffff00020003fab0 x7 : 0000000000000000 x6 : 00000000ffffffff
+[    0.003438] x5 : ffffc1ffc0000000 x4 : 0000000000000010 x3 : 000000000000ffff
+[    0.003445] x2 : 0000000000010000 x1 : 0000000000010000 x0 : 00000000ffffffed
+[    0.003452] Call trace:
+[    0.003455]  its_cpu_memreserve_lpi+0x114/0x148 (P)
+[    0.003461]  cpuhp_invoke_callback+0x150/0x818
+[    0.003466]  cpuhp_thread_fun+0xb8/0x1a8
+[    0.003470]  smpboot_thread_fn+0x1a8/0x2c8
+[    0.003475]  kthread+0x138/0x150
+[    0.003479]  ret_from_fork+0x10/0x20
+[    0.003484] ---[ end trace 0000000000000000 ]---
+[    0.003590] Detected PIPT I-cache on CPU3
+[    0.003609] GICv3: CPU3: found redistributor 3 region 1:0x000000b8001a0000
+[    0.003637] GICv3: CPU3: using allocated LPI pending table @0x0000000200290000
+[    0.003654] Xen: initializing cpu3
+[    0.003672] CPU3: Booted secondary processor 0x0000000003 [0x411fd401]
+[    0.003720] ------------[ cut here ]------------
+[    0.003744] WARNING: drivers/irqchip/irq-gic-v3-its.c:5467 at its_cpu_memreserve_lpi+0x114/0x148, CPU#3: cpuhp/3/30
+[    0.003756] Modules linked in:
+[    0.003760] CPU: 3 UID: 0 PID: 30 Comm: cpuhp/3 Tainted: G        W           7.0.0-rc1+ #5 PREEMPTLAZY 
+[    0.003768] Tainted: [W]=WARN
+[    0.003771] pstate: 60000005 (nZCv daif -PAN -UAO -TCO -DIT -SSBS BTYPE=--)
+[    0.003777] pc : its_cpu_memreserve_lpi+0x114/0x148
+[    0.003783] lr : its_cpu_memreserve_lpi+0x110/0x148
+[    0.003788] sp : ffff80008031bd80
+[    0.003791] x29: ffff80008031bd80 x28: 0000000000000000 x27: ffff2f8d34890000
+[    0.003799] x26: 0000000000000000 x25: ffffd092c28a43f0 x24: ffff001ff7ef5148
+[    0.003806] x23: 00000000000000ed x22: ffff001ff7ef5170 x21: 00000000000000c1
+[    0.003813] x20: 0000000000000000 x19: ffffd092c3e6b000 x18: 0000000000000014
+[    0.003819] x17: 00000000412c7972 x16: 000000001db45053 x15: 000000003526995b
+[    0.003826] x14: 000000003fcbfc30 x13: 00000000c06ff508 x12: 00000000392d44f7
+[    0.003833] x11: 00000000ca5de879 x10: ffff0002003c9530 x9 : ffffd092c28a4500
+[    0.003840] x8 : ffff000200d30a18 x7 : 0000000000000000 x6 : 00000000ffffffff
+[    0.003847] x5 : ffffc1ffc0000000 x4 : 0000000000000010 x3 : 000000000000ffff
+[    0.003854] x2 : 0000000000010000 x1 : 0000000000010000 x0 : 00000000ffffffed
+[    0.003861] Call trace:
+[    0.003863]  its_cpu_memreserve_lpi+0x114/0x148 (P)
+[    0.003869]  cpuhp_invoke_callback+0x150/0x818
+[    0.003875]  cpuhp_thread_fun+0xb8/0x1a8
+[    0.003879]  smpboot_thread_fn+0x1a8/0x2c8
+[    0.003884]  kthread+0x138/0x150
+[    0.003888]  ret_from_fork+0x10/0x20
+[    0.003893] ---[ end trace 0000000000000000 ]---
+[    0.003997] Detected PIPT I-cache on CPU4
+[    0.004018] GICv3: CPU4: found redistributor 4 region 2:0x000000b8001c0000
+[    0.004046] GICv3: CPU4: using allocated LPI pending table @0x00000002002a0000
+[    0.004063] Xen: initializing cpu4
+[    0.004082] CPU4: Booted secondary processor 0x0000000004 [0x411fd401]
+[    0.004141] ------------[ cut here ]------------
+[    0.004166] WARNING: drivers/irqchip/irq-gic-v3-its.c:5467 at its_cpu_memreserve_lpi+0x114/0x148, CPU#4: cpuhp/4/35
+[    0.004177] Modules linked in:
+[    0.004182] CPU: 4 UID: 0 PID: 35 Comm: cpuhp/4 Tainted: G        W           7.0.0-rc1+ #5 PREEMPTLAZY 
+[    0.004190] Tainted: [W]=WARN
+[    0.004193] pstate: 60000005 (nZCv daif -PAN -UAO -TCO -DIT -SSBS BTYPE=--)
+[    0.004199] pc : its_cpu_memreserve_lpi+0x114/0x148
+[    0.004205] lr : its_cpu_memreserve_lpi+0x110/0x148
+[    0.004210] sp : ffff800080343d80
+[    0.004213] x29: ffff800080343d80 x28: 0000000000000000 x27: ffff2f8d348b2000
+[    0.004221] x26: 0000000000000000 x25: ffffd092c28a43f0 x24: ffff001ff7f17148
+[    0.004228] x23: 00000000000000ed x22: ffff001ff7f17170 x21: 00000000000000c1
+[    0.004235] x20: 0000000000000000 x19: ffffd092c3e6b000 x18: ffff800080343c70
+[    0.004242] x17: 3030613230303230 x16: 0000000000000018 x15: 0000000000000040
+[    0.004249] x14: ffffd092c3b41900 x13: 0000000000000228 x12: 0000000000000000
+[    0.004256] x11: 1fffe000400440e1 x10: ffff0002003c9530 x9 : ffffd092c28a4500
+[    0.004263] x8 : ffff000200d30138 x7 : 0000000000000000 x6 : 00000000ffffffff
+[    0.004270] x5 : ffffc1ffc0000000 x4 : 0000000000000010 x3 : 000000000000ffff
+[    0.004276] x2 : 0000000000010000 x1 : 0000000000010000 x0 : 00000000ffffffed
+[    0.004284] Call trace:
+[    0.004286]  its_cpu_memreserve_lpi+0x114/0x148 (P)
+[    0.004292]  cpuhp_invoke_callback+0x150/0x818
+[    0.004298]  cpuhp_thread_fun+0xb8/0x1a8
+[    0.004302]  smpboot_thread_fn+0x1a8/0x2c8
+[    0.004307]  kthread+0x138/0x150
+[    0.004311]  ret_from_fork+0x10/0x20
+[    0.004316] ---[ end trace 0000000000000000 ]---
+[    0.004424] Detected PIPT I-cache on CPU5
+[    0.004446] GICv3: CPU5: found redistributor 5 region 2:0x000000b8001e0000
+[    0.004475] GICv3: CPU5: using allocated LPI pending table @0x00000002002b0000
+[    0.004492] Xen: initializing cpu5
+[    0.004511] CPU5: Booted secondary processor 0x0000000005 [0x411fd401]
+[    0.004556] ------------[ cut here ]------------
+[    0.004580] WARNING: drivers/irqchip/irq-gic-v3-its.c:5467 at its_cpu_memreserve_lpi+0x114/0x148, CPU#5: cpuhp/5/40
+[    0.004592] Modules linked in:
+[    0.004596] CPU: 5 UID: 0 PID: 40 Comm: cpuhp/5 Tainted: G        W           7.0.0-rc1+ #5 PREEMPTLAZY 
+[    0.004604] Tainted: [W]=WARN
+[    0.004607] pstate: 60000005 (nZCv daif -PAN -UAO -TCO -DIT -SSBS BTYPE=--)
+[    0.004613] pc : its_cpu_memreserve_lpi+0x114/0x148
+[    0.004618] lr : its_cpu_memreserve_lpi+0x110/0x148
+[    0.004624] sp : ffff80008036bd80
+[    0.004627] x29: ffff80008036bd80 x28: 0000000000000000 x27: ffff2f8d348d4000
+[    0.004634] x26: 0000000000000000 x25: ffffd092c28a43f0 x24: ffff001ff7f39148
+[    0.004641] x23: 00000000000000ed x22: ffff001ff7f39170 x21: 00000000000000c1
+[    0.004648] x20: 0000000000000000 x19: ffffd092c3e6b000 x18: ffff80008036bc70
+[    0.004655] x17: 3030623230303230 x16: 0000000000000018 x15: 0000000000000040
+[    0.004662] x14: ffffd092c3b41900 x13: 0000000000000228 x12: 0000000000000000
+[    0.004669] x11: 1fffe000400440e1 x10: ffff0002003c9530 x9 : ffffd092c28a4500
+[    0.004676] x8 : ffff000200d30db8 x7 : 0000000000000000 x6 : 00000000ffffffff
+[    0.004683] x5 : ffffc1ffc0000000 x4 : 0000000000000010 x3 : 000000000000ffff
+[    0.004689] x2 : 0000000000010000 x1 : 0000000000010000 x0 : 00000000ffffffed
+[    0.004697] Call trace:
+[    0.004699]  its_cpu_memreserve_lpi+0x114/0x148 (P)
+[    0.004705]  cpuhp_invoke_callback+0x150/0x818
+[    0.004711]  cpuhp_thread_fun+0xb8/0x1a8
+[    0.004715]  smpboot_thread_fn+0x1a8/0x2c8
+[    0.004719]  kthread+0x138/0x150
+[    0.004724]  ret_from_fork+0x10/0x20
+[    0.004728] ---[ end trace 0000000000000000 ]---
+[    0.004838] Detected PIPT I-cache on CPU6
+[    0.004863] GICv3: CPU6: found redistributor 6 region 3:0x000000b800200000
+[    0.004894] GICv3: CPU6: using allocated LPI pending table @0x00000002002c0000
+[    0.004911] Xen: initializing cpu6
+[    0.004931] CPU6: Booted secondary processor 0x0000000006 [0x411fd401]
+[    0.004975] ------------[ cut here ]------------
+[    0.004999] WARNING: drivers/irqchip/irq-gic-v3-its.c:5467 at its_cpu_memreserve_lpi+0x114/0x148, CPU#6: cpuhp/6/45
+[    0.005010] Modules linked in:
+[    0.005015] CPU: 6 UID: 0 PID: 45 Comm: cpuhp/6 Tainted: G        W           7.0.0-rc1+ #5 PREEMPTLAZY 
+[    0.005023] Tainted: [W]=WARN
+[    0.005026] pstate: 60000005 (nZCv daif -PAN -UAO -TCO -DIT -SSBS BTYPE=--)
+[    0.005031] pc : its_cpu_memreserve_lpi+0x114/0x148
+[    0.005037] lr : its_cpu_memreserve_lpi+0x110/0x148
+[    0.005042] sp : ffff800080393d80
+[    0.005046] x29: ffff800080393d80 x28: 0000000000000000 x27: ffff2f8d348f6000
+[    0.005053] x26: 0000000000000000 x25: ffffd092c28a43f0 x24: ffff001ff7f5b148
+[    0.005060] x23: 00000000000000ed x22: ffff001ff7f5b170 x21: 00000000000000c1
+[    0.005067] x20: 0000000000000000 x19: ffffd092c3e6b000 x18: ffff800080393c70
+[    0.005074] x17: 3030633230303230 x16: 0000000000000018 x15: 0000000000000040
+[    0.005080] x14: ffffd092c3b41900 x13: 0000000000000228 x12: 0000000000000000
+[    0.005087] x11: 1fffe000400440e1 x10: ffff0002003c9530 x9 : ffffd092c28a4500
+[    0.005094] x8 : ffff000200d30f88 x7 : 0000000000000000 x6 : 00000000ffffffff
+[    0.005101] x5 : ffffc1ffc0000000 x4 : 0000000000000010 x3 : 000000000000ffff
+[    0.005108] x2 : 0000000000010000 x1 : 0000000000010000 x0 : 00000000ffffffed
+[    0.005115] Call trace:
+[    0.005118]  its_cpu_memreserve_lpi+0x114/0x148 (P)
+[    0.005124]  cpuhp_invoke_callback+0x150/0x818
+[    0.005129]  cpuhp_thread_fun+0xb8/0x1a8
+[    0.005134]  smpboot_thread_fn+0x1a8/0x2c8
+[    0.005138]  kthread+0x138/0x150
+[    0.005143]  ret_from_fork+0x10/0x20
+[    0.005148] ---[ end trace 0000000000000000 ]---
+[    0.005255] Detected PIPT I-cache on CPU7
+[    0.005281] GICv3: CPU7: found redistributor 7 region 3:0x000000b800220000
+[    0.005309] GICv3: CPU7: using allocated LPI pending table @0x00000002002d0000
+[    0.005326] Xen: initializing cpu7
+[    0.005345] CPU7: Booted secondary processor 0x0000000007 [0x411fd401]
+[    0.005390] ------------[ cut here ]------------
+[    0.005414] WARNING: drivers/irqchip/irq-gic-v3-its.c:5467 at its_cpu_memreserve_lpi+0x114/0x148, CPU#7: cpuhp/7/50
+[    0.005425] Modules linked in:
+[    0.005430] CPU: 7 UID: 0 PID: 50 Comm: cpuhp/7 Tainted: G        W           7.0.0-rc1+ #5 PREEMPTLAZY 
+[    0.005438] Tainted: [W]=WARN
+[    0.005441] pstate: 60000005 (nZCv daif -PAN -UAO -TCO -DIT -SSBS BTYPE=--)
+[    0.005447] pc : its_cpu_memreserve_lpi+0x114/0x148
+[    0.005452] lr : its_cpu_memreserve_lpi+0x110/0x148
+[    0.005458] sp : ffff8000803bbd80
+[    0.005461] x29: ffff8000803bbd80 x28: 0000000000000000 x27: ffff2f8d34918000
+[    0.005468] x26: 0000000000000000 x25: ffffd092c28a43f0 x24: ffff001ff7f7d148
+[    0.005475] x23: 00000000000000ed x22: ffff001ff7f7d170 x21: 00000000000000c1
+[    0.005482] x20: 0000000000000000 x19: ffffd092c3e6b000 x18: ffff8000803bbc70
+[    0.005489] x17: 3030643230303230 x16: 0000000000000018 x15: 0000000000000040
+[    0.005496] x14: ffffd092c3b41900 x13: 0000000000000228 x12: 0000000000000000
+[    0.005503] x11: 1fffe000400440e1 x10: ffff0002003c9530 x9 : ffffd092c28a4500
+[    0.005510] x8 : ffff000200d301c0 x7 : 0000000000000000 x6 : 00000000ffffffff
+[    0.005516] x5 : ffffc1ffc0000000 x4 : 0000000000000010 x3 : 000000000000ffff
+[    0.005523] x2 : 0000000000010000 x1 : 0000000000010000 x0 : 00000000ffffffed
+[    0.005530] Call trace:
+[    0.005533]  its_cpu_memreserve_lpi+0x114/0x148 (P)
+[    0.005539]  cpuhp_invoke_callback+0x150/0x818
+[    0.005544]  cpuhp_thread_fun+0xb8/0x1a8
+[    0.005549]  smpboot_thread_fn+0x1a8/0x2c8
+[    0.005553]  kthread+0x138/0x150
+[    0.005558]  ret_from_fork+0x10/0x20
+[    0.005562] ---[ end trace 0000000000000000 ]---
+[    0.005577] smp: Brought up 1 node, 8 CPUs
+[    0.005584] SMP: Total of 8 processors activated.
+[    0.005588] CPU: All CPU(s) started at EL1
+[    0.005593] CPU features: detected: 32-bit EL0 Support
+[    0.005597] CPU features: detected: Instruction cache invalidation not required for I/D coherence
+[    0.005603] CPU features: detected: Data cache clean to the PoU not required for I/D coherence
+[    0.005609] CPU features: detected: Common not Private translations
+[    0.005613] CPU features: detected: CRC32 instructions
+[    0.005617] CPU features: detected: Data cache clean to Point of Deep Persistence
+[    0.005622] CPU features: detected: Data cache clean to Point of Persistence
+[    0.005627] CPU features: detected: Data independent timing control (DIT)
+[    0.005631] CPU features: detected: Enhanced Virtualization Traps
+[    0.005637] CPU features: detected: RCpc load-acquire (LDAPR)
+[    0.005641] CPU features: detected: LSE atomic instructions
+[    0.005645] CPU features: detected: Privileged Access Never
+[    0.005649] CPU features: detected: Random Number Generator
+[    0.005652] CPU features: detected: Stage-2 Force Write-Back
+[    0.005657] CPU features: detected: XNX
+[    0.005660] CPU features: detected: Speculative Store Bypassing Safe (SSBS)
+[    0.005719] alternatives: applying system-wide alternatives
+[    0.007082] CPU features: detected: Hardware dirty bit management on CPU0-7
+[    0.076416] node 0 deferred pages initialised in 72ms
+[    0.076470] Memory: 65651876K/67108936K available (15232K kernel code, 2794K rwdata, 5972K rodata, 6336K init, 854K bss, 1379548K reserved, 65536K cma-reserved)
+[    0.076687] devtmpfs: initialized
+[    0.081517] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.081532] posixtimers hash table entries: 4096 (order: 4, 65536 bytes, linear)
+[    0.081545] futex hash table entries: 2048 (131072 bytes on 1 NUMA nodes, total 128 KiB, linear).
+[    0.081673] 2G module region forced by RANDOMIZE_MODULE_REGION_FULL
+[    0.081679] 0 pages in range for non-PLT usage
+[    0.081680] 516432 pages in range for PLT usage
+[    0.081857] DMI not present or invalid.
+[    0.082593] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.083008] DMA: preallocated 4096 KiB GFP_KERNEL pool for atomic allocations
+[    0.083166] DMA: preallocated 4096 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    0.083183] audit: initializing netlink subsys (disabled)
+[    0.083230] audit: type=2000 audit(0.000:1): state=initialized audit_enabled=0 res=1
+[    0.083406] thermal_sys: Registered thermal governor 'fair_share'
+[    0.083408] thermal_sys: Registered thermal governor 'bang_bang'
+[    0.083413] thermal_sys: Registered thermal governor 'step_wise'
+[    0.083418] thermal_sys: Registered thermal governor 'user_space'
+[    0.083464] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.083622] ASID allocator initialised with 32768 entries
+[    0.083662] acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+[    0.083683] Serial: AMBA PL011 UART driver
+[    0.084035] HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+[    0.084040] HugeTLB: 0 KiB vmemmap can be freed for a 1.00 GiB page
+[    0.084045] HugeTLB: registered 32.0 MiB page size, pre-allocated 0 pages
+[    0.084049] HugeTLB: 0 KiB vmemmap can be freed for a 32.0 MiB page
+[    0.084054] HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+[    0.084058] HugeTLB: 0 KiB vmemmap can be freed for a 2.00 MiB page
+[    0.084062] HugeTLB: registered 64.0 KiB page size, pre-allocated 0 pages
+[    0.084066] HugeTLB: 0 KiB vmemmap can be freed for a 64.0 KiB page
+[    0.084791] ACPI: Added _OSI(Module Device)
+[    0.084796] ACPI: Added _OSI(Processor Device)
+[    0.084800] ACPI: Added _OSI(Processor Aggregator Device)
+[    0.085070] ACPI: 3 ACPI AML tables successfully acquired and loaded
+[    0.085298] ACPI: \_SB_: platform _OSC: OS support mask [002a2e9e]
+[    0.085356] ACPI: \_SB_: platform _OSC: OS control mask [002a2e9e]
+[    0.085379] ACPI: Interpreter enabled
+[    0.085382] ACPI: Using GIC for interrupt routing
+[    0.085393] ACPI: MCFG table detected, 1 entries
+[    0.085432] HEST: Table parsing has been initialized.
+[    0.085456] sdei: Failed to get SDEI version: -95
+[    0.085460] sdei: disabling SDEI firmware interface
+[    0.085471] sdei: failed to mask CPU[3]: -95
+[    0.085488] sdei sdei.0: probe with driver sdei failed with error -95
+[    0.085507] GHES GHES.0: probe with driver GHES failed with error -5
+[    0.085518] GHES GHES.1: probe with driver GHES failed with error -5
+[    0.085545] GHES: APEI firmware first mode is enabled by APEI bit and WHEA _OSC.
+[    0.087607] ACPI: CPU0 has been hot-added
+[    0.087628] ACPI: CPU1 has been hot-added
+[    0.087646] ACPI: CPU2 has been hot-added
+[    0.087663] ACPI: CPU3 has been hot-added
+[    0.087683] ACPI: CPU4 has been hot-added
+[    0.087700] ACPI: CPU5 has been hot-added
+[    0.087719] ACPI: CPU6 has been hot-added
+[    0.087738] ACPI: CPU7 has been hot-added
+[    0.088086] ACPI: PCI: Interrupt link L10A configured for IRQ 4176
+[    0.088098] ACPI: PCI: Interrupt link L10B configured for IRQ 4177
+[    0.088109] ACPI: PCI: Interrupt link L10C configured for IRQ 4178
+[    0.088119] ACPI: PCI: Interrupt link L10D configured for IRQ 4179
+[    0.088129] ACPI: PCI: Interrupt link L11A configured for IRQ 4180
+[    0.088139] ACPI: PCI: Interrupt link L11B configured for IRQ 4181
+[    0.088150] ACPI: PCI: Interrupt link L11C configured for IRQ 4182
+[    0.088160] ACPI: PCI: Interrupt link L11D configured for IRQ 4183
+[    0.088170] ACPI: PCI: Interrupt link L12A configured for IRQ 4184
+[    0.088180] ACPI: PCI: Interrupt link L12B configured for IRQ 4185
+[    0.088190] ACPI: PCI: Interrupt link L12C configured for IRQ 4186
+[    0.088200] ACPI: PCI: Interrupt link L12D configured for IRQ 4187
+[    0.088219] ACPI: PCI Root Bridge [PCI1] (domain 0001 [bus 00-ff])
+[    0.088227] acpi PNP0A08:00: _OSC: OS supports [ExtendedConfig ASPM ClockPM Segments MSI HPX-Type3]
+[    0.088261] acpi PNP0A08:00: _OSC: platform does not support [AER LTR]
+[    0.088303] acpi PNP0A08:00: _OSC: OS now controls [PCIeHotplug PME PCIeCapability]
+[    0.088369] acpi PNP0A08:00: ECAM area [mem 0xe010000000-0xe01fffffff] reserved by PNP0C02:00
+[    0.088382] acpi PNP0A08:00: ECAM at [mem 0xe010000000-0xe01fffffff] for [bus 00-ff]
+[    0.088435] PCI host bridge to bus 0001:00
+[    0.088450] pci_bus 0001:00: root bus resource [mem 0xe0000000-0xffffffff window]
+[    0.088456] pci_bus 0001:00: root bus resource [mem 0x1e000000000-0x1ffffffffff window]
+[    0.088462] pci_bus 0001:00: root bus resource [bus 00-ff]
+[    0.088479] pci 0001:00:00.0: [1d0f:0200] type 01 class 0x060400 PCIe Root Port
+[    0.088489] pci 0001:00:00.0: PCI bridge to [bus 01-32]
+[    0.088494] pci 0001:00:00.0:   bridge window [mem 0xe0000000-0xe2ffffff]
+[    0.088501] pci 0001:00:00.0:   bridge window [mem 0x1e000000000-0x1e005ffffff 64bit pref]
+[    0.088522] pci 0001:00:00.0: supports D1
+[    0.088525] pci 0001:00:00.0: PME# supported from D0 D1 D3hot D3cold
+[    0.088584] pci 0001:00:00.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.088673] pci 0001:01:00.0: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Upstream Port
+[    0.088708] pci 0001:01:00.0: PCI bridge to [bus 02-32]
+[    0.088718] pci 0001:01:00.0:   bridge window [mem 0xe0000000-0xe2ffffff]
+[    0.088734] pci 0001:01:00.0:   bridge window [mem 0x1e000000000-0x1e005ffffff 64bit pref]
+[    0.089603] pci 0001:01:00.0: PME# supported from D0 D3hot D3cold
+[    0.089671] pci 0001:01:00.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.090544] pci 0001:02:00.0: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.090577] pci 0001:02:00.0: PCI bridge to [bus 03]
+[    0.090587] pci 0001:02:00.0:   bridge window [mem 0xe2f00000-0xe2ffffff]
+[    0.090601] pci 0001:02:00.0:   bridge window [mem 0x1e005e00000-0x1e005ffffff 64bit pref]
+[    0.091475] pci 0001:02:00.0: PME# supported from D0 D3hot D3cold
+[    0.091548] pci 0001:02:00.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.091579] pci 0001:02:00.1: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.092418] pci 0001:02:00.1: PCI bridge to [bus 04]
+[    0.092428] pci 0001:02:00.1:   bridge window [mem 0xe2e00000-0xe2efffff]
+[    0.092443] pci 0001:02:00.1:   bridge window [mem 0x1e005c00000-0x1e005dfffff 64bit pref]
+[    0.092514] pci 0001:02:00.1: PME# supported from D0 D3hot D3cold
+[    0.093384] pci 0001:02:00.1: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.093415] pci 0001:02:00.2: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.093449] pci 0001:02:00.2: PCI bridge to [bus 05]
+[    0.093458] pci 0001:02:00.2:   bridge window [mem 0xe2d00000-0xe2dfffff]
+[    0.093472] pci 0001:02:00.2:   bridge window [mem 0x1e005a00000-0x1e005bfffff 64bit pref]
+[    0.094346] pci 0001:02:00.2: PME# supported from D0 D3hot D3cold
+[    0.094416] pci 0001:02:00.2: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.095246] pci 0001:02:00.3: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.095279] pci 0001:02:00.3: PCI bridge to [bus 06]
+[    0.095289] pci 0001:02:00.3:   bridge window [mem 0xe2c00000-0xe2cfffff]
+[    0.095303] pci 0001:02:00.3:   bridge window [mem 0x1e005800000-0x1e0059fffff 64bit pref]
+[    0.096175] pci 0001:02:00.3: PME# supported from D0 D3hot D3cold
+[    0.096243] pci 0001:02:00.3: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.096273] pci 0001:02:00.4: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.097109] pci 0001:02:00.4: PCI bridge to [bus 07]
+[    0.097119] pci 0001:02:00.4:   bridge window [mem 0xe2b00000-0xe2bfffff]
+[    0.097134] pci 0001:02:00.4:   bridge window [mem 0x1e005600000-0x1e0057fffff 64bit pref]
+[    0.097204] pci 0001:02:00.4: PME# supported from D0 D3hot D3cold
+[    0.098079] pci 0001:02:00.4: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.098108] pci 0001:02:00.5: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.098141] pci 0001:02:00.5: PCI bridge to [bus 08]
+[    0.098150] pci 0001:02:00.5:   bridge window [mem 0xe2a00000-0xe2afffff]
+[    0.098164] pci 0001:02:00.5:   bridge window [mem 0x1e005400000-0x1e0055fffff 64bit pref]
+[    0.099036] pci 0001:02:00.5: PME# supported from D0 D3hot D3cold
+[    0.099103] pci 0001:02:00.5: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.099934] pci 0001:02:00.6: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.099967] pci 0001:02:00.6: PCI bridge to [bus 09]
+[    0.099976] pci 0001:02:00.6:   bridge window [mem 0xe2900000-0xe29fffff]
+[    0.099990] pci 0001:02:00.6:   bridge window [mem 0x1e005200000-0x1e0053fffff 64bit pref]
+[    0.100863] pci 0001:02:00.6: PME# supported from D0 D3hot D3cold
+[    0.100931] pci 0001:02:00.6: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.100961] pci 0001:02:00.7: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.100993] pci 0001:02:00.7: PCI bridge to [bus 0a]
+[    0.101002] pci 0001:02:00.7:   bridge window [mem 0xe2800000-0xe28fffff]
+[    0.101820] pci 0001:02:00.7:   bridge window [mem 0x1e005000000-0x1e0051fffff 64bit pref]
+[    0.101891] pci 0001:02:00.7: PME# supported from D0 D3hot D3cold
+[    0.102762] pci 0001:02:00.7: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.102803] pci 0001:02:01.0: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.102835] pci 0001:02:01.0: PCI bridge to [bus 0b]
+[    0.102845] pci 0001:02:01.0:   bridge window [mem 0xe2700000-0xe27fffff]
+[    0.102859] pci 0001:02:01.0:   bridge window [mem 0x1e004e00000-0x1e004ffffff 64bit pref]
+[    0.103731] pci 0001:02:01.0: PME# supported from D0 D3hot D3cold
+[    0.103800] pci 0001:02:01.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.104633] pci 0001:02:01.1: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.104665] pci 0001:02:01.1: PCI bridge to [bus 0c]
+[    0.104675] pci 0001:02:01.1:   bridge window [mem 0xe2600000-0xe26fffff]
+[    0.104689] pci 0001:02:01.1:   bridge window [mem 0x1e004c00000-0x1e004dfffff 64bit pref]
+[    0.105561] pci 0001:02:01.1: PME# supported from D0 D3hot D3cold
+[    0.105630] pci 0001:02:01.1: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.105659] pci 0001:02:01.2: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.105692] pci 0001:02:01.2: PCI bridge to [bus 0d]
+[    0.106501] pci 0001:02:01.2:   bridge window [mem 0xe2500000-0xe25fffff]
+[    0.106515] pci 0001:02:01.2:   bridge window [mem 0x1e004a00000-0x1e004bfffff 64bit pref]
+[    0.106586] pci 0001:02:01.2: PME# supported from D0 D3hot D3cold
+[    0.107458] pci 0001:02:01.2: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.107488] pci 0001:02:01.3: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.107521] pci 0001:02:01.3: PCI bridge to [bus 0e]
+[    0.107531] pci 0001:02:01.3:   bridge window [mem 0xe2400000-0xe24fffff]
+[    0.107545] pci 0001:02:01.3:   bridge window [mem 0x1e004800000-0x1e0049fffff 64bit pref]
+[    0.108418] pci 0001:02:01.3: PME# supported from D0 D3hot D3cold
+[    0.108486] pci 0001:02:01.3: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.109317] pci 0001:02:01.4: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.109350] pci 0001:02:01.4: PCI bridge to [bus 0f]
+[    0.109359] pci 0001:02:01.4:   bridge window [mem 0xe2300000-0xe23fffff]
+[    0.109373] pci 0001:02:01.4:   bridge window [mem 0x1e004600000-0x1e0047fffff 64bit pref]
+[    0.110245] pci 0001:02:01.4: PME# supported from D0 D3hot D3cold
+[    0.110313] pci 0001:02:01.4: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.110343] pci 0001:02:01.5: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.110375] pci 0001:02:01.5: PCI bridge to [bus 10]
+[    0.110384] pci 0001:02:01.5:   bridge window [mem 0xe2200000-0xe22fffff]
+[    0.111203] pci 0001:02:01.5:   bridge window [mem 0x1e004400000-0x1e0045fffff 64bit pref]
+[    0.111273] pci 0001:02:01.5: PME# supported from D0 D3hot D3cold
+[    0.112142] pci 0001:02:01.5: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.112172] pci 0001:02:01.6: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.112204] pci 0001:02:01.6: PCI bridge to [bus 11]
+[    0.112214] pci 0001:02:01.6:   bridge window [mem 0xe2100000-0xe21fffff]
+[    0.112228] pci 0001:02:01.6:   bridge window [mem 0x1e004200000-0x1e0043fffff 64bit pref]
+[    0.113146] pci 0001:02:01.6: PME# supported from D0 D3hot D3cold
+[    0.113214] pci 0001:02:01.6: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.113243] pci 0001:02:01.7: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.114077] pci 0001:02:01.7: PCI bridge to [bus 12]
+[    0.114086] pci 0001:02:01.7:   bridge window [mem 0xe2000000-0xe20fffff]
+[    0.114100] pci 0001:02:01.7:   bridge window [mem 0x1e004000000-0x1e0041fffff 64bit pref]
+[    0.114171] pci 0001:02:01.7: PME# supported from D0 D3hot D3cold
+[    0.115043] pci 0001:02:01.7: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.115093] pci 0001:02:02.0: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.115929] pci 0001:02:02.0: PCI bridge to [bus 13]
+[    0.115939] pci 0001:02:02.0:   bridge window [mem 0xe1f00000-0xe1ffffff]
+[    0.115953] pci 0001:02:02.0:   bridge window [mem 0x1e003e00000-0x1e003ffffff 64bit pref]
+[    0.116023] pci 0001:02:02.0: PME# supported from D0 D3hot D3cold
+[    0.116893] pci 0001:02:02.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.116923] pci 0001:02:02.1: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.116956] pci 0001:02:02.1: PCI bridge to [bus 14]
+[    0.116966] pci 0001:02:02.1:   bridge window [mem 0xe1e00000-0xe1efffff]
+[    0.116981] pci 0001:02:02.1:   bridge window [mem 0x1e003c00000-0x1e003dfffff 64bit pref]
+[    0.117855] pci 0001:02:02.1: PME# supported from D0 D3hot D3cold
+[    0.117924] pci 0001:02:02.1: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.118755] pci 0001:02:02.2: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.118788] pci 0001:02:02.2: PCI bridge to [bus 15]
+[    0.118797] pci 0001:02:02.2:   bridge window [mem 0xe1d00000-0xe1dfffff]
+[    0.118812] pci 0001:02:02.2:   bridge window [mem 0x1e003a00000-0x1e003bfffff 64bit pref]
+[    0.119684] pci 0001:02:02.2: PME# supported from D0 D3hot D3cold
+[    0.119753] pci 0001:02:02.2: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.119783] pci 0001:02:02.3: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.120620] pci 0001:02:02.3: PCI bridge to [bus 16]
+[    0.120629] pci 0001:02:02.3:   bridge window [mem 0xe1c00000-0xe1cfffff]
+[    0.120644] pci 0001:02:02.3:   bridge window [mem 0x1e003800000-0x1e0039fffff 64bit pref]
+[    0.120714] pci 0001:02:02.3: PME# supported from D0 D3hot D3cold
+[    0.121585] pci 0001:02:02.3: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.121615] pci 0001:02:02.4: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.121647] pci 0001:02:02.4: PCI bridge to [bus 17]
+[    0.121656] pci 0001:02:02.4:   bridge window [mem 0xe1b00000-0xe1bfffff]
+[    0.121671] pci 0001:02:02.4:   bridge window [mem 0x1e003600000-0x1e0037fffff 64bit pref]
+[    0.122544] pci 0001:02:02.4: PME# supported from D0 D3hot D3cold
+[    0.122613] pci 0001:02:02.4: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.123446] pci 0001:02:02.5: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.123478] pci 0001:02:02.5: PCI bridge to [bus 18]
+[    0.123488] pci 0001:02:02.5:   bridge window [mem 0xe1a00000-0xe1afffff]
+[    0.123502] pci 0001:02:02.5:   bridge window [mem 0x1e003400000-0x1e0035fffff 64bit pref]
+[    0.124374] pci 0001:02:02.5: PME# supported from D0 D3hot D3cold
+[    0.124444] pci 0001:02:02.5: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.124474] pci 0001:02:02.6: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.124506] pci 0001:02:02.6: PCI bridge to [bus 19]
+[    0.125319] pci 0001:02:02.6:   bridge window [mem 0xe1900000-0xe19fffff]
+[    0.125333] pci 0001:02:02.6:   bridge window [mem 0x1e003200000-0x1e0033fffff 64bit pref]
+[    0.125404] pci 0001:02:02.6: PME# supported from D0 D3hot D3cold
+[    0.126274] pci 0001:02:02.6: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.126304] pci 0001:02:02.7: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.126337] pci 0001:02:02.7: PCI bridge to [bus 1a]
+[    0.126346] pci 0001:02:02.7:   bridge window [mem 0xe1800000-0xe18fffff]
+[    0.126360] pci 0001:02:02.7:   bridge window [mem 0x1e003000000-0x1e0031fffff 64bit pref]
+[    0.127233] pci 0001:02:02.7: PME# supported from D0 D3hot D3cold
+[    0.127302] pci 0001:02:02.7: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.128170] pci 0001:02:03.0: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.128202] pci 0001:02:03.0: PCI bridge to [bus 1b]
+[    0.128212] pci 0001:02:03.0:   bridge window [mem 0xe1700000-0xe17fffff]
+[    0.128226] pci 0001:02:03.0:   bridge window [mem 0x1e002e00000-0x1e002ffffff 64bit pref]
+[    0.129098] pci 0001:02:03.0: PME# supported from D0 D3hot D3cold
+[    0.129167] pci 0001:02:03.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.129197] pci 0001:02:03.1: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.130034] pci 0001:02:03.1: PCI bridge to [bus 1c]
+[    0.130043] pci 0001:02:03.1:   bridge window [mem 0xe1600000-0xe16fffff]
+[    0.130058] pci 0001:02:03.1:   bridge window [mem 0x1e002c00000-0x1e002dfffff 64bit pref]
+[    0.130931] pci 0001:02:03.1: PME# supported from D0 D3hot D3cold
+[    0.131000] pci 0001:02:03.1: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.131032] pci 0001:02:03.2: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.131064] pci 0001:02:03.2: PCI bridge to [bus 1d]
+[    0.131073] pci 0001:02:03.2:   bridge window [mem 0xe1500000-0xe15fffff]
+[    0.131889] pci 0001:02:03.2:   bridge window [mem 0x1e002a00000-0x1e002bfffff 64bit pref]
+[    0.131960] pci 0001:02:03.2: PME# supported from D0 D3hot D3cold
+[    0.132831] pci 0001:02:03.2: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.132860] pci 0001:02:03.3: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.132893] pci 0001:02:03.3: PCI bridge to [bus 1e]
+[    0.132902] pci 0001:02:03.3:   bridge window [mem 0xe1400000-0xe14fffff]
+[    0.132917] pci 0001:02:03.3:   bridge window [mem 0x1e002800000-0x1e0029fffff 64bit pref]
+[    0.133789] pci 0001:02:03.3: PME# supported from D0 D3hot D3cold
+[    0.133857] pci 0001:02:03.3: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.133886] pci 0001:02:03.4: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.134722] pci 0001:02:03.4: PCI bridge to [bus 1f]
+[    0.134731] pci 0001:02:03.4:   bridge window [mem 0xe1300000-0xe13fffff]
+[    0.134746] pci 0001:02:03.4:   bridge window [mem 0x1e002600000-0x1e0027fffff 64bit pref]
+[    0.134817] pci 0001:02:03.4: PME# supported from D0 D3hot D3cold
+[    0.135687] pci 0001:02:03.4: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.135717] pci 0001:02:03.5: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.135749] pci 0001:02:03.5: PCI bridge to [bus 20]
+[    0.135759] pci 0001:02:03.5:   bridge window [mem 0xe1200000-0xe12fffff]
+[    0.136575] pci 0001:02:03.5:   bridge window [mem 0x1e002400000-0x1e0025fffff 64bit pref]
+[    0.136645] pci 0001:02:03.5: PME# supported from D0 D3hot D3cold
+[    0.137517] pci 0001:02:03.5: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.137547] pci 0001:02:03.6: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.137580] pci 0001:02:03.6: PCI bridge to [bus 21]
+[    0.137589] pci 0001:02:03.6:   bridge window [mem 0xe1100000-0xe11fffff]
+[    0.137603] pci 0001:02:03.6:   bridge window [mem 0x1e002200000-0x1e0023fffff 64bit pref]
+[    0.138475] pci 0001:02:03.6: PME# supported from D0 D3hot D3cold
+[    0.138542] pci 0001:02:03.6: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.138571] pci 0001:02:03.7: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.139407] pci 0001:02:03.7: PCI bridge to [bus 22]
+[    0.139416] pci 0001:02:03.7:   bridge window [mem 0xe1000000-0xe10fffff]
+[    0.139431] pci 0001:02:03.7:   bridge window [mem 0x1e002000000-0x1e0021fffff 64bit pref]
+[    0.139501] pci 0001:02:03.7: PME# supported from D0 D3hot D3cold
+[    0.140371] pci 0001:02:03.7: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.140444] pci 0001:02:04.0: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.141278] pci 0001:02:04.0: PCI bridge to [bus 23]
+[    0.141287] pci 0001:02:04.0:   bridge window [mem 0xe0f00000-0xe0ffffff]
+[    0.141302] pci 0001:02:04.0:   bridge window [mem 0x1e001e00000-0x1e001ffffff 64bit pref]
+[    0.141372] pci 0001:02:04.0: PME# supported from D0 D3hot D3cold
+[    0.142242] pci 0001:02:04.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.142273] pci 0001:02:04.1: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.142305] pci 0001:02:04.1: PCI bridge to [bus 24]
+[    0.142314] pci 0001:02:04.1:   bridge window [mem 0xe0e00000-0xe0efffff]
+[    0.143175] pci 0001:02:04.1:   bridge window [mem 0x1e001c00000-0x1e001dfffff 64bit pref]
+[    0.143248] pci 0001:02:04.1: PME# supported from D0 D3hot D3cold
+[    0.144119] pci 0001:02:04.1: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.144149] pci 0001:02:04.2: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.144182] pci 0001:02:04.2: PCI bridge to [bus 25]
+[    0.144191] pci 0001:02:04.2:   bridge window [mem 0xe0d00000-0xe0dfffff]
+[    0.144205] pci 0001:02:04.2:   bridge window [mem 0x1e001a00000-0x1e001bfffff 64bit pref]
+[    0.145077] pci 0001:02:04.2: PME# supported from D0 D3hot D3cold
+[    0.145147] pci 0001:02:04.2: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.145178] pci 0001:02:04.3: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.146014] pci 0001:02:04.3: PCI bridge to [bus 26]
+[    0.146023] pci 0001:02:04.3:   bridge window [mem 0xe0c00000-0xe0cfffff]
+[    0.146038] pci 0001:02:04.3:   bridge window [mem 0x1e001800000-0x1e0019fffff 64bit pref]
+[    0.146109] pci 0001:02:04.3: PME# supported from D0 D3hot D3cold
+[    0.146986] pci 0001:02:04.3: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.147016] pci 0001:02:04.4: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.147049] pci 0001:02:04.4: PCI bridge to [bus 27]
+[    0.147058] pci 0001:02:04.4:   bridge window [mem 0xe0b00000-0xe0bfffff]
+[    0.147073] pci 0001:02:04.4:   bridge window [mem 0x1e001600000-0x1e0017fffff 64bit pref]
+[    0.147951] pci 0001:02:04.4: PME# supported from D0 D3hot D3cold
+[    0.148826] pci 0001:02:04.4: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.148858] pci 0001:02:04.5: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.148890] pci 0001:02:04.5: PCI bridge to [bus 28]
+[    0.148900] pci 0001:02:04.5:   bridge window [mem 0xe0a00000-0xe0afffff]
+[    0.148914] pci 0001:02:04.5:   bridge window [mem 0x1e001400000-0x1e0015fffff 64bit pref]
+[    0.149789] pci 0001:02:04.5: PME# supported from D0 D3hot D3cold
+[    0.149858] pci 0001:02:04.5: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.149889] pci 0001:02:04.6: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.150727] pci 0001:02:04.6: PCI bridge to [bus 29]
+[    0.150736] pci 0001:02:04.6:   bridge window [mem 0xe0900000-0xe09fffff]
+[    0.150751] pci 0001:02:04.6:   bridge window [mem 0x1e001200000-0x1e0013fffff 64bit pref]
+[    0.150823] pci 0001:02:04.6: PME# supported from D0 D3hot D3cold
+[    0.151695] pci 0001:02:04.6: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.151725] pci 0001:02:04.7: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.151759] pci 0001:02:04.7: PCI bridge to [bus 2a]
+[    0.151768] pci 0001:02:04.7:   bridge window [mem 0xe0800000-0xe08fffff]
+[    0.152587] pci 0001:02:04.7:   bridge window [mem 0x1e001000000-0x1e0011fffff 64bit pref]
+[    0.152660] pci 0001:02:04.7: PME# supported from D0 D3hot D3cold
+[    0.153533] pci 0001:02:04.7: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.153622] pci 0001:02:05.0: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.154458] pci 0001:02:05.0: PCI bridge to [bus 2b]
+[    0.154468] pci 0001:02:05.0:   bridge window [mem 0xe0700000-0xe07fffff]
+[    0.154482] pci 0001:02:05.0:   bridge window [mem 0x1e000e00000-0x1e000ffffff 64bit pref]
+[    0.154553] pci 0001:02:05.0: PME# supported from D0 D3hot D3cold
+[    0.155423] pci 0001:02:05.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.155453] pci 0001:02:05.1: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.155486] pci 0001:02:05.1: PCI bridge to [bus 2c]
+[    0.155495] pci 0001:02:05.1:   bridge window [mem 0xe0600000-0xe06fffff]
+[    0.155510] pci 0001:02:05.1:   bridge window [mem 0x1e000c00000-0x1e000dfffff 64bit pref]
+[    0.156382] pci 0001:02:05.1: PME# supported from D0 D3hot D3cold
+[    0.156451] pci 0001:02:05.1: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.157283] pci 0001:02:05.2: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.157315] pci 0001:02:05.2: PCI bridge to [bus 2d]
+[    0.157325] pci 0001:02:05.2:   bridge window [mem 0xe0500000-0xe05fffff]
+[    0.157339] pci 0001:02:05.2:   bridge window [mem 0x1e000a00000-0x1e000bfffff 64bit pref]
+[    0.158216] pci 0001:02:05.2: PME# supported from D0 D3hot D3cold
+[    0.158285] pci 0001:02:05.2: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.158315] pci 0001:02:05.3: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.159149] pci 0001:02:05.3: PCI bridge to [bus 2e]
+[    0.159159] pci 0001:02:05.3:   bridge window [mem 0xe0400000-0xe04fffff]
+[    0.159173] pci 0001:02:05.3:   bridge window [mem 0x1e000800000-0x1e0009fffff 64bit pref]
+[    0.159244] pci 0001:02:05.3: PME# supported from D0 D3hot D3cold
+[    0.160114] pci 0001:02:05.3: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.160143] pci 0001:02:05.4: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.160176] pci 0001:02:05.4: PCI bridge to [bus 2f]
+[    0.160185] pci 0001:02:05.4:   bridge window [mem 0xe0300000-0xe03fffff]
+[    0.160200] pci 0001:02:05.4:   bridge window [mem 0x1e000600000-0x1e0007fffff 64bit pref]
+[    0.161072] pci 0001:02:05.4: PME# supported from D0 D3hot D3cold
+[    0.161140] pci 0001:02:05.4: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.161972] pci 0001:02:05.5: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.162005] pci 0001:02:05.5: PCI bridge to [bus 30]
+[    0.162014] pci 0001:02:05.5:   bridge window [mem 0xe0200000-0xe02fffff]
+[    0.162029] pci 0001:02:05.5:   bridge window [mem 0x1e000400000-0x1e0005fffff 64bit pref]
+[    0.162905] pci 0001:02:05.5: PME# supported from D0 D3hot D3cold
+[    0.162974] pci 0001:02:05.5: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.163003] pci 0001:02:05.6: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.163837] pci 0001:02:05.6: PCI bridge to [bus 31]
+[    0.163847] pci 0001:02:05.6:   bridge window [mem 0xe0100000-0xe01fffff]
+[    0.163861] pci 0001:02:05.6:   bridge window [mem 0x1e000200000-0x1e0003fffff 64bit pref]
+[    0.163932] pci 0001:02:05.6: PME# supported from D0 D3hot D3cold
+[    0.164802] pci 0001:02:05.6: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.164832] pci 0001:02:05.7: [1d0f:cec2] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.164865] pci 0001:02:05.7: PCI bridge to [bus 32]
+[    0.164874] pci 0001:02:05.7:   bridge window [mem 0xe0000000-0xe00fffff]
+[    0.164889] pci 0001:02:05.7:   bridge window [mem 0x1e000000000-0x1e0001fffff 64bit pref]
+[    0.165760] pci 0001:02:05.7: PME# supported from D0 D3hot D3cold
+[    0.165829] pci 0001:02:05.7: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.167617] pci 0001:03:00.0: [1d0f:8250] type 00 class 0x070003 PCIe Endpoint
+[    0.167679] pci 0001:03:00.0: BAR 0 [mem 0xe2f00000-0xe2f03fff]
+[    0.167698] pci 0001:03:00.0: enabling Extended Tags
+[    0.168555] pci 0001:03:00.0: PME# supported from D0
+[    0.168625] pci 0001:03:00.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.169499] pci 0001:04:00.0: [1d0f:0061] type 00 class 0x010802 PCIe Endpoint
+[    0.169550] pci 0001:04:00.0: BAR 0 [mem 0xe2e00000-0xe2efffff 64bit]
+[    0.170369] pci 0001:04:00.0: enabling Extended Tags
+[    0.170430] pci 0001:04:00.0: PME# supported from D0
+[    0.171313] pci 0001:04:00.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.176027] pci 0001:16:00.0: [1d0f:0065] type 00 class 0x010802 PCIe Endpoint
+[    0.176079] pci 0001:16:00.0: BAR 0 [mem 0xe1c00000-0xe1cfffff 64bit]
+[    0.176097] pci 0001:16:00.0: enabling Extended Tags
+[    0.176962] pci 0001:16:00.0: PME# supported from D0
+[    0.177045] pci 0001:16:00.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.177917] pci 0001:17:00.0: [1d0f:0065] type 00 class 0x010802 PCIe Endpoint
+[    0.177968] pci 0001:17:00.0: BAR 0 [mem 0xe1b00000-0xe1bfffff 64bit]
+[    0.177986] pci 0001:17:00.0: enabling Extended Tags
+[    0.178848] pci 0001:17:00.0: PME# supported from D0
+[    0.179733] pci 0001:17:00.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.182640] pci 0001:24:00.0: [1d0f:ec20] type 00 class 0x020000 PCIe Endpoint
+[    0.183513] pci 0001:24:00.0: BAR 0 [mem 0xe0e02000-0xe0e03fff]
+[    0.183518] pci 0001:24:00.0: BAR 1 [mem 0xe0e00000-0xe0e01fff]
+[    0.183525] pci 0001:24:00.0: BAR 2 [mem 0x1e001c00000-0x1e001dfffff 64bit pref]
+[    0.183541] pci 0001:24:00.0: enabling Extended Tags
+[    0.184403] pci 0001:24:00.0: PME# supported from D0
+[    0.184485] pci 0001:24:00.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[    0.190837] pci_bus 0001:00: on NUMA node 0
+[    0.190841] pci 0001:00:00.0: PCI bridge to [bus 01-32]
+[    0.190848] pci 0001:01:00.0: PCI bridge to [bus 02-32]
+[    0.190860] pci 0001:02:00.0: PCI bridge to [bus 03]
+[    0.190873] pci 0001:02:00.1: PCI bridge to [bus 04]
+[    0.190886] pci 0001:02:00.2: PCI bridge to [bus 05]
+[    0.190898] pci 0001:02:00.3: PCI bridge to [bus 06]
+[    0.190911] pci 0001:02:00.4: PCI bridge to [bus 07]
+[    0.190924] pci 0001:02:00.5: PCI bridge to [bus 08]
+[    0.190937] pci 0001:02:00.6: PCI bridge to [bus 09]
+[    0.190949] pci 0001:02:00.7: PCI bridge to [bus 0a]
+[    0.191763] pci 0001:02:01.0: PCI bridge to [bus 0b]
+[    0.191776] pci 0001:02:01.1: PCI bridge to [bus 0c]
+[    0.191788] pci 0001:02:01.2: PCI bridge to [bus 0d]
+[    0.191801] pci 0001:02:01.3: PCI bridge to [bus 0e]
+[    0.191814] pci 0001:02:01.4: PCI bridge to [bus 0f]
+[    0.191826] pci 0001:02:01.5: PCI bridge to [bus 10]
+[    0.191839] pci 0001:02:01.6: PCI bridge to [bus 11]
+[    0.191851] pci 0001:02:01.7: PCI bridge to [bus 12]
+[    0.191864] pci 0001:02:02.0: PCI bridge to [bus 13]
+[    0.191876] pci 0001:02:02.1: PCI bridge to [bus 14]
+[    0.191889] pci 0001:02:02.2: PCI bridge to [bus 15]
+[    0.191902] pci 0001:02:02.3: PCI bridge to [bus 16]
+[    0.192716] pci 0001:02:02.4: PCI bridge to [bus 17]
+[    0.192728] pci 0001:02:02.5: PCI bridge to [bus 18]
+[    0.192741] pci 0001:02:02.6: PCI bridge to [bus 19]
+[    0.192753] pci 0001:02:02.7: PCI bridge to [bus 1a]
+[    0.192766] pci 0001:02:03.0: PCI bridge to [bus 1b]
+[    0.192778] pci 0001:02:03.1: PCI bridge to [bus 1c]
+[    0.192791] pci 0001:02:03.2: PCI bridge to [bus 1d]
+[    0.192804] pci 0001:02:03.3: PCI bridge to [bus 1e]
+[    0.192816] pci 0001:02:03.4: PCI bridge to [bus 1f]
+[    0.192829] pci 0001:02:03.5: PCI bridge to [bus 20]
+[    0.192842] pci 0001:02:03.6: PCI bridge to [bus 21]
+[    0.192854] pci 0001:02:03.7: PCI bridge to [bus 22]
+[    0.193668] pci 0001:02:04.0: PCI bridge to [bus 23]
+[    0.193681] pci 0001:02:04.1: PCI bridge to [bus 24]
+[    0.193693] pci 0001:02:04.2: PCI bridge to [bus 25]
+[    0.193706] pci 0001:02:04.3: PCI bridge to [bus 26]
+[    0.193718] pci 0001:02:04.4: PCI bridge to [bus 27]
+[    0.193731] pci 0001:02:04.5: PCI bridge to [bus 28]
+[    0.193743] pci 0001:02:04.6: PCI bridge to [bus 29]
+[    0.193756] pci 0001:02:04.7: PCI bridge to [bus 2a]
+[    0.193768] pci 0001:02:05.0: PCI bridge to [bus 2b]
+[    0.193781] pci 0001:02:05.1: PCI bridge to [bus 2c]
+[    0.193794] pci 0001:02:05.2: PCI bridge to [bus 2d]
+[    0.193806] pci 0001:02:05.3: PCI bridge to [bus 2e]
+[    0.194620] pci 0001:02:05.4: PCI bridge to [bus 2f]
+[    0.194633] pci 0001:02:05.5: PCI bridge to [bus 30]
+[    0.194645] pci 0001:02:05.6: PCI bridge to [bus 31]
+[    0.194658] pci 0001:02:05.7: PCI bridge to [bus 32]
+[    0.194673] pci 0001:02:00.0: bridge window [io  size 0x0000] to [bus 03] add_size 1000
+[    0.194680] pci 0001:02:00.1: bridge window [io  size 0x0000] to [bus 04] add_size 1000
+[    0.194685] pci 0001:02:00.2: bridge window [io  size 0x0000] to [bus 05] add_size 1000
+[    0.194690] pci 0001:02:00.3: bridge window [io  size 0x0000] to [bus 06] add_size 1000
+[    0.194696] pci 0001:02:00.4: bridge window [io  size 0x0000] to [bus 07] add_size 1000
+[    0.194701] pci 0001:02:00.5: bridge window [io  size 0x0000] to [bus 08] add_size 1000
+[    0.194706] pci 0001:02:00.6: bridge window [io  size 0x0000] to [bus 09] add_size 1000
+[    0.194712] pci 0001:02:00.7: bridge window [io  size 0x0000] to [bus 0a] add_size 1000
+[    0.194717] pci 0001:02:01.0: bridge window [io  size 0x0000] to [bus 0b] add_size 1000
+[    0.194722] pci 0001:02:01.1: bridge window [io  size 0x0000] to [bus 0c] add_size 1000
+[    0.194728] pci 0001:02:01.2: bridge window [io  size 0x0000] to [bus 0d] add_size 1000
+[    0.194733] pci 0001:02:01.3: bridge window [io  size 0x0000] to [bus 0e] add_size 1000
+[    0.194738] pci 0001:02:01.4: bridge window [io  size 0x0000] to [bus 0f] add_size 1000
+[    0.194743] pci 0001:02:01.5: bridge window [io  size 0x0000] to [bus 10] add_size 1000
+[    0.194749] pci 0001:02:01.6: bridge window [io  size 0x0000] to [bus 11] add_size 1000
+[    0.194754] pci 0001:02:01.7: bridge window [io  size 0x0000] to [bus 12] add_size 1000
+[    0.194759] pci 0001:02:02.0: bridge window [io  size 0x0000] to [bus 13] add_size 1000
+[    0.194765] pci 0001:02:02.1: bridge window [io  size 0x0000] to [bus 14] add_size 1000
+[    0.194770] pci 0001:02:02.2: bridge window [io  size 0x0000] to [bus 15] add_size 1000
+[    0.194775] pci 0001:02:02.3: bridge window [io  size 0x0000] to [bus 16] add_size 1000
+[    0.194781] pci 0001:02:02.4: bridge window [io  size 0x0000] to [bus 17] add_size 1000
+[    0.194786] pci 0001:02:02.5: bridge window [io  size 0x0000] to [bus 18] add_size 1000
+[    0.194791] pci 0001:02:02.6: bridge window [io  size 0x0000] to [bus 19] add_size 1000
+[    0.194796] pci 0001:02:02.7: bridge window [io  size 0x0000] to [bus 1a] add_size 1000
+[    0.194802] pci 0001:02:03.0: bridge window [io  size 0x0000] to [bus 1b] add_size 1000
+[    0.194807] pci 0001:02:03.1: bridge window [io  size 0x0000] to [bus 1c] add_size 1000
+[    0.194812] pci 0001:02:03.2: bridge window [io  size 0x0000] to [bus 1d] add_size 1000
+[    0.194820] pci 0001:02:03.3: bridge window [io  size 0x0000] to [bus 1e] add_size 1000
+[    0.194825] pci 0001:02:03.4: bridge window [io  size 0x0000] to [bus 1f] add_size 1000
+[    0.194830] pci 0001:02:03.5: bridge window [io  size 0x0000] to [bus 20] add_size 1000
+[    0.194836] pci 0001:02:03.6: bridge window [io  size 0x0000] to [bus 21] add_size 1000
+[    0.194841] pci 0001:02:03.7: bridge window [io  size 0x0000] to [bus 22] add_size 1000
+[    0.194846] pci 0001:02:04.0: bridge window [io  size 0x0000] to [bus 23] add_size 1000
+[    0.194851] pci 0001:02:04.1: bridge window [io  size 0x0000] to [bus 24] add_size 1000
+[    0.194857] pci 0001:02:04.2: bridge window [io  size 0x0000] to [bus 25] add_size 1000
+[    0.194862] pci 0001:02:04.3: bridge window [io  size 0x0000] to [bus 26] add_size 1000
+[    0.194867] pci 0001:02:04.4: bridge window [io  size 0x0000] to [bus 27] add_size 1000
+[    0.194873] pci 0001:02:04.5: bridge window [io  size 0x0000] to [bus 28] add_size 1000
+[    0.194878] pci 0001:02:04.6: bridge window [io  size 0x0000] to [bus 29] add_size 1000
+[    0.194883] pci 0001:02:04.7: bridge window [io  size 0x0000] to [bus 2a] add_size 1000
+[    0.194888] pci 0001:02:05.0: bridge window [io  size 0x0000] to [bus 2b] add_size 1000
+[    0.194894] pci 0001:02:05.1: bridge window [io  size 0x0000] to [bus 2c] add_size 1000
+[    0.194899] pci 0001:02:05.2: bridge window [io  size 0x0000] to [bus 2d] add_size 1000
+[    0.194904] pci 0001:02:05.3: bridge window [io  size 0x0000] to [bus 2e] add_size 1000
+[    0.194909] pci 0001:02:05.4: bridge window [io  size 0x0000] to [bus 2f] add_size 1000
+[    0.194915] pci 0001:02:05.5: bridge window [io  size 0x0000] to [bus 30] add_size 1000
+[    0.194920] pci 0001:02:05.6: bridge window [io  size 0x0000] to [bus 31] add_size 1000
+[    0.194925] pci 0001:02:05.7: bridge window [io  size 0x0000] to [bus 32] add_size 1000
+[    0.194935] pci 0001:01:00.0: bridge window [io  size 0x0000] to [bus 02-32] add_size 30000
+[    0.194941] pci 0001:00:00.0: bridge window [io  size 0x0000] to [bus 01-32] add_size 30000
+[    0.194950] pci 0001:00:00.0: bridge window [io  size 0x30000]: can't assign; no space
+[    0.194955] pci 0001:00:00.0: bridge window [io  size 0x30000]: failed to assign
+[    0.194962] pci 0001:00:00.0: bridge window [io  size 0x30000]: can't assign; no space
+[    0.194967] pci 0001:00:00.0: bridge window [io  size 0x30000]: failed to assign
+[    0.194973] pci 0001:01:00.0: bridge window [io  size 0x30000]: can't assign; no space
+[    0.194978] pci 0001:01:00.0: bridge window [io  size 0x30000]: failed to assign
+[    0.194983] pci 0001:01:00.0: bridge window [io  size 0x30000]: can't assign; no space
+[    0.194988] pci 0001:01:00.0: bridge window [io  size 0x30000]: failed to assign
+[    0.195006] pci 0001:02:00.0: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195011] pci 0001:02:00.0: bridge window [io  size 0x1000]: failed to assign
+[    0.195017] pci 0001:02:00.1: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195022] pci 0001:02:00.1: bridge window [io  size 0x1000]: failed to assign
+[    0.195027] pci 0001:02:00.2: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195032] pci 0001:02:00.2: bridge window [io  size 0x1000]: failed to assign
+[    0.195037] pci 0001:02:00.3: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195042] pci 0001:02:00.3: bridge window [io  size 0x1000]: failed to assign
+[    0.195047] pci 0001:02:00.4: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195052] pci 0001:02:00.4: bridge window [io  size 0x1000]: failed to assign
+[    0.195057] pci 0001:02:00.5: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195062] pci 0001:02:00.5: bridge window [io  size 0x1000]: failed to assign
+[    0.195067] pci 0001:02:00.6: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195073] pci 0001:02:00.6: bridge window [io  size 0x1000]: failed to assign
+[    0.195078] pci 0001:02:00.7: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195083] pci 0001:02:00.7: bridge window [io  size 0x1000]: failed to assign
+[    0.195088] pci 0001:02:01.0: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195093] pci 0001:02:01.0: bridge window [io  size 0x1000]: failed to assign
+[    0.195098] pci 0001:02:01.1: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195103] pci 0001:02:01.1: bridge window [io  size 0x1000]: failed to assign
+[    0.195108] pci 0001:02:01.2: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195113] pci 0001:02:01.2: bridge window [io  size 0x1000]: failed to assign
+[    0.195118] pci 0001:02:01.3: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195123] pci 0001:02:01.3: bridge window [io  size 0x1000]: failed to assign
+[    0.195128] pci 0001:02:01.4: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195133] pci 0001:02:01.4: bridge window [io  size 0x1000]: failed to assign
+[    0.195139] pci 0001:02:01.5: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195144] pci 0001:02:01.5: bridge window [io  size 0x1000]: failed to assign
+[    0.195149] pci 0001:02:01.6: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195154] pci 0001:02:01.6: bridge window [io  size 0x1000]: failed to assign
+[    0.195159] pci 0001:02:01.7: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195164] pci 0001:02:01.7: bridge window [io  size 0x1000]: failed to assign
+[    0.195169] pci 0001:02:02.0: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195174] pci 0001:02:02.0: bridge window [io  size 0x1000]: failed to assign
+[    0.195179] pci 0001:02:02.1: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195184] pci 0001:02:02.1: bridge window [io  size 0x1000]: failed to assign
+[    0.195189] pci 0001:02:02.2: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195194] pci 0001:02:02.2: bridge window [io  size 0x1000]: failed to assign
+[    0.195200] pci 0001:02:02.3: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195205] pci 0001:02:02.3: bridge window [io  size 0x1000]: failed to assign
+[    0.195210] pci 0001:02:02.4: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195215] pci 0001:02:02.4: bridge window [io  size 0x1000]: failed to assign
+[    0.195220] pci 0001:02:02.5: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195225] pci 0001:02:02.5: bridge window [io  size 0x1000]: failed to assign
+[    0.195230] pci 0001:02:02.6: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195235] pci 0001:02:02.6: bridge window [io  size 0x1000]: failed to assign
+[    0.195240] pci 0001:02:02.7: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195245] pci 0001:02:02.7: bridge window [io  size 0x1000]: failed to assign
+[    0.195250] pci 0001:02:03.0: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195255] pci 0001:02:03.0: bridge window [io  size 0x1000]: failed to assign
+[    0.195260] pci 0001:02:03.1: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195265] pci 0001:02:03.1: bridge window [io  size 0x1000]: failed to assign
+[    0.195271] pci 0001:02:03.2: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195276] pci 0001:02:03.2: bridge window [io  size 0x1000]: failed to assign
+[    0.195282] pci 0001:02:03.3: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195287] pci 0001:02:03.3: bridge window [io  size 0x1000]: failed to assign
+[    0.195292] pci 0001:02:03.4: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195297] pci 0001:02:03.4: bridge window [io  size 0x1000]: failed to assign
+[    0.195302] pci 0001:02:03.5: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195307] pci 0001:02:03.5: bridge window [io  size 0x1000]: failed to assign
+[    0.195312] pci 0001:02:03.6: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195317] pci 0001:02:03.6: bridge window [io  size 0x1000]: failed to assign
+[    0.195322] pci 0001:02:03.7: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195327] pci 0001:02:03.7: bridge window [io  size 0x1000]: failed to assign
+[    0.195332] pci 0001:02:04.0: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195337] pci 0001:02:04.0: bridge window [io  size 0x1000]: failed to assign
+[    0.195342] pci 0001:02:04.1: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195348] pci 0001:02:04.1: bridge window [io  size 0x1000]: failed to assign
+[    0.195353] pci 0001:02:04.2: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195358] pci 0001:02:04.2: bridge window [io  size 0x1000]: failed to assign
+[    0.195363] pci 0001:02:04.3: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195368] pci 0001:02:04.3: bridge window [io  size 0x1000]: failed to assign
+[    0.195373] pci 0001:02:04.4: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195378] pci 0001:02:04.4: bridge window [io  size 0x1000]: failed to assign
+[    0.195383] pci 0001:02:04.5: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195388] pci 0001:02:04.5: bridge window [io  size 0x1000]: failed to assign
+[    0.195393] pci 0001:02:04.6: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195398] pci 0001:02:04.6: bridge window [io  size 0x1000]: failed to assign
+[    0.195403] pci 0001:02:04.7: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195408] pci 0001:02:04.7: bridge window [io  size 0x1000]: failed to assign
+[    0.195414] pci 0001:02:05.0: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195419] pci 0001:02:05.0: bridge window [io  size 0x1000]: failed to assign
+[    0.195424] pci 0001:02:05.1: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195429] pci 0001:02:05.1: bridge window [io  size 0x1000]: failed to assign
+[    0.195434] pci 0001:02:05.2: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195439] pci 0001:02:05.2: bridge window [io  size 0x1000]: failed to assign
+[    0.195444] pci 0001:02:05.3: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195449] pci 0001:02:05.3: bridge window [io  size 0x1000]: failed to assign
+[    0.195454] pci 0001:02:05.4: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195459] pci 0001:02:05.4: bridge window [io  size 0x1000]: failed to assign
+[    0.195464] pci 0001:02:05.5: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195469] pci 0001:02:05.5: bridge window [io  size 0x1000]: failed to assign
+[    0.195474] pci 0001:02:05.6: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195480] pci 0001:02:05.6: bridge window [io  size 0x1000]: failed to assign
+[    0.195485] pci 0001:02:05.7: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195490] pci 0001:02:05.7: bridge window [io  size 0x1000]: failed to assign
+[    0.195500] pci 0001:02:05.7: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195505] pci 0001:02:05.7: bridge window [io  size 0x1000]: failed to assign
+[    0.195510] pci 0001:02:05.6: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195515] pci 0001:02:05.6: bridge window [io  size 0x1000]: failed to assign
+[    0.195520] pci 0001:02:05.5: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195525] pci 0001:02:05.5: bridge window [io  size 0x1000]: failed to assign
+[    0.195530] pci 0001:02:05.4: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195535] pci 0001:02:05.4: bridge window [io  size 0x1000]: failed to assign
+[    0.195541] pci 0001:02:05.3: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195546] pci 0001:02:05.3: bridge window [io  size 0x1000]: failed to assign
+[    0.195551] pci 0001:02:05.2: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195556] pci 0001:02:05.2: bridge window [io  size 0x1000]: failed to assign
+[    0.195561] pci 0001:02:05.1: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195566] pci 0001:02:05.1: bridge window [io  size 0x1000]: failed to assign
+[    0.195571] pci 0001:02:05.0: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195576] pci 0001:02:05.0: bridge window [io  size 0x1000]: failed to assign
+[    0.195582] pci 0001:02:04.7: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195587] pci 0001:02:04.7: bridge window [io  size 0x1000]: failed to assign
+[    0.195592] pci 0001:02:04.6: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195597] pci 0001:02:04.6: bridge window [io  size 0x1000]: failed to assign
+[    0.195602] pci 0001:02:04.5: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195607] pci 0001:02:04.5: bridge window [io  size 0x1000]: failed to assign
+[    0.195612] pci 0001:02:04.4: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195617] pci 0001:02:04.4: bridge window [io  size 0x1000]: failed to assign
+[    0.195622] pci 0001:02:04.3: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195628] pci 0001:02:04.3: bridge window [io  size 0x1000]: failed to assign
+[    0.195633] pci 0001:02:04.2: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195638] pci 0001:02:04.2: bridge window [io  size 0x1000]: failed to assign
+[    0.195643] pci 0001:02:04.1: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195648] pci 0001:02:04.1: bridge window [io  size 0x1000]: failed to assign
+[    0.195653] pci 0001:02:04.0: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195658] pci 0001:02:04.0: bridge window [io  size 0x1000]: failed to assign
+[    0.195663] pci 0001:02:03.7: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195668] pci 0001:02:03.7: bridge window [io  size 0x1000]: failed to assign
+[    0.195674] pci 0001:02:03.6: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195679] pci 0001:02:03.6: bridge window [io  size 0x1000]: failed to assign
+[    0.195684] pci 0001:02:03.5: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195689] pci 0001:02:03.5: bridge window [io  size 0x1000]: failed to assign
+[    0.195694] pci 0001:02:03.4: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195699] pci 0001:02:03.4: bridge window [io  size 0x1000]: failed to assign
+[    0.195704] pci 0001:02:03.3: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195709] pci 0001:02:03.3: bridge window [io  size 0x1000]: failed to assign
+[    0.195714] pci 0001:02:03.2: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195720] pci 0001:02:03.2: bridge window [io  size 0x1000]: failed to assign
+[    0.195725] pci 0001:02:03.1: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195730] pci 0001:02:03.1: bridge window [io  size 0x1000]: failed to assign
+[    0.195735] pci 0001:02:03.0: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195740] pci 0001:02:03.0: bridge window [io  size 0x1000]: failed to assign
+[    0.195745] pci 0001:02:02.7: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195750] pci 0001:02:02.7: bridge window [io  size 0x1000]: failed to assign
+[    0.195755] pci 0001:02:02.6: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195760] pci 0001:02:02.6: bridge window [io  size 0x1000]: failed to assign
+[    0.195765] pci 0001:02:02.5: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195770] pci 0001:02:02.5: bridge window [io  size 0x1000]: failed to assign
+[    0.195776] pci 0001:02:02.4: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195781] pci 0001:02:02.4: bridge window [io  size 0x1000]: failed to assign
+[    0.195786] pci 0001:02:02.3: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195791] pci 0001:02:02.3: bridge window [io  size 0x1000]: failed to assign
+[    0.195796] pci 0001:02:02.2: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195801] pci 0001:02:02.2: bridge window [io  size 0x1000]: failed to assign
+[    0.195806] pci 0001:02:02.1: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195811] pci 0001:02:02.1: bridge window [io  size 0x1000]: failed to assign
+[    0.195816] pci 0001:02:02.0: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195821] pci 0001:02:02.0: bridge window [io  size 0x1000]: failed to assign
+[    0.195827] pci 0001:02:01.7: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195832] pci 0001:02:01.7: bridge window [io  size 0x1000]: failed to assign
+[    0.195837] pci 0001:02:01.6: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195842] pci 0001:02:01.6: bridge window [io  size 0x1000]: failed to assign
+[    0.195847] pci 0001:02:01.5: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195852] pci 0001:02:01.5: bridge window [io  size 0x1000]: failed to assign
+[    0.195857] pci 0001:02:01.4: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195862] pci 0001:02:01.4: bridge window [io  size 0x1000]: failed to assign
+[    0.195867] pci 0001:02:01.3: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195872] pci 0001:02:01.3: bridge window [io  size 0x1000]: failed to assign
+[    0.195878] pci 0001:02:01.2: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195883] pci 0001:02:01.2: bridge window [io  size 0x1000]: failed to assign
+[    0.195888] pci 0001:02:01.1: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195893] pci 0001:02:01.1: bridge window [io  size 0x1000]: failed to assign
+[    0.195898] pci 0001:02:01.0: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195903] pci 0001:02:01.0: bridge window [io  size 0x1000]: failed to assign
+[    0.195908] pci 0001:02:00.7: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195913] pci 0001:02:00.7: bridge window [io  size 0x1000]: failed to assign
+[    0.195918] pci 0001:02:00.6: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195923] pci 0001:02:00.6: bridge window [io  size 0x1000]: failed to assign
+[    0.195929] pci 0001:02:00.5: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195934] pci 0001:02:00.5: bridge window [io  size 0x1000]: failed to assign
+[    0.195939] pci 0001:02:00.4: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195944] pci 0001:02:00.4: bridge window [io  size 0x1000]: failed to assign
+[    0.195949] pci 0001:02:00.3: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195954] pci 0001:02:00.3: bridge window [io  size 0x1000]: failed to assign
+[    0.195959] pci 0001:02:00.2: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195964] pci 0001:02:00.2: bridge window [io  size 0x1000]: failed to assign
+[    0.195969] pci 0001:02:00.1: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195974] pci 0001:02:00.1: bridge window [io  size 0x1000]: failed to assign
+[    0.195979] pci 0001:02:00.0: bridge window [io  size 0x1000]: can't assign; no space
+[    0.195984] pci 0001:02:00.0: bridge window [io  size 0x1000]: failed to assign
+[    0.195993] pci 0001:02:00.0: PCI bridge to [bus 03]
+[    0.195997] pci 0001:02:00.0:   bridge window [mem 0xe2f00000-0xe2ffffff]
+[    0.196002] pci 0001:02:00.0:   bridge window [mem 0x1e005e00000-0x1e005ffffff 64bit pref]
+[    0.196008] pci 0001:02:00.1: PCI bridge to [bus 04]
+[    0.196012] pci 0001:02:00.1:   bridge window [mem 0xe2e00000-0xe2efffff]
+[    0.196017] pci 0001:02:00.1:   bridge window [mem 0x1e005c00000-0x1e005dfffff 64bit pref]
+[    0.196022] pci 0001:02:00.2: PCI bridge to [bus 05]
+[    0.196026] pci 0001:02:00.2:   bridge window [mem 0xe2d00000-0xe2dfffff]
+[    0.196031] pci 0001:02:00.2:   bridge window [mem 0x1e005a00000-0x1e005bfffff 64bit pref]
+[    0.196036] pci 0001:02:00.3: PCI bridge to [bus 06]
+[    0.196040] pci 0001:02:00.3:   bridge window [mem 0xe2c00000-0xe2cfffff]
+[    0.196045] pci 0001:02:00.3:   bridge window [mem 0x1e005800000-0x1e0059fffff 64bit pref]
+[    0.196051] pci 0001:02:00.4: PCI bridge to [bus 07]
+[    0.196055] pci 0001:02:00.4:   bridge window [mem 0xe2b00000-0xe2bfffff]
+[    0.196059] pci 0001:02:00.4:   bridge window [mem 0x1e005600000-0x1e0057fffff 64bit pref]
+[    0.196065] pci 0001:02:00.5: PCI bridge to [bus 08]
+[    0.196069] pci 0001:02:00.5:   bridge window [mem 0xe2a00000-0xe2afffff]
+[    0.196073] pci 0001:02:00.5:   bridge window [mem 0x1e005400000-0x1e0055fffff 64bit pref]
+[    0.196079] pci 0001:02:00.6: PCI bridge to [bus 09]
+[    0.196083] pci 0001:02:00.6:   bridge window [mem 0xe2900000-0xe29fffff]
+[    0.196087] pci 0001:02:00.6:   bridge window [mem 0x1e005200000-0x1e0053fffff 64bit pref]
+[    0.196093] pci 0001:02:00.7: PCI bridge to [bus 0a]
+[    0.196097] pci 0001:02:00.7:   bridge window [mem 0xe2800000-0xe28fffff]
+[    0.196101] pci 0001:02:00.7:   bridge window [mem 0x1e005000000-0x1e0051fffff 64bit pref]
+[    0.196107] pci 0001:02:01.0: PCI bridge to [bus 0b]
+[    0.196110] pci 0001:02:01.0:   bridge window [mem 0xe2700000-0xe27fffff]
+[    0.196115] pci 0001:02:01.0:   bridge window [mem 0x1e004e00000-0x1e004ffffff 64bit pref]
+[    0.196120] pci 0001:02:01.1: PCI bridge to [bus 0c]
+[    0.196124] pci 0001:02:01.1:   bridge window [mem 0xe2600000-0xe26fffff]
+[    0.196129] pci 0001:02:01.1:   bridge window [mem 0x1e004c00000-0x1e004dfffff 64bit pref]
+[    0.196134] pci 0001:02:01.2: PCI bridge to [bus 0d]
+[    0.196138] pci 0001:02:01.2:   bridge window [mem 0xe2500000-0xe25fffff]
+[    0.196143] pci 0001:02:01.2:   bridge window [mem 0x1e004a00000-0x1e004bfffff 64bit pref]
+[    0.196148] pci 0001:02:01.3: PCI bridge to [bus 0e]
+[    0.196152] pci 0001:02:01.3:   bridge window [mem 0xe2400000-0xe24fffff]
+[    0.196157] pci 0001:02:01.3:   bridge window [mem 0x1e004800000-0x1e0049fffff 64bit pref]
+[    0.196162] pci 0001:02:01.4: PCI bridge to [bus 0f]
+[    0.196166] pci 0001:02:01.4:   bridge window [mem 0xe2300000-0xe23fffff]
+[    0.196171] pci 0001:02:01.4:   bridge window [mem 0x1e004600000-0x1e0047fffff 64bit pref]
+[    0.196176] pci 0001:02:01.5: PCI bridge to [bus 10]
+[    0.196180] pci 0001:02:01.5:   bridge window [mem 0xe2200000-0xe22fffff]
+[    0.196185] pci 0001:02:01.5:   bridge window [mem 0x1e004400000-0x1e0045fffff 64bit pref]
+[    0.196190] pci 0001:02:01.6: PCI bridge to [bus 11]
+[    0.196194] pci 0001:02:01.6:   bridge window [mem 0xe2100000-0xe21fffff]
+[    0.196199] pci 0001:02:01.6:   bridge window [mem 0x1e004200000-0x1e0043fffff 64bit pref]
+[    0.196204] pci 0001:02:01.7: PCI bridge to [bus 12]
+[    0.196208] pci 0001:02:01.7:   bridge window [mem 0xe2000000-0xe20fffff]
+[    0.196212] pci 0001:02:01.7:   bridge window [mem 0x1e004000000-0x1e0041fffff 64bit pref]
+[    0.196218] pci 0001:02:02.0: PCI bridge to [bus 13]
+[    0.196222] pci 0001:02:02.0:   bridge window [mem 0xe1f00000-0xe1ffffff]
+[    0.196226] pci 0001:02:02.0:   bridge window [mem 0x1e003e00000-0x1e003ffffff 64bit pref]
+[    0.196232] pci 0001:02:02.1: PCI bridge to [bus 14]
+[    0.196236] pci 0001:02:02.1:   bridge window [mem 0xe1e00000-0xe1efffff]
+[    0.196241] pci 0001:02:02.1:   bridge window [mem 0x1e003c00000-0x1e003dfffff 64bit pref]
+[    0.196246] pci 0001:02:02.2: PCI bridge to [bus 15]
+[    0.196250] pci 0001:02:02.2:   bridge window [mem 0xe1d00000-0xe1dfffff]
+[    0.196254] pci 0001:02:02.2:   bridge window [mem 0x1e003a00000-0x1e003bfffff 64bit pref]
+[    0.196260] pci 0001:02:02.3: PCI bridge to [bus 16]
+[    0.196264] pci 0001:02:02.3:   bridge window [mem 0xe1c00000-0xe1cfffff]
+[    0.196269] pci 0001:02:02.3:   bridge window [mem 0x1e003800000-0x1e0039fffff 64bit pref]
+[    0.196274] pci 0001:02:02.4: PCI bridge to [bus 17]
+[    0.196278] pci 0001:02:02.4:   bridge window [mem 0xe1b00000-0xe1bfffff]
+[    0.196283] pci 0001:02:02.4:   bridge window [mem 0x1e003600000-0x1e0037fffff 64bit pref]
+[    0.196288] pci 0001:02:02.5: PCI bridge to [bus 18]
+[    0.196292] pci 0001:02:02.5:   bridge window [mem 0xe1a00000-0xe1afffff]
+[    0.196297] pci 0001:02:02.5:   bridge window [mem 0x1e003400000-0x1e0035fffff 64bit pref]
+[    0.196302] pci 0001:02:02.6: PCI bridge to [bus 19]
+[    0.196306] pci 0001:02:02.6:   bridge window [mem 0xe1900000-0xe19fffff]
+[    0.196311] pci 0001:02:02.6:   bridge window [mem 0x1e003200000-0x1e0033fffff 64bit pref]
+[    0.196316] pci 0001:02:02.7: PCI bridge to [bus 1a]
+[    0.196926] pci 0001:02:02.7:   bridge window [mem 0xe1800000-0xe18fffff]
+[    0.196931] pci 0001:02:02.7:   bridge window [mem 0x1e003000000-0x1e0031fffff 64bit pref]
+[    0.196937] pci 0001:02:03.0: PCI bridge to [bus 1b]
+[    0.196941] pci 0001:02:03.0:   bridge window [mem 0xe1700000-0xe17fffff]
+[    0.196945] pci 0001:02:03.0:   bridge window [mem 0x1e002e00000-0x1e002ffffff 64bit pref]
+[    0.196951] pci 0001:02:03.1: PCI bridge to [bus 1c]
+[    0.196955] pci 0001:02:03.1:   bridge window [mem 0xe1600000-0xe16fffff]
+[    0.196959] pci 0001:02:03.1:   bridge window [mem 0x1e002c00000-0x1e002dfffff 64bit pref]
+[    0.196965] pci 0001:02:03.2: PCI bridge to [bus 1d]
+[    0.196969] pci 0001:02:03.2:   bridge window [mem 0xe1500000-0xe15fffff]
+[    0.196973] pci 0001:02:03.2:   bridge window [mem 0x1e002a00000-0x1e002bfffff 64bit pref]
+[    0.196979] pci 0001:02:03.3: PCI bridge to [bus 1e]
+[    0.196982] pci 0001:02:03.3:   bridge window [mem 0xe1400000-0xe14fffff]
+[    0.196987] pci 0001:02:03.3:   bridge window [mem 0x1e002800000-0x1e0029fffff 64bit pref]
+[    0.196992] pci 0001:02:03.4: PCI bridge to [bus 1f]
+[    0.196996] pci 0001:02:03.4:   bridge window [mem 0xe1300000-0xe13fffff]
+[    0.197001] pci 0001:02:03.4:   bridge window [mem 0x1e002600000-0x1e0027fffff 64bit pref]
+[    0.197007] pci 0001:02:03.5: PCI bridge to [bus 20]
+[    0.197011] pci 0001:02:03.5:   bridge window [mem 0xe1200000-0xe12fffff]
+[    0.197015] pci 0001:02:03.5:   bridge window [mem 0x1e002400000-0x1e0025fffff 64bit pref]
+[    0.197021] pci 0001:02:03.6: PCI bridge to [bus 21]
+[    0.197025] pci 0001:02:03.6:   bridge window [mem 0xe1100000-0xe11fffff]
+[    0.197029] pci 0001:02:03.6:   bridge window [mem 0x1e002200000-0x1e0023fffff 64bit pref]
+[    0.197035] pci 0001:02:03.7: PCI bridge to [bus 22]
+[    0.197038] pci 0001:02:03.7:   bridge window [mem 0xe1000000-0xe10fffff]
+[    0.197043] pci 0001:02:03.7:   bridge window [mem 0x1e002000000-0x1e0021fffff 64bit pref]
+[    0.197048] pci 0001:02:04.0: PCI bridge to [bus 23]
+[    0.197052] pci 0001:02:04.0:   bridge window [mem 0xe0f00000-0xe0ffffff]
+[    0.197797] pci 0001:02:04.0:   bridge window [mem 0x1e001e00000-0x1e001ffffff 64bit pref]
+[    0.197803] pci 0001:02:04.1: PCI bridge to [bus 24]
+[    0.197807] pci 0001:02:04.1:   bridge window [mem 0xe0e00000-0xe0efffff]
+[    0.197811] pci 0001:02:04.1:   bridge window [mem 0x1e001c00000-0x1e001dfffff 64bit pref]
+[    0.197817] pci 0001:02:04.2: PCI bridge to [bus 25]
+[    0.197821] pci 0001:02:04.2:   bridge window [mem 0xe0d00000-0xe0dfffff]
+[    0.197825] pci 0001:02:04.2:   bridge window [mem 0x1e001a00000-0x1e001bfffff 64bit pref]
+[    0.197831] pci 0001:02:04.3: PCI bridge to [bus 26]
+[    0.197835] pci 0001:02:04.3:   bridge window [mem 0xe0c00000-0xe0cfffff]
+[    0.197839] pci 0001:02:04.3:   bridge window [mem 0x1e001800000-0x1e0019fffff 64bit pref]
+[    0.197845] pci 0001:02:04.4: PCI bridge to [bus 27]
+[    0.197849] pci 0001:02:04.4:   bridge window [mem 0xe0b00000-0xe0bfffff]
+[    0.197853] pci 0001:02:04.4:   bridge window [mem 0x1e001600000-0x1e0017fffff 64bit pref]
+[    0.197859] pci 0001:02:04.5: PCI bridge to [bus 28]
+[    0.197863] pci 0001:02:04.5:   bridge window [mem 0xe0a00000-0xe0afffff]
+[    0.197867] pci 0001:02:04.5:   bridge window [mem 0x1e001400000-0x1e0015fffff 64bit pref]
+[    0.197873] pci 0001:02:04.6: PCI bridge to [bus 29]
+[    0.197877] pci 0001:02:04.6:   bridge window [mem 0xe0900000-0xe09fffff]
+[    0.197881] pci 0001:02:04.6:   bridge window [mem 0x1e001200000-0x1e0013fffff 64bit pref]
+[    0.197887] pci 0001:02:04.7: PCI bridge to [bus 2a]
+[    0.197891] pci 0001:02:04.7:   bridge window [mem 0xe0800000-0xe08fffff]
+[    0.197895] pci 0001:02:04.7:   bridge window [mem 0x1e001000000-0x1e0011fffff 64bit pref]
+[    0.197901] pci 0001:02:05.0: PCI bridge to [bus 2b]
+[    0.197905] pci 0001:02:05.0:   bridge window [mem 0xe0700000-0xe07fffff]
+[    0.197909] pci 0001:02:05.0:   bridge window [mem 0x1e000e00000-0x1e000ffffff 64bit pref]
+[    0.197915] pci 0001:02:05.1: PCI bridge to [bus 2c]
+[    0.197919] pci 0001:02:05.1:   bridge window [mem 0xe0600000-0xe06fffff]
+[    0.197923] pci 0001:02:05.1:   bridge window [mem 0x1e000c00000-0x1e000dfffff 64bit pref]
+[    0.197929] pci 0001:02:05.2: PCI bridge to [bus 2d]
+[    0.197933] pci 0001:02:05.2:   bridge window [mem 0xe0500000-0xe05fffff]
+[    0.197937] pci 0001:02:05.2:   bridge window [mem 0x1e000a00000-0x1e000bfffff 64bit pref]
+[    0.197943] pci 0001:02:05.3: PCI bridge to [bus 2e]
+[    0.197946] pci 0001:02:05.3:   bridge window [mem 0xe0400000-0xe04fffff]
+[    0.198671] pci 0001:02:05.3:   bridge window [mem 0x1e000800000-0x1e0009fffff 64bit pref]
+[    0.198677] pci 0001:02:05.4: PCI bridge to [bus 2f]
+[    0.198681] pci 0001:02:05.4:   bridge window [mem 0xe0300000-0xe03fffff]
+[    0.198685] pci 0001:02:05.4:   bridge window [mem 0x1e000600000-0x1e0007fffff 64bit pref]
+[    0.198691] pci 0001:02:05.5: PCI bridge to [bus 30]
+[    0.198695] pci 0001:02:05.5:   bridge window [mem 0xe0200000-0xe02fffff]
+[    0.198699] pci 0001:02:05.5:   bridge window [mem 0x1e000400000-0x1e0005fffff 64bit pref]
+[    0.198705] pci 0001:02:05.6: PCI bridge to [bus 31]
+[    0.198709] pci 0001:02:05.6:   bridge window [mem 0xe0100000-0xe01fffff]
+[    0.198713] pci 0001:02:05.6:   bridge window [mem 0x1e000200000-0x1e0003fffff 64bit pref]
+[    0.198719] pci 0001:02:05.7: PCI bridge to [bus 32]
+[    0.198723] pci 0001:02:05.7:   bridge window [mem 0xe0000000-0xe00fffff]
+[    0.198727] pci 0001:02:05.7:   bridge window [mem 0x1e000000000-0x1e0001fffff 64bit pref]
+[    0.198732] pci 0001:01:00.0: PCI bridge to [bus 02-32]
+[    0.198736] pci 0001:01:00.0:   bridge window [mem 0xe0000000-0xe2ffffff]
+[    0.198741] pci 0001:01:00.0:   bridge window [mem 0x1e000000000-0x1e005ffffff 64bit pref]
+[    0.198746] pci 0001:00:00.0: PCI bridge to [bus 01-32]
+[    0.198751] pci 0001:00:00.0:   bridge window [mem 0xe0000000-0xe2ffffff]
+[    0.198755] pci 0001:00:00.0:   bridge window [mem 0x1e000000000-0x1e005ffffff 64bit pref]
+[    0.198762] pci_bus 0001:00: resource 4 [mem 0xe0000000-0xffffffff window]
+[    0.198767] pci_bus 0001:00: resource 5 [mem 0x1e000000000-0x1ffffffffff window]
+[    0.198773] pci_bus 0001:01: resource 0 [io  size 0x30000]
+[    0.198777] pci_bus 0001:01: resource 1 [mem 0xe0000000-0xe2ffffff]
+[    0.198781] pci_bus 0001:01: resource 2 [mem 0x1e000000000-0x1e005ffffff 64bit pref]
+[    0.198786] pci_bus 0001:02: resource 0 [io  size 0x30000]
+[    0.198790] pci_bus 0001:02: resource 1 [mem 0xe0000000-0xe2ffffff]
+[    0.198795] pci_bus 0001:02: resource 2 [mem 0x1e000000000-0x1e005ffffff 64bit pref]
+[    0.198800] pci_bus 0001:03: resource 0 [io  size 0x1000]
+[    0.198804] pci_bus 0001:03: resource 1 [mem 0xe2f00000-0xe2ffffff]
+[    0.198808] pci_bus 0001:03: resource 2 [mem 0x1e005e00000-0x1e005ffffff 64bit pref]
+[    0.198814] pci_bus 0001:04: resource 0 [io  size 0x1000]
+[    0.198820] pci_bus 0001:04: resource 1 [mem 0xe2e00000-0xe2efffff]
+[    0.198824] pci_bus 0001:04: resource 2 [mem 0x1e005c00000-0x1e005dfffff 64bit pref]
+[    0.198829] pci_bus 0001:05: resource 0 [io  size 0x1000]
+[    0.198833] pci_bus 0001:05: resource 1 [mem 0xe2d00000-0xe2dfffff]
+[    0.198838] pci_bus 0001:05: resource 2 [mem 0x1e005a00000-0x1e005bfffff 64bit pref]
+[    0.198843] pci_bus 0001:06: resource 0 [io  size 0x1000]
+[    0.198847] pci_bus 0001:06: resource 1 [mem 0xe2c00000-0xe2cfffff]
+[    0.198851] pci_bus 0001:06: resource 2 [mem 0x1e005800000-0x1e0059fffff 64bit pref]
+[    0.198856] pci_bus 0001:07: resource 0 [io  size 0x1000]
+[    0.198860] pci_bus 0001:07: resource 1 [mem 0xe2b00000-0xe2bfffff]
+[    0.198865] pci_bus 0001:07: resource 2 [mem 0x1e005600000-0x1e0057fffff 64bit pref]
+[    0.198870] pci_bus 0001:08: resource 0 [io  size 0x1000]
+[    0.198874] pci_bus 0001:08: resource 1 [mem 0xe2a00000-0xe2afffff]
+[    0.198878] pci_bus 0001:08: resource 2 [mem 0x1e005400000-0x1e0055fffff 64bit pref]
+[    0.198883] pci_bus 0001:09: resource 0 [io  size 0x1000]
+[    0.198887] pci_bus 0001:09: resource 1 [mem 0xe2900000-0xe29fffff]
+[    0.198891] pci_bus 0001:09: resource 2 [mem 0x1e005200000-0x1e0053fffff 64bit pref]
+[    0.198897] pci_bus 0001:0a: resource 0 [io  size 0x1000]
+[    0.198900] pci_bus 0001:0a: resource 1 [mem 0xe2800000-0xe28fffff]
+[    0.198905] pci_bus 0001:0a: resource 2 [mem 0x1e005000000-0x1e0051fffff 64bit pref]
+[    0.198910] pci_bus 0001:0b: resource 0 [io  size 0x1000]
+[    0.198914] pci_bus 0001:0b: resource 1 [mem 0xe2700000-0xe27fffff]
+[    0.198918] pci_bus 0001:0b: resource 2 [mem 0x1e004e00000-0x1e004ffffff 64bit pref]
+[    0.198923] pci_bus 0001:0c: resource 0 [io  size 0x1000]
+[    0.198927] pci_bus 0001:0c: resource 1 [mem 0xe2600000-0xe26fffff]
+[    0.198932] pci_bus 0001:0c: resource 2 [mem 0x1e004c00000-0x1e004dfffff 64bit pref]
+[    0.198937] pci_bus 0001:0d: resource 0 [io  size 0x1000]
+[    0.198941] pci_bus 0001:0d: resource 1 [mem 0xe2500000-0xe25fffff]
+[    0.198945] pci_bus 0001:0d: resource 2 [mem 0x1e004a00000-0x1e004bfffff 64bit pref]
+[    0.198950] pci_bus 0001:0e: resource 0 [io  size 0x1000]
+[    0.198954] pci_bus 0001:0e: resource 1 [mem 0xe2400000-0xe24fffff]
+[    0.198958] pci_bus 0001:0e: resource 2 [mem 0x1e004800000-0x1e0049fffff 64bit pref]
+[    0.198964] pci_bus 0001:0f: resource 0 [io  size 0x1000]
+[    0.198967] pci_bus 0001:0f: resource 1 [mem 0xe2300000-0xe23fffff]
+[    0.198972] pci_bus 0001:0f: resource 2 [mem 0x1e004600000-0x1e0047fffff 64bit pref]
+[    0.198977] pci_bus 0001:10: resource 0 [io  size 0x1000]
+[    0.198981] pci_bus 0001:10: resource 1 [mem 0xe2200000-0xe22fffff]
+[    0.198985] pci_bus 0001:10: resource 2 [mem 0x1e004400000-0x1e0045fffff 64bit pref]
+[    0.198990] pci_bus 0001:11: resource 0 [io  size 0x1000]
+[    0.198994] pci_bus 0001:11: resource 1 [mem 0xe2100000-0xe21fffff]
+[    0.198999] pci_bus 0001:11: resource 2 [mem 0x1e004200000-0x1e0043fffff 64bit pref]
+[    0.199004] pci_bus 0001:12: resource 0 [io  size 0x1000]
+[    0.199008] pci_bus 0001:12: resource 1 [mem 0xe2000000-0xe20fffff]
+[    0.199012] pci_bus 0001:12: resource 2 [mem 0x1e004000000-0x1e0041fffff 64bit pref]
+[    0.199017] pci_bus 0001:13: resource 0 [io  size 0x1000]
+[    0.199021] pci_bus 0001:13: resource 1 [mem 0xe1f00000-0xe1ffffff]
+[    0.199025] pci_bus 0001:13: resource 2 [mem 0x1e003e00000-0x1e003ffffff 64bit pref]
+[    0.199031] pci_bus 0001:14: resource 0 [io  size 0x1000]
+[    0.199034] pci_bus 0001:14: resource 1 [mem 0xe1e00000-0xe1efffff]
+[    0.199039] pci_bus 0001:14: resource 2 [mem 0x1e003c00000-0x1e003dfffff 64bit pref]
+[    0.199044] pci_bus 0001:15: resource 0 [io  size 0x1000]
+[    0.199048] pci_bus 0001:15: resource 1 [mem 0xe1d00000-0xe1dfffff]
+[    0.199052] pci_bus 0001:15: resource 2 [mem 0x1e003a00000-0x1e003bfffff 64bit pref]
+[    0.199057] pci_bus 0001:16: resource 0 [io  size 0x1000]
+[    0.199061] pci_bus 0001:16: resource 1 [mem 0xe1c00000-0xe1cfffff]
+[    0.199066] pci_bus 0001:16: resource 2 [mem 0x1e003800000-0x1e0039fffff 64bit pref]
+[    0.199071] pci_bus 0001:17: resource 0 [io  size 0x1000]
+[    0.199075] pci_bus 0001:17: resource 1 [mem 0xe1b00000-0xe1bfffff]
+[    0.199079] pci_bus 0001:17: resource 2 [mem 0x1e003600000-0x1e0037fffff 64bit pref]
+[    0.199084] pci_bus 0001:18: resource 0 [io  size 0x1000]
+[    0.199088] pci_bus 0001:18: resource 1 [mem 0xe1a00000-0xe1afffff]
+[    0.199092] pci_bus 0001:18: resource 2 [mem 0x1e003400000-0x1e0035fffff 64bit pref]
+[    0.199098] pci_bus 0001:19: resource 0 [io  size 0x1000]
+[    0.199101] pci_bus 0001:19: resource 1 [mem 0xe1900000-0xe19fffff]
+[    0.199106] pci_bus 0001:19: resource 2 [mem 0x1e003200000-0x1e0033fffff 64bit pref]
+[    0.199111] pci_bus 0001:1a: resource 0 [io  size 0x1000]
+[    0.199115] pci_bus 0001:1a: resource 1 [mem 0xe1800000-0xe18fffff]
+[    0.199119] pci_bus 0001:1a: resource 2 [mem 0x1e003000000-0x1e0031fffff 64bit pref]
+[    0.199124] pci_bus 0001:1b: resource 0 [io  size 0x1000]
+[    0.199128] pci_bus 0001:1b: resource 1 [mem 0xe1700000-0xe17fffff]
+[    0.199133] pci_bus 0001:1b: resource 2 [mem 0x1e002e00000-0x1e002ffffff 64bit pref]
+[    0.199138] pci_bus 0001:1c: resource 0 [io  size 0x1000]
+[    0.199142] pci_bus 0001:1c: resource 1 [mem 0xe1600000-0xe16fffff]
+[    0.199146] pci_bus 0001:1c: resource 2 [mem 0x1e002c00000-0x1e002dfffff 64bit pref]
+[    0.199151] pci_bus 0001:1d: resource 0 [io  size 0x1000]
+[    0.199155] pci_bus 0001:1d: resource 1 [mem 0xe1500000-0xe15fffff]
+[    0.199160] pci_bus 0001:1d: resource 2 [mem 0x1e002a00000-0x1e002bfffff 64bit pref]
+[    0.199165] pci_bus 0001:1e: resource 0 [io  size 0x1000]
+[    0.199168] pci_bus 0001:1e: resource 1 [mem 0xe1400000-0xe14fffff]
+[    0.199173] pci_bus 0001:1e: resource 2 [mem 0x1e002800000-0x1e0029fffff 64bit pref]
+[    0.199178] pci_bus 0001:1f: resource 0 [io  size 0x1000]
+[    0.199182] pci_bus 0001:1f: resource 1 [mem 0xe1300000-0xe13fffff]
+[    0.199186] pci_bus 0001:1f: resource 2 [mem 0x1e002600000-0x1e0027fffff 64bit pref]
+[    0.199192] pci_bus 0001:20: resource 0 [io  size 0x1000]
+[    0.199195] pci_bus 0001:20: resource 1 [mem 0xe1200000-0xe12fffff]
+[    0.199200] pci_bus 0001:20: resource 2 [mem 0x1e002400000-0x1e0025fffff 64bit pref]
+[    0.199205] pci_bus 0001:21: resource 0 [io  size 0x1000]
+[    0.199209] pci_bus 0001:21: resource 1 [mem 0xe1100000-0xe11fffff]
+[    0.199213] pci_bus 0001:21: resource 2 [mem 0x1e002200000-0x1e0023fffff 64bit pref]
+[    0.199218] pci_bus 0001:22: resource 0 [io  size 0x1000]
+[    0.199222] pci_bus 0001:22: resource 1 [mem 0xe1000000-0xe10fffff]
+[    0.199226] pci_bus 0001:22: resource 2 [mem 0x1e002000000-0x1e0021fffff 64bit pref]
+[    0.199232] pci_bus 0001:23: resource 0 [io  size 0x1000]
+[    0.199236] pci_bus 0001:23: resource 1 [mem 0xe0f00000-0xe0ffffff]
+[    0.199240] pci_bus 0001:23: resource 2 [mem 0x1e001e00000-0x1e001ffffff 64bit pref]
+[    0.199245] pci_bus 0001:24: resource 0 [io  size 0x1000]
+[    0.199249] pci_bus 0001:24: resource 1 [mem 0xe0e00000-0xe0efffff]
+[    0.199253] pci_bus 0001:24: resource 2 [mem 0x1e001c00000-0x1e001dfffff 64bit pref]
+[    0.199259] pci_bus 0001:25: resource 0 [io  size 0x1000]
+[    0.199262] pci_bus 0001:25: resource 1 [mem 0xe0d00000-0xe0dfffff]
+[    0.199267] pci_bus 0001:25: resource 2 [mem 0x1e001a00000-0x1e001bfffff 64bit pref]
+[    0.199272] pci_bus 0001:26: resource 0 [io  size 0x1000]
+[    0.199276] pci_bus 0001:26: resource 1 [mem 0xe0c00000-0xe0cfffff]
+[    0.199280] pci_bus 0001:26: resource 2 [mem 0x1e001800000-0x1e0019fffff 64bit pref]
+[    0.199285] pci_bus 0001:27: resource 0 [io  size 0x1000]
+[    0.199289] pci_bus 0001:27: resource 1 [mem 0xe0b00000-0xe0bfffff]
+[    0.199294] pci_bus 0001:27: resource 2 [mem 0x1e001600000-0x1e0017fffff 64bit pref]
+[    0.199299] pci_bus 0001:28: resource 0 [io  size 0x1000]
+[    0.199303] pci_bus 0001:28: resource 1 [mem 0xe0a00000-0xe0afffff]
+[    0.199307] pci_bus 0001:28: resource 2 [mem 0x1e001400000-0x1e0015fffff 64bit pref]
+[    0.199312] pci_bus 0001:29: resource 0 [io  size 0x1000]
+[    0.199316] pci_bus 0001:29: resource 1 [mem 0xe0900000-0xe09fffff]
+[    0.199321] pci_bus 0001:29: resource 2 [mem 0x1e001200000-0x1e0013fffff 64bit pref]
+[    0.199326] pci_bus 0001:2a: resource 0 [io  size 0x1000]
+[    0.199329] pci_bus 0001:2a: resource 1 [mem 0xe0800000-0xe08fffff]
+[    0.199334] pci_bus 0001:2a: resource 2 [mem 0x1e001000000-0x1e0011fffff 64bit pref]
+[    0.199339] pci_bus 0001:2b: resource 0 [io  size 0x1000]
+[    0.199343] pci_bus 0001:2b: resource 1 [mem 0xe0700000-0xe07fffff]
+[    0.199347] pci_bus 0001:2b: resource 2 [mem 0x1e000e00000-0x1e000ffffff 64bit pref]
+[    0.199353] pci_bus 0001:2c: resource 0 [io  size 0x1000]
+[    0.199356] pci_bus 0001:2c: resource 1 [mem 0xe0600000-0xe06fffff]
+[    0.199361] pci_bus 0001:2c: resource 2 [mem 0x1e000c00000-0x1e000dfffff 64bit pref]
+[    0.199366] pci_bus 0001:2d: resource 0 [io  size 0x1000]
+[    0.199370] pci_bus 0001:2d: resource 1 [mem 0xe0500000-0xe05fffff]
+[    0.199374] pci_bus 0001:2d: resource 2 [mem 0x1e000a00000-0x1e000bfffff 64bit pref]
+[    0.199379] pci_bus 0001:2e: resource 0 [io  size 0x1000]
+[    0.199383] pci_bus 0001:2e: resource 1 [mem 0xe0400000-0xe04fffff]
+[    0.199388] pci_bus 0001:2e: resource 2 [mem 0x1e000800000-0x1e0009fffff 64bit pref]
+[    0.199393] pci_bus 0001:2f: resource 0 [io  size 0x1000]
+[    0.199396] pci_bus 0001:2f: resource 1 [mem 0xe0300000-0xe03fffff]
+[    0.199401] pci_bus 0001:2f: resource 2 [mem 0x1e000600000-0x1e0007fffff 64bit pref]
+[    0.199406] pci_bus 0001:30: resource 0 [io  size 0x1000]
+[    0.199410] pci_bus 0001:30: resource 1 [mem 0xe0200000-0xe02fffff]
+[    0.199414] pci_bus 0001:30: resource 2 [mem 0x1e000400000-0x1e0005fffff 64bit pref]
+[    0.199419] pci_bus 0001:31: resource 0 [io  size 0x1000]
+[    0.199423] pci_bus 0001:31: resource 1 [mem 0xe0100000-0xe01fffff]
+[    0.199428] pci_bus 0001:31: resource 2 [mem 0x1e000200000-0x1e0003fffff 64bit pref]
+[    0.199433] pci_bus 0001:32: resource 0 [io  size 0x1000]
+[    0.199437] pci_bus 0001:32: resource 1 [mem 0xe0000000-0xe00fffff]
+[    0.199441] pci_bus 0001:32: resource 2 [mem 0x1e000000000-0x1e0001fffff 64bit pref]
+[    0.217854] xen:balloon: Initialising balloon driver
+[    0.217974] iommu: Default domain type: Passthrough (set via kernel command line)
+[    0.218213] pps_core: LinuxPPS API ver. 1 registered
+[    0.218218] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.218225] PTP clock support registered
+[    0.218244] scmi_core: SCMI protocol bus registered
+[    0.218469] NetLabel: Initializing
+[    0.218473] NetLabel:  domain hash size = 128
+[    0.218477] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[    0.218493] NetLabel:  unlabeled traffic allowed by default
+[    0.218575] vgaarb: loaded
+[    0.218674] clocksource: Switched to clocksource arch_sys_counter
+[    0.218796] VFS: Disk quotas dquot_6.6.0
+[    0.218807] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.219008] AppArmor: AppArmor Filesystem Enabled
+[    0.219043] acpi PNP0C02:00: Could not reserve [mem 0xe010000000-0xe01fffffff window]
+[    0.219062] pnp: PnP ACPI init
+[    0.219128] pnp: PnP ACPI: found 0 devices
+[    0.220858] NET: Registered PF_INET protocol family
+[    0.220923] IP idents hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[    0.223130] tcp_listen_portaddr_hash hash table entries: 32768 (order: 7, 524288 bytes, linear)
+[    0.223292] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.223372] TCP established hash table entries: 524288 (order: 10, 4194304 bytes, linear)
+[    0.224624] TCP bind hash table entries: 65536 (order: 9, 2097152 bytes, linear)
+[    0.225214] TCP: Hash tables configured (established 524288 bind 65536)
+[    0.225306] MPTCP token hash table entries: 65536 (order: 9, 1572864 bytes, linear)
+[    0.225456] UDP hash table entries: 32768 (order: 9, 2097152 bytes, linear)
+[    0.226237] UDP-Lite hash table entries: 32768 (order: 9, 2097152 bytes, linear)
+[    0.227040] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.227056] NET: Registered PF_XDP protocol family
+[    0.227166] PCI: CLS 0 bytes, default 64
+[    0.227337] kvm [1]: HYP mode not available
+[    0.227572] Initialise system trusted keyrings
+[    0.227584] Key type blacklist registered
+[    0.227624] workingset: timestamp_bits=42 max_order=24 bucket_order=0
+[    0.227780] fuse: init (API version 7.45)
+[    0.227919] integrity: Platform Keyring initialized
+[    0.227926] integrity: Machine keyring initialized
+[    0.240078] Key type asymmetric registered
+[    0.240082] Asymmetric key parser 'x509' registered
+[    0.240098] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 246)
+[    0.240469] pl061_gpio ARMH0061:00: PL061 GPIO chip registered
+[    0.241559] input: Power Button as /devices/platform/PNP0C0C:00/input/input0
+[    0.241583] ACPI: button: Power Button [PWRB]
+[    0.242143] xen:xen_evtchn: Event-channel device installed
+[    0.242591] Serial: AMBA driver
+[    0.242610] msm_serial: driver initialized
+[    0.242669] arm-smmu-v3 arm-smmu-v3.0.auto: option mask 0x0
+[    0.242689] arm-smmu-v3 arm-smmu-v3.0.auto: oas 48-bit (features 0x00100d4f)
+[    0.242787] arm-smmu-v3 arm-smmu-v3.0.auto: allocated 65536 entries for cmdq
+[    0.242842] arm-smmu-v3 arm-smmu-v3.0.auto: allocated 32768 entries for evtq
+[    0.243128] pci 0001:00:00.0: Adding to iommu group 0
+[    0.243177] pci 0001:01:00.0: Adding to iommu group 1
+[    0.243225] pci 0001:02:00.0: Adding to iommu group 2
+[    0.243249] pci 0001:02:00.1: Adding to iommu group 3
+[    0.243270] pci 0001:02:00.2: Adding to iommu group 4
+[    0.243291] pci 0001:02:00.3: Adding to iommu group 5
+[    0.243313] pci 0001:02:00.4: Adding to iommu group 6
+[    0.243336] pci 0001:02:00.5: Adding to iommu group 7
+[    0.243357] pci 0001:02:00.6: Adding to iommu group 8
+[    0.243377] pci 0001:02:00.7: Adding to iommu group 9
+[    0.243400] pci 0001:02:01.0: Adding to iommu group 10
+[    0.243422] pci 0001:02:01.1: Adding to iommu group 11
+[    0.243444] pci 0001:02:01.2: Adding to iommu group 12
+[    0.243467] pci 0001:02:01.3: Adding to iommu group 13
+[    0.243489] pci 0001:02:01.4: Adding to iommu group 14
+[    0.243510] pci 0001:02:01.5: Adding to iommu group 15
+[    0.243531] pci 0001:02:01.6: Adding to iommu group 16
+[    0.243552] pci 0001:02:01.7: Adding to iommu group 17
+[    0.243574] pci 0001:02:02.0: Adding to iommu group 18
+[    0.243595] pci 0001:02:02.1: Adding to iommu group 19
+[    0.243618] pci 0001:02:02.2: Adding to iommu group 20
+[    0.243639] pci 0001:02:02.3: Adding to iommu group 21
+[    0.243660] pci 0001:02:02.4: Adding to iommu group 22
+[    0.243683] pci 0001:02:02.5: Adding to iommu group 23
+[    0.243704] pci 0001:02:02.6: Adding to iommu group 24
+[    0.243726] pci 0001:02:02.7: Adding to iommu group 25
+[    0.243748] pci 0001:02:03.0: Adding to iommu group 26
+[    0.243769] pci 0001:02:03.1: Adding to iommu group 27
+[    0.244583] pci 0001:02:03.2: Adding to iommu group 28
+[    0.244604] pci 0001:02:03.3: Adding to iommu group 29
+[    0.244625] pci 0001:02:03.4: Adding to iommu group 30
+[    0.244646] pci 0001:02:03.5: Adding to iommu group 31
+[    0.244667] pci 0001:02:03.6: Adding to iommu group 32
+[    0.244689] pci 0001:02:03.7: Adding to iommu group 33
+[    0.244712] pci 0001:02:04.0: Adding to iommu group 34
+[    0.244733] pci 0001:02:04.1: Adding to iommu group 35
+[    0.244754] pci 0001:02:04.2: Adding to iommu group 36
+[    0.244776] pci 0001:02:04.3: Adding to iommu group 37
+[    0.244798] pci 0001:02:04.4: Adding to iommu group 38
+[    0.244819] pci 0001:02:04.5: Adding to iommu group 39
+[    0.244841] pci 0001:02:04.6: Adding to iommu group 40
+[    0.244862] pci 0001:02:04.7: Adding to iommu group 41
+[    0.244883] pci 0001:02:05.0: Adding to iommu group 42
+[    0.244905] pci 0001:02:05.1: Adding to iommu group 43
+[    0.244926] pci 0001:02:05.2: Adding to iommu group 44
+[    0.244947] pci 0001:02:05.3: Adding to iommu group 45
+[    0.244968] pci 0001:02:05.4: Adding to iommu group 46
+[    0.244989] pci 0001:02:05.5: Adding to iommu group 47
+[    0.245011] pci 0001:02:05.6: Adding to iommu group 48
+[    0.245032] pci 0001:02:05.7: Adding to iommu group 49
+[    0.245080] pci 0001:03:00.0: Adding to iommu group 50
+[    0.245130] pci 0001:04:00.0: Adding to iommu group 51
+[    0.245174] pci 0001:16:00.0: Adding to iommu group 52
+[    0.245221] pci 0001:17:00.0: Adding to iommu group 53
+[    0.245266] pci 0001:24:00.0: Adding to iommu group 54
+[    0.245897] Key type psk registered
+[    0.246215] SMCCC: SOC_ID: ARCH_SOC_ID not implemented, skipping ....
+[    0.246237] initcall armv8_pmu_driver_init blacklisted
+[    0.246375] NET: Registered PF_INET6 protocol family
+[    0.246494] nvme nvme0: pci function 0001:04:00.0
+[    0.246768] nvme nvme1: pci function 0001:16:00.0
+[    0.247771] Segment Routing with IPv6
+[    0.247779] In-situ OAM (IOAM) with IPv6
+[    0.247795] mip6: Mobile IPv6
+[    0.247801] NET: Registered PF_PACKET protocol family
+[    0.247819] nvme nvme2: pci function 0001:17:00.0
+[    0.250071] registered taskstats version 1
+[    0.250145] Loading compiled-in X.509 certificates
+[    0.250563] Loaded X.509 cert 'Build time autogenerated kernel key: 98da29e66f2ba6e8d2eb2f86b1b222b7b6862ba8'
+[    0.253354] Demotion targets for Node 0: null
+[    0.253399] Key type .fscrypt registered
+[    0.253403] Key type fscrypt-provisioning registered
+[    0.253731] nvme nvme0: 2/0/0 default/read/poll queues
+[    0.253842] nvme nvme2: 2/0/0 default/read/poll queues
+[    0.253931] nvme nvme1: 2/0/0 default/read/poll queues
+[    0.254062] Key type encrypted registered
+[    0.254068] AppArmor: AppArmor sha256 policy hashing enabled
+[    0.254075] ima: secureboot mode unknown
+[    0.254080] ima: No TPM chip found, activating TPM-bypass!
+[    0.254084] ima: Allocated hash algorithm: sha256
+[    0.254097] ima: No architecture policies found
+[    0.254118] evm: Initialising EVM extended attributes:
+[    0.254122] evm: security.selinux
+[    0.254125] evm: security.SMACK64 (disabled)
+[    0.254129] evm: security.SMACK64EXEC (disabled)
+[    0.254132] evm: security.SMACK64TRANSMUTE (disabled)
+[    0.254136] evm: security.SMACK64MMAP (disabled)
+[    0.254139] evm: security.apparmor
+[    0.254142] evm: security.ima
+[    0.254145] evm: security.capability
+[    0.254148] evm: HMAC attrs: 0x1
+[    0.254157] integrity: Couldn't get size: 0x8000000000000003
+[    0.254161] integrity: MODSIGN: Couldn't get UEFI db list
+[    0.254165] integrity: Couldn't get size: 0x8000000000000003
+[    0.254170] integrity: Couldn't get UEFI dbx list
+[    0.254345] ACPI: \_SB_.L10B: Enabled at IRQ 4177
+[    0.254442] pcieport 0001:00:00.0: PME: Signaling with IRQ 34
+[    0.254699] pcieport 0001:02:00.0: pciehp: Slot #0 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.255738] pcieport 0001:02:00.1: pciehp: Slot #1 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.256768] pcieport 0001:02:00.2: pciehp: Slot #2 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.257791] pcieport 0001:02:00.3: pciehp: Slot #3 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.258830] pcieport 0001:02:00.4: pciehp: Slot #4 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.259054] pcieport 0001:02:00.5: pciehp: Slot #5 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.259652]  nvme0n1: p1 p15
+[    0.260082] pcieport 0001:02:00.6: pciehp: Slot #6 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.260394]  nvme2n1: p1
+[    0.261106] pcieport 0001:02:00.7: pciehp: Slot #7 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.262129] pcieport 0001:02:01.0: pciehp: Slot #8 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.263163] pcieport 0001:02:01.1: pciehp: Slot #9 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.264236] pcieport 0001:02:01.2: pciehp: Slot #10 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.264454] pcieport 0001:02:01.3: pciehp: Slot #11 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.265472] pcieport 0001:02:01.4: pciehp: Slot #12 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.266496] pcieport 0001:02:01.5: pciehp: Slot #13 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.267617] pcieport 0001:02:01.6: pciehp: Slot #14 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.268642] pcieport 0001:02:01.7: pciehp: Slot #15 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.269673] pcieport 0001:02:02.0: pciehp: Slot #16 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.269894] pcieport 0001:02:02.1: pciehp: Slot #17 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.270919] pcieport 0001:02:02.2: pciehp: Slot #18 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.271942] pcieport 0001:02:02.3: pciehp: Slot #19 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.272968] pcieport 0001:02:02.4: pciehp: Slot #20 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.273991] pcieport 0001:02:02.5: pciehp: Slot #21 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.275029] pcieport 0001:02:02.6: pciehp: Slot #22 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.275249] pcieport 0001:02:02.7: pciehp: Slot #23 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.276274] pcieport 0001:02:03.0: pciehp: Slot #24 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.277303] pcieport 0001:02:03.1: pciehp: Slot #25 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.278330] pcieport 0001:02:03.2: pciehp: Slot #26 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.279355] pcieport 0001:02:03.3: pciehp: Slot #27 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.280378] pcieport 0001:02:03.4: pciehp: Slot #28 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.281406] pcieport 0001:02:03.5: pciehp: Slot #29 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.281630] pcieport 0001:02:03.6: pciehp: Slot #30 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.282658] pcieport 0001:02:03.7: pciehp: Slot #31 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.283701] pcieport 0001:02:04.0: pciehp: Slot #32 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.284726] pcieport 0001:02:04.1: pciehp: Slot #33 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.285753] pcieport 0001:02:04.2: pciehp: Slot #34 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.286782] pcieport 0001:02:04.3: pciehp: Slot #35 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.287003] pcieport 0001:02:04.4: pciehp: Slot #36 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.287977] pcieport 0001:02:04.5: pciehp: Slot #37 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.289003] pcieport 0001:02:04.6: pciehp: Slot #38 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.290021] pcieport 0001:02:04.7: pciehp: Slot #39 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.291055] pcieport 0001:02:05.0: pciehp: Slot #40 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.292079] pcieport 0001:02:05.1: pciehp: Slot #41 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.292299] pcieport 0001:02:05.2: pciehp: Slot #42 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.293319] pcieport 0001:02:05.3: pciehp: Slot #43 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.294392] pcieport 0001:02:05.4: pciehp: Slot #44 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.295432] pcieport 0001:02:05.5: pciehp: Slot #45 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.296461] pcieport 0001:02:05.6: pciehp: Slot #46 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.297483] pcieport 0001:02:05.7: pciehp: Slot #47 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.297645] ACPI: \_SB_.L10A: Enabled at IRQ 4176
+[    0.298577] serial 0001:03:00.0: Couldn't register serial port 0, irq 83, type 2, error -22
+[    0.298737] clk: Not disabling unused clocks
+[    0.298743] PM: genpd: Disabling unused power domains
+[    0.300707] EXT4-fs (nvme0n1p1): Supports (experimental) DIO atomic writes awu_min: 4096, awu_max: 4096
+[    0.302918] EXT4-fs (nvme0n1p1): mounted filesystem 3e300188-f188-4445-a54b-3b79a9b8d160 r/w with ordered data mode. Quota mode: none.
+[    0.302938] VFS: Mounted root (ext4 filesystem) on device 259:3.
+[    0.304194] devtmpfs: mounted
+[    0.304248] VFS: Pivoted into new rootfs
+[    0.305186] Freeing unused kernel memory: 6336K
+[    0.431224] Checked W+X mappings: passed, no W+X pages found
+[    0.431238] Run /sbin/init as init process
+[    0.431242]   with arguments:
+[    0.431245]     /sbin/init
+[    0.431248]   with environment:
+[    0.431251]     HOME=/
+[    0.431253]     TERM=linux
+[    0.436796] Not activating Mandatory Access Control as /sbin/tomoyo-init does not exist.
+[    0.552092] systemd[1]: System time advanced to timestamp on /var/lib/systemd/timesync/clock: Thu 2026-09-10 13:35:43 UTC
+[    0.558512] systemd[1]: Failed to find module 'autofs4'
+[    0.590279] systemd[1]: systemd 257.13-1~deb13u1 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +IPE +SMACK +SECCOMP +GCRYPT -GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LIBFDISK +PCRE2 +PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD +BPF_FRAMEWORK +BTF -XKBCOMMON -UTMP +SYSVINIT +LIBARCHIVE)
+[    0.590302] systemd[1]: Detected architecture arm64.
+[    0.594847] systemd[1]: Hostname set to <ip-172-31-17-191>.
+[    0.656585] systemd[1]: bpf-restrict-fs: Failed to load BPF object: No such process
+[    0.683509] systemd-sysv-generator[188]: SysV service '/etc/init.d/xencommons' lacks a native systemd unit file, automatically generating a unit file for compatibility.
+[    0.683524] systemd-sysv-generator[188]: Please update package to include a native systemd unit file.
+[    0.683532] systemd-sysv-generator[188]: ⚠️ This compatibility logic is deprecated, expect removal soon. ⚠️
+[    0.950825] systemd[1]: Condition check resulted in -.slice - Root Slice being skipped.
+[    0.950842] systemd[1]: Condition check resulted in system.slice - System Slice being skipped.
+[    0.956019] systemd[1]: Queued start job for default target graphical.target.
+[    0.971528] systemd[1]: Created slice system-getty.slice - Slice /system/getty.
+[    0.971897] systemd[1]: Created slice system-modprobe.slice - Slice /system/modprobe.
+[    0.972193] systemd[1]: Created slice system-serial\x2dgetty.slice - Slice /system/serial-getty.
+[    0.972491] systemd[1]: Created slice system-systemd\x2dfsck.slice - Slice /system/systemd-fsck.
+[    0.972705] systemd[1]: Created slice user.slice - User and Session Slice.
+[    0.972794] systemd[1]: Started systemd-ask-password-console.path - Dispatch Password Requests to Console Directory Watch.
+[    0.972858] systemd[1]: Started systemd-ask-password-wall.path - Forward Password Requests to Wall Directory Watch.
+[    0.972917] systemd[1]: Starting of proc-sys-fs-binfmt_misc.automount - Arbitrary Executable File Formats File System Automount Point unsupported.
+[    0.972962] systemd[1]: Expecting device dev-disk-by\x2dpartuuid-7b4a860e\x2da1dc\x2d4b21\x2da83a\x2d4d64c4e6f084.device - /dev/disk/by-partuuid/7b4a860e-a1dc-4b21-a83a-4d64c4e6f084...
+[    0.972998] systemd[1]: Expecting device dev-hvc0.device - /dev/hvc0...
+[    0.973041] systemd[1]: Reached target paths.target - Path Units.
+[    0.973074] systemd[1]: Reached target remote-fs.target - Remote File Systems.
+[    0.973105] systemd[1]: Reached target slices.target - Slice Units.
+[    0.973144] systemd[1]: Reached target swap.target - Swaps.
+[    0.974284] systemd[1]: Listening on systemd-creds.socket - Credential Encryption/Decryption.
+[    0.974394] systemd[1]: Listening on systemd-initctl.socket - initctl Compatibility Named Pipe.
+[    0.974497] systemd[1]: Listening on systemd-journald-dev-log.socket - Journal Socket (/dev/log).
+[    0.974595] systemd[1]: Listening on systemd-journald.socket - Journal Sockets.
+[    0.974743] systemd[1]: Listening on systemd-networkd.socket - Network Service Netlink Socket.
+[    0.974809] systemd[1]: systemd-pcrextend.socket - TPM PCR Measurements skipped, unmet condition check ConditionSecurity=measured-uki
+[    0.974828] systemd[1]: systemd-pcrlock.socket - Make TPM PCR Policy skipped, unmet condition check ConditionSecurity=measured-uki
+[    0.974885] systemd[1]: Listening on systemd-udevd-control.socket - udev Control Socket.
+[    0.974958] systemd[1]: Listening on systemd-udevd-kernel.socket - udev Kernel Socket.
+[    0.976272] systemd[1]: Mounting dev-hugepages.mount - Huge Pages File System...
+[    0.976850] systemd[1]: Mounting dev-mqueue.mount - POSIX Message Queue File System...
+[    0.977474] systemd[1]: Mounting run-lock.mount - Legacy Locks Directory /run/lock...
+[    0.978060] systemd[1]: Mounting sys-kernel-debug.mount - Kernel Debug File System...
+[    0.978678] systemd[1]: Mounting sys-kernel-tracing.mount - Kernel Trace File System...
+[    0.979980] systemd[1]: Mounting tmp.mount - Temporary Directory /tmp...
+[    0.980116] systemd[1]: kmod-static-nodes.service - Create List of Static Device Nodes skipped, unmet condition check ConditionFileNotEmpty=/lib/modules/7.0.0-rc1+/modules.devname
+[    0.980823] systemd[1]: Starting modprobe@configfs.service - Load Kernel Module configfs...
+[    0.981629] systemd[1]: Starting modprobe@drm.service - Load Kernel Module drm...
+[    0.982929] systemd[1]: Starting modprobe@efi_pstore.service - Load Kernel Module efi_pstore...
+[    0.984152] systemd[1]: Starting modprobe@fuse.service - Load Kernel Module fuse...
+[    0.985232] systemd[1]: Starting modprobe@nvme_fabrics.service - Load Kernel Module nvme_fabrics...
+[    0.985318] systemd[1]: netplan-ovs-cleanup.service - OpenVSwitch configuration for cleanup skipped, unmet condition check ConditionFileIsExecutable=/usr/bin/ovs-vsctl
+[    0.985373] systemd[1]: systemd-fsck-root.service - File System Check on Root Device skipped, unmet condition check ConditionPathIsReadWrite=!/
+[    0.985404] systemd[1]: systemd-hibernate-clear.service - Clear Stale Hibernate Storage Info skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/HibernateLocation-8cf2644b-4b0b-428f-9387-6d876050dc67
+[    0.986648] systemd[1]: Starting systemd-journald.service - Journal Service...
+[    0.989162] systemd[1]: Starting systemd-modules-load.service - Load Kernel Modules...
+[    0.989765] systemd[1]: Starting systemd-network-generator.service - Generate Network Units from Kernel Command Line...
+[    0.989838] systemd[1]: systemd-pcrmachine.service - TPM PCR Machine ID Measurement skipped, unmet condition check ConditionSecurity=measured-uki
+[    0.990408] systemd[1]: Starting systemd-remount-fs.service - Remount Root and Kernel File Systems...
+[    0.991034] systemd[1]: Starting systemd-tmpfiles-setup-dev-early.service - Create Static Device Nodes in /dev gracefully...
+[    0.991104] systemd[1]: systemd-tpm2-setup-early.service - Early TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-uki
+[    0.991697] systemd[1]: Starting systemd-udev-load-credentials.service - Load udev Rules from Credentials...
+[    0.992317] systemd[1]: Starting systemd-udev-trigger.service - Coldplug All udev Devices...
+[    0.993716] systemd[1]: Mounted dev-hugepages.mount - Huge Pages File System.
+[    0.994107] systemd[1]: Mounted dev-mqueue.mount - POSIX Message Queue File System.
+[    0.994278] systemd[1]: Mounted run-lock.mount - Legacy Locks Directory /run/lock.
+[    0.994397] systemd[1]: Mounted sys-kernel-debug.mount - Kernel Debug File System.
+[    0.994510] systemd[1]: Mounted sys-kernel-tracing.mount - Kernel Trace File System.
+[    0.994608] systemd[1]: Mounted tmp.mount - Temporary Directory /tmp.
+[    0.994837] systemd[1]: modprobe@configfs.service: Deactivated successfully.
+[    0.994984] systemd[1]: Finished modprobe@configfs.service - Load Kernel Module configfs.
+[    0.995254] systemd[1]: modprobe@drm.service: Deactivated successfully.
+[    0.995388] systemd[1]: Finished modprobe@drm.service - Load Kernel Module drm.
+[    0.995926] systemd[1]: modprobe@efi_pstore.service: Deactivated successfully.
+[    0.996057] systemd[1]: Finished modprobe@efi_pstore.service - Load Kernel Module efi_pstore.
+[    0.996553] systemd[1]: modprobe@fuse.service: Deactivated successfully.
+[    0.996691] systemd[1]: Finished modprobe@fuse.service - Load Kernel Module fuse.
+[    0.996930] systemd[1]: modprobe@nvme_fabrics.service: Deactivated successfully.
+[    0.997057] systemd[1]: Finished modprobe@nvme_fabrics.service - Load Kernel Module nvme_fabrics.
+[    0.997843] systemd[1]: Mounting sys-fs-fuse-connections.mount - FUSE Control File System...
+[    0.997947] systemd[1]: sys-kernel-config.mount - Kernel Configuration File System skipped, unmet condition check ConditionPathExists=/sys/kernel/config
+[    0.998805] systemd[1]: Finished systemd-network-generator.service - Generate Network Units from Kernel Command Line.
+[    0.999128] systemd[1]: Finished systemd-modules-load.service - Load Kernel Modules.
+[    0.999254] systemd[1]: Reached target network-pre.target - Preparation for Network.
+[    0.999894] systemd[1]: Starting systemd-sysctl.service - Apply Kernel Variables...
+[    1.002906] systemd[1]: Mounted sys-fs-fuse-connections.mount - FUSE Control File System.
+[    1.005873] systemd[1]: Finished systemd-udev-load-credentials.service - Load udev Rules from Credentials.
+[    1.005913] systemd-journald[220]: Collecting audit messages is disabled.
+[    1.012074] systemd[1]: Finished systemd-sysctl.service - Apply Kernel Variables.
+[    1.020993] systemd[1]: Finished systemd-tmpfiles-setup-dev-early.service - Create Static Device Nodes in /dev gracefully.
+[    1.074698] EXT4-fs (nvme0n1p1): re-mounted 3e300188-f188-4445-a54b-3b79a9b8d160.
+[    1.075484] systemd[1]: Finished systemd-remount-fs.service - Remount Root and Kernel File Systems.
+[    1.076285] systemd[1]: Starting systemd-growfs-root.service - Grow Root File System...
+[    1.076977] systemd[1]: systemd-hwdb-update.service - Rebuild Hardware Database skipped, unmet condition check ConditionNeedsUpdate=/etc
+[    1.077020] systemd[1]: systemd-pstore.service - Platform Persistent Storage Archival skipped, unmet condition check ConditionDirectoryNotEmpty=/sys/fs/pstore
+[    1.077637] systemd[1]: Starting systemd-random-seed.service - Load/Save OS Random Seed...
+[    1.077722] systemd[1]: systemd-sysusers.service - Create System Users skipped, no trigger condition checks were met.
+[    1.078837] systemd[1]: Starting systemd-resolved.service - Network Name Resolution...
+[    1.079941] systemd[1]: Starting systemd-timesyncd.service - Network Time Synchronization...
+[    1.095212] systemd[1]: Starting systemd-tmpfiles-setup-dev.service - Create Static Device Nodes in /dev...
+[    1.095283] systemd[1]: systemd-tpm2-setup.service - TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-uki
+[    1.104099] systemd[1]: Finished systemd-tmpfiles-setup-dev.service - Create Static Device Nodes in /dev.
+[    1.105100] systemd[1]: Starting systemd-udevd.service - Rule-based Manager for Device Events and Files...
+[    1.105604] systemd[1]: Finished systemd-random-seed.service - Load/Save OS Random Seed.
+[    1.111539] EXT4-fs (nvme0n1p1): resizing filesystem from 5210107 to 5210107 blocks
+[    1.120568] systemd[1]: Finished systemd-udev-trigger.service - Coldplug All udev Devices.
+[    1.122551] systemd[1]: Started systemd-journald.service - Journal Service.
+[    1.131789] systemd-journald[220]: Received client request to flush runtime journal.
+[    1.161278] systemd-journald[220]: /var/log/journal/01f48d11f33f48a799a98c0a0117cf33/system.journal: Realtime clock jumped backwards relative to last journal entry, rotating.
+[    1.161294] systemd-journald[220]: Rotating system journal.
+[    1.327048] nvme nvme0: using unchecked data buffer
+[    2.105627] audit: type=1400 audit(1789047344.833:2): apparmor="STATUS" operation="profile_load" profile="unconfined" name="buildah" pid=357 comm="apparmor_parser"
+[    2.105666] audit: type=1400 audit(1789047344.833:3): apparmor="STATUS" operation="profile_load" profile="unconfined" name="brave" pid=356 comm="apparmor_parser"
+[    2.105703] audit: type=1400 audit(1789047344.833:4): apparmor="STATUS" operation="profile_load" profile="unconfined" name="Discord" pid=351 comm="apparmor_parser"
+[    2.105747] audit: type=1400 audit(1789047344.833:5): apparmor="STATUS" operation="profile_load" profile="unconfined" name="balena-etcher" pid=355 comm="apparmor_parser"
+[    2.105779] audit: type=1400 audit(1789047344.833:6): apparmor="STATUS" operation="profile_load" profile="unconfined" name="QtWebEngineProcess" pid=353 comm="apparmor_parser"
+[    2.105821] audit: type=1400 audit(1789047344.833:7): apparmor="STATUS" operation="profile_load" profile="unconfined" name="1password" pid=350 comm="apparmor_parser"
+[    2.105852] audit: type=1400 audit(1789047344.833:8): apparmor="STATUS" operation="profile_load" profile="unconfined" name=4D6F6E676F444220436F6D70617373 pid=352 comm="apparmor_parser"
+[    2.107645] audit: type=1400 audit(1789047344.837:9): apparmor="STATUS" operation="profile_load" profile="unconfined" name="cam" pid=359 comm="apparmor_parser"
+[    2.107681] audit: type=1400 audit(1789047344.837:10): apparmor="STATUS" operation="profile_load" profile="unconfined" name="busybox" pid=358 comm="apparmor_parser"
+[ 1917.677394] EXT4-fs (nvme1n1): Supports (experimental) DIO atomic writes awu_min: 4096, awu_max: 4096
+[ 1917.969656] EXT4-fs (nvme1n1): orphan cleanup on readonly fs
+[ 1917.970140] EXT4-fs (nvme1n1): mounted filesystem 1acc0ab1-b676-4e3c-a4e9-9a0d6d6b42d1 ro with ordered data mode. Quota mode: none.

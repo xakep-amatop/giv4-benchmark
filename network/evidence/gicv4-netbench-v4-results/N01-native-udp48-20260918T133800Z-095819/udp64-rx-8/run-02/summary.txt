@@ -1,0 +1,44 @@
+=== FLOW RESULTS ===
+flow 0 q15 cpu0/0 0.100 Gbit/s receiver
+flow 1 q6 cpu1/1 0.100 Gbit/s receiver
+flow 2 q11 cpu2/2 0.100 Gbit/s receiver
+flow 3 q2 cpu3/3 0.100 Gbit/s receiver
+flow 4 q5 cpu4/4 0.100 Gbit/s receiver
+flow 5 q12 cpu5/5 0.100 Gbit/s receiver
+flow 6 q1 cpu6/6 0.100 Gbit/s receiver
+flow 7 q8 cpu7/7 0.100 Gbit/s receiver
+=== GENERATOR: per-flow offered-load check ===
+generator_load_status: PASS
+flow 0 generator CPU8 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=19.30%
+flow 1 generator CPU9 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=19.20%
+flow 2 generator CPU10 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=19.30%
+flow 3 generator CPU11 sender=0.100000 Gbit/s target_ratio=1.0000 iperf_process_CPU=18.95%
+flow 4 generator CPU12 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=18.78%
+flow 5 generator CPU13 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=18.78%
+flow 6 generator CPU14 sender=0.100000 Gbit/s target_ratio=1.0000 iperf_process_CPU=18.89%
+flow 7 generator CPU15 sender=0.100000 Gbit/s target_ratio=1.0000 iperf_process_CPU=19.25%
+Generator ENA TX packets by queue (includes control traffic): q0=5859402, q1=5859386, q2=5859399, q3=5859400, q4=5859400, q5=5859392, q6=5859400, q7=5859398
+Sender CPU pinning does not guarantee a separate ENA TX queue per flow.
+=== SUMMARY (application goodput; CPU/IRQ explicitly use snapshot envelopes) ===
+generator_load_status                    PASS
+target_sender_gbps                       0.8
+sender_gbps                              0.7999952513642061
+sender_min_rate_ratio                    0.9999910973989159
+gen_iperf_max_cpu_pct                    19.302030927656705
+generator_cpu_accounting_warning         False
+receiver_gbps                            0.799987648195982
+receiver_bytes                           3000001280
+tcp_retransmits                          unavailable
+iperf_udp_loss_pct                       0.0
+ena_rx_pps_envelope                      1560908.078194543
+ena_data_irq_per_s_envelope              564195.5936129015
+packets_per_data_irq                     2.7666060051909884
+dom0_avg_cpus_envelope                   unavailable
+dom0_cpu_s_per_gib                       unavailable
+linux_accounted_busy_cores               2.5667017441712803
+linux_cpu_accounting_warning             False
+gen_pps_allowance_exceeded               0
+dut_pps_allowance_exceeded               0
+gen_bw_out_allowance_exceeded            0
+dut_bw_in_allowance_exceeded             0
+udp_no_ports                             0

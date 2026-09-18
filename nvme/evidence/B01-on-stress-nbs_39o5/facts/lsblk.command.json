@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "lsblk",
+    "-b",
+    "-O",
+    "-J"
+  ],
+  "before": {
+    "utc": "2026-09-10T15:10:35Z",
+    "monotonic_ns": 5692462806684
+  },
+  "after": {
+    "utc": "2026-09-10T15:10:35Z",
+    "monotonic_ns": 5692470381790
+  },
+  "returncode": 0
+}

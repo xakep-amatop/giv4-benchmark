@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "ip",
+    "route",
+    "show",
+    "table",
+    "all"
+  ],
+  "before": {
+    "utc": "2026-09-10T15:36:09Z",
+    "monotonic_ns": 671894194616
+  },
+  "after": {
+    "utc": "2026-09-10T15:36:09Z",
+    "monotonic_ns": 671895592085
+  },
+  "returncode": 0
+}

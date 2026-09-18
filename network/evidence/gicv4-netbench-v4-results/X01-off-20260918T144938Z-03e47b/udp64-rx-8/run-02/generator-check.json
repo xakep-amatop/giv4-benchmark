@@ -1,0 +1,388 @@
+{
+  "schema": "generator-qualification-v1",
+  "run_dir": "/root/gicv4-netbench-v4-results/X01-off-20260918T144938Z-03e47b/udp64-rx-8/run-02",
+  "load_status": "PASS",
+  "evidence_status": "VALID",
+  "protocol": "udp",
+  "tolerance_pct": 2.0,
+  "sender_gbps": 0.7999954795458869,
+  "target_gbps": 0.8,
+  "min_rate_ratio": 0.999991297395702,
+  "max_iperf_cpu_pct": 19.833056289345187,
+  "errors": [],
+  "warnings": [
+    "Generator /proc/stat accounting differs from wall time by >10%; this is not proof of CPU overload"
+  ],
+  "flows": [
+    {
+      "id": 0,
+      "gen_cpu": 8,
+      "sender_gbps": 0.09999931627122485,
+      "sender_bytes": 374999936.0,
+      "sender_s": 30.0002,
+      "target_gbps": 0.1,
+      "rate_ratio": 0.9999931627122486,
+      "rate_error_pct": -0.0006837287751415566,
+      "client_cpu_pct": 19.833056289345187,
+      "client_cpu_near_saturation": false,
+      "load_status": "PASS",
+      "errors": [],
+      "sender_interval_count": 30,
+      "sender_interval_min_gbps": 0.09998476115395401,
+      "sender_interval_max_gbps": 0.10000550588110195,
+      "sender_intervals_outside_tolerance": 0
+    },
+    {
+      "id": 1,
+      "gen_cpu": 9,
+      "sender_gbps": 0.0999991297395702,
+      "sender_bytes": 374999424.0,
+      "sender_s": 30.000215,
+      "target_gbps": 0.1,
+      "rate_ratio": 0.999991297395702,
+      "rate_error_pct": -0.0008702604297972094,
+      "client_cpu_pct": 19.15368217505805,
+      "client_cpu_near_saturation": false,
+      "load_status": "PASS",
+      "errors": [],
+      "sender_interval_count": 30,
+      "sender_interval_min_gbps": 0.09997924425795417,
+      "sender_interval_max_gbps": 0.10000551717436154,
+      "sender_intervals_outside_tolerance": 0
+    },
+    {
+      "id": 2,
+      "gen_cpu": 10,
+      "sender_gbps": 0.09999931735954672,
+      "sender_bytes": 375011840.0,
+      "sender_s": 30.001152,
+      "target_gbps": 0.1,
+      "rate_ratio": 0.9999931735954672,
+      "rate_error_pct": -0.0006826404532755959,
+      "client_cpu_pct": 19.663182028277465,
+      "client_cpu_near_saturation": false,
+      "load_status": "PASS",
+      "errors": [],
+      "sender_interval_count": 30,
+      "sender_interval_min_gbps": 0.09998016130109959,
+      "sender_interval_max_gbps": 0.10000591058278167,
+      "sender_intervals_outside_tolerance": 0
+    },
+    {
+      "id": 3,
+      "gen_cpu": 11,
+      "sender_gbps": 0.09999955788016605,
+      "sender_bytes": 375009792.0,
+      "sender_s": 30.000916,
+      "target_gbps": 0.1,
+      "rate_ratio": 0.9999955788016606,
+      "rate_error_pct": -0.00044211983394326637,
+      "client_cpu_pct": 18.99997093458121,
+      "client_cpu_near_saturation": false,
+      "load_status": "PASS",
+      "errors": [],
+      "sender_interval_count": 30,
+      "sender_interval_min_gbps": 0.09998676329464895,
+      "sender_interval_max_gbps": 0.10000566777949349,
+      "sender_intervals_outside_tolerance": 0
+    },
+    {
+      "id": 4,
+      "gen_cpu": 12,
+      "sender_gbps": 0.09999953774225491,
+      "sender_bytes": 375005504.0,
+      "sender_s": 30.000579,
+      "target_gbps": 0.1,
+      "rate_ratio": 0.9999953774225492,
+      "rate_error_pct": -0.00046225774508190653,
+      "client_cpu_pct": 18.788281502466006,
+      "client_cpu_near_saturation": false,
+      "load_status": "PASS",
+      "errors": [],
+      "sender_interval_count": 30,
+      "sender_interval_min_gbps": 0.09998604876355202,
+      "sender_interval_max_gbps": 0.10000035732825818,
+      "sender_intervals_outside_tolerance": 0
+    },
+    {
+      "id": 5,
+      "gen_cpu": 13,
+      "sender_gbps": 0.099999556807032,
+      "sender_bytes": 375004288.0,
+      "sender_s": 30.000476,
+      "target_gbps": 0.1,
+      "rate_ratio": 0.9999955680703201,
+      "rate_error_pct": -0.00044319296799155694,
+      "client_cpu_pct": 18.72832420422349,
+      "client_cpu_near_saturation": false,
+      "load_status": "PASS",
+      "errors": [],
+      "sender_interval_count": 30,
+      "sender_interval_min_gbps": 0.09999216232364538,
+      "sender_interval_max_gbps": 0.10000556644099194,
+      "sender_intervals_outside_tolerance": 0
+    },
+    {
+      "id": 6,
+      "gen_cpu": 14,
+      "sender_gbps": 0.0999994872085807,
+      "sender_bytes": 375004352.0,
+      "sender_s": 30.000502,
+      "target_gbps": 0.1,
+      "rate_ratio": 0.9999948720858071,
+      "rate_error_pct": -0.0005127914192937233,
+      "client_cpu_pct": 19.351339344477537,
+      "client_cpu_near_saturation": false,
+      "load_status": "PASS",
+      "errors": [],
+      "sender_interval_count": 30,
+      "sender_interval_min_gbps": 0.0999846850321956,
+      "sender_interval_max_gbps": 0.1000046613347613,
+      "sender_intervals_outside_tolerance": 0
+    },
+    {
+      "id": 7,
+      "gen_cpu": 15,
+      "sender_gbps": 0.0999995765375115,
+      "sender_bytes": 375002112.0,
+      "sender_s": 30.000296,
+      "target_gbps": 0.1,
+      "rate_ratio": 0.999995765375115,
+      "rate_error_pct": -0.00042346248849689516,
+      "client_cpu_pct": 19.23900636136323,
+      "client_cpu_near_saturation": false,
+      "load_status": "PASS",
+      "errors": [],
+      "sender_interval_count": 30,
+      "sender_interval_min_gbps": 0.09998757317154922,
+      "sender_interval_max_gbps": 0.10000204633015451,
+      "sender_intervals_outside_tolerance": 0
+    }
+  ],
+  "generator": {
+    "cpu_accounting_warning": true,
+    "cpu": {
+      "elapsed_s": 30.04065913100021,
+      "per_cpu": {
+        "cpu0": {
+          "accounted_busy_pct": 0.798917223997705,
+          "accounted_total_to_wall_ratio": 0.9460511460839491,
+          "accounting_warning": false,
+          "user_pct": 0.0,
+          "system_pct": 0.0,
+          "softirq_pct": 0.798917223997705,
+          "steal_pct": 0.0
+        },
+        "cpu1": {
+          "accounted_busy_pct": 0.5326114826651367,
+          "accounted_total_to_wall_ratio": 0.947382674790612,
+          "accounting_warning": false,
+          "user_pct": 0.0,
+          "system_pct": 0.0,
+          "softirq_pct": 0.5326114826651367,
+          "steal_pct": 0.0
+        },
+        "cpu2": {
+          "accounted_busy_pct": 0.5658997003317078,
+          "accounted_total_to_wall_ratio": 0.9433880886706234,
+          "accounting_warning": false,
+          "user_pct": 0.0,
+          "system_pct": 0.0,
+          "softirq_pct": 0.5658997003317078,
+          "steal_pct": 0.0
+        },
+        "cpu3": {
+          "accounted_busy_pct": 0.5658997003317078,
+          "accounted_total_to_wall_ratio": 0.9470497926139462,
+          "accounting_warning": false,
+          "user_pct": 0.0,
+          "system_pct": 0.03328821766657104,
+          "softirq_pct": 0.5326114826651367,
+          "steal_pct": 0.0
+        },
+        "cpu4": {
+          "accounted_busy_pct": 0.5326114826651367,
+          "accounted_total_to_wall_ratio": 0.9477155569672776,
+          "accounting_warning": false,
+          "user_pct": 0.0,
+          "system_pct": 0.0,
+          "softirq_pct": 0.5326114826651367,
+          "steal_pct": 0.0
+        },
+        "cpu5": {
+          "accounted_busy_pct": 0.4660350473319947,
+          "accounted_total_to_wall_ratio": 0.9463840282606147,
+          "accounting_warning": false,
+          "user_pct": 0.0,
+          "system_pct": 0.0,
+          "softirq_pct": 0.46603504733199463,
+          "steal_pct": 0.0
+        },
+        "cpu6": {
+          "accounted_busy_pct": 0.6324761356648498,
+          "accounted_total_to_wall_ratio": 0.9440538530239548,
+          "accounting_warning": false,
+          "user_pct": 0.0,
+          "system_pct": 0.0,
+          "softirq_pct": 0.6324761356648498,
+          "steal_pct": 0.0
+        },
+        "cpu7": {
+          "accounted_busy_pct": 0.5326114826651367,
+          "accounted_total_to_wall_ratio": 0.947382674790612,
+          "accounting_warning": false,
+          "user_pct": 0.0,
+          "system_pct": 0.0,
+          "softirq_pct": 0.5326114826651367,
+          "steal_pct": 0.0
+        },
+        "cpu8": {
+          "accounted_busy_pct": 33.42137053723732,
+          "accounted_total_to_wall_ratio": 1.1241431106001043,
+          "accounting_warning": true,
+          "user_pct": 6.05845561531593,
+          "system_pct": 27.362914921921398,
+          "softirq_pct": 0.0,
+          "steal_pct": 0.0
+        },
+        "cpu9": {
+          "accounted_busy_pct": 20.239236341275195,
+          "accounted_total_to_wall_ratio": 1.00031094088046,
+          "accounting_warning": false,
+          "user_pct": 3.4286864196568176,
+          "system_pct": 16.810549921618378,
+          "softirq_pct": 0.0,
+          "steal_pct": 0.0
+        },
+        "cpu10": {
+          "accounted_busy_pct": 31.623806783242493,
+          "accounted_total_to_wall_ratio": 1.1088305304734816,
+          "accounting_warning": true,
+          "user_pct": 5.892014526983075,
+          "system_pct": 25.731792256259418,
+          "softirq_pct": 0.0,
+          "steal_pct": 0.0
+        },
+        "cpu11": {
+          "accounted_busy_pct": 22.66927623093488,
+          "accounted_total_to_wall_ratio": 1.0259428684837195,
+          "accounting_warning": false,
+          "user_pct": 4.46062116732052,
+          "system_pct": 18.208655063614362,
+          "softirq_pct": 0.0,
+          "steal_pct": 0.0
+        },
+        "cpu12": {
+          "accounted_busy_pct": 18.54153724028007,
+          "accounted_total_to_wall_ratio": 0.9866627716371658,
+          "accounting_warning": false,
+          "user_pct": 4.0278743376550965,
+          "system_pct": 14.513662902624976,
+          "softirq_pct": 0.0,
+          "steal_pct": 0.0
+        },
+        "cpu13": {
+          "accounted_busy_pct": 19.906354164609485,
+          "accounted_total_to_wall_ratio": 1.0006438230571255,
+          "accounting_warning": false,
+          "user_pct": 4.660350473319946,
+          "system_pct": 15.246003691289538,
+          "softirq_pct": 0.0,
+          "steal_pct": 0.0
+        },
+        "cpu14": {
+          "accounted_busy_pct": 24.133957808264007,
+          "accounted_total_to_wall_ratio": 1.036927980313688,
+          "accounting_warning": false,
+          "user_pct": 4.627062255653375,
+          "system_pct": 19.506895552610633,
+          "softirq_pct": 0.0,
+          "steal_pct": 0.0
+        },
+        "cpu15": {
+          "accounted_busy_pct": 24.666569290929143,
+          "accounted_total_to_wall_ratio": 1.0432527416703365,
+          "accounting_warning": false,
+          "user_pct": 4.527197602653662,
+          "system_pct": 20.13937168827548,
+          "softirq_pct": 0.0,
+          "steal_pct": 0.0
+        }
+      }
+    },
+    "sampled_cpu": {
+      "interval_count": 29,
+      "max_accounted_busy_pct": {
+        "cpu0": 1.998742622995479,
+        "cpu1": 1.9987312433836686,
+        "cpu2": 1.9986548822794712,
+        "cpu3": 1.9987117423380434,
+        "cpu4": 1.9987312433836686,
+        "cpu5": 1.998702408419331,
+        "cpu6": 1.9987313232813584,
+        "cpu7": 1.998727984526206,
+        "cpu8": 96.9387840303635,
+        "cpu9": 80.94558914394806,
+        "cpu10": 95.93816363222608,
+        "cpu11": 88.94383277012733,
+        "cpu12": 77.94760436083888,
+        "cpu13": 75.94894783876609,
+        "cpu14": 89.94320167765686,
+        "cpu15": 85.94223044913004
+      },
+      "accounting_warning_cpus": [
+        "cpu10",
+        "cpu11",
+        "cpu12",
+        "cpu13",
+        "cpu14",
+        "cpu15",
+        "cpu8",
+        "cpu9"
+      ],
+      "interval_seconds_range": [
+        0.5,
+        2.0
+      ]
+    },
+    "tx_queue_packets": {
+      "0": 5859398,
+      "1": 5859378,
+      "2": 5859576,
+      "3": 5859551,
+      "4": 5859484,
+      "5": 5859460,
+      "6": 5859473,
+      "7": 5859419
+    },
+    "active_tx_queues": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "max_tx_queue_fraction": 0.12500231729680036,
+    "allowance_deltas": {
+      "pps_allowance_exceeded": 0,
+      "bw_out_allowance_exceeded": 0,
+      "bw_in_allowance_exceeded": 0,
+      "conntrack_allowance_exceeded": 0,
+      "linklocal_allowance_exceeded": 0
+    },
+    "qdisc_drop_deltas": {
+      "fq_codel:0:::3": 0.0,
+      "fq_codel:0:::5": 0.0,
+      "fq_codel:0:::2": 0.0,
+      "fq_codel:0:::6": 0.0,
+      "mq:0::root": 0.0,
+      "fq_codel:0:::7": 0.0,
+      "fq_codel:0:::8": 0.0,
+      "fq_codel:0:::1": 0.0,
+      "fq_codel:0:::4": 0.0
+    }
+  }
+}

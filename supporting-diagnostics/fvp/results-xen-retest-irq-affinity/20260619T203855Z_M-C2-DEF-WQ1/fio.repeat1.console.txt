@@ -1,0 +1,12 @@
+==> OUTDIR   : /run/wakeup-results/20260619T203855Z_M-C2-DEF-WQ1/embedded-bench/repeat1
+==> LABEL    : M-C2-DEF-WQ1_wakeup_qd1_r1
+==> NVME_DEV : /dev/vda
+==> NS_DEV   : /dev/vda
+==> CTRL_DEV : /dev/vda
+==> fio eng  : libaio
+==> runtime  : 20s (ramp 0s)
+==> Running matrix: rw=(randread) bs=(4k) qd=(1) nj=(1)
+==> WARNING: default is raw /dev/vda; any write workload WILL overwrite it.
+==> For safety: FILE_MODE=1 (or set ALLOW_DESTRUCTIVE=1 for raw writes)
+==> fio: randread_bs4k_qd1_nj1
+==> DONE: /run/wakeup-results/20260619T203855Z_M-C2-DEF-WQ1/embedded-bench/repeat1

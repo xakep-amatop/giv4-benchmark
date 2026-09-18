@@ -1,0 +1,122 @@
+{
+  "args": {
+    "target": "/mnt/ebs-test/nvme-read.bin",
+    "expected_serial": "vol0ecf37c8b59a83bcf",
+    "mode": "off",
+    "label": "normal",
+    "block_id": "B02",
+    "scenario": "normal",
+    "cpus": "1",
+    "irq_cpus": "1",
+    "hog_cpus": "",
+    "observer_cpus": "0",
+    "cases": null,
+    "size": "4294967296",
+    "runtime": 180,
+    "warmup": 15,
+    "repeats": 3,
+    "seed": 271828,
+    "output_parent": "/dev/shm/aws-tests/B02-off-d4ae8c24-59de-47ce-9ae0-db01d83b15fd",
+    "ebs_metadata": "/home/admin/single-efi/ebs-metadata.json",
+    "vendor_stats": false,
+    "dry_run": false,
+    "command": "fio"
+  },
+  "host": "ip-172-31-17-191",
+  "boot_id": "d4ae8c24-59de-47ce-9ae0-db01d83b15fd",
+  "start": {
+    "utc": "2026-09-10T17:13:09Z",
+    "monotonic_ns": 305137410037
+  },
+  "plan": [
+    {
+      "repeat": 1,
+      "case": [
+        "4k",
+        4,
+        1
+      ]
+    },
+    {
+      "repeat": 1,
+      "case": [
+        "4k",
+        1,
+        1
+      ]
+    },
+    {
+      "repeat": 1,
+      "case": [
+        "4k",
+        16,
+        1
+      ]
+    },
+    {
+      "repeat": 2,
+      "case": [
+        "4k",
+        16,
+        1
+      ]
+    },
+    {
+      "repeat": 2,
+      "case": [
+        "4k",
+        4,
+        1
+      ]
+    },
+    {
+      "repeat": 2,
+      "case": [
+        "4k",
+        1,
+        1
+      ]
+    },
+    {
+      "repeat": 3,
+      "case": [
+        "4k",
+        4,
+        1
+      ]
+    },
+    {
+      "repeat": 3,
+      "case": [
+        "4k",
+        16,
+        1
+      ]
+    },
+    {
+      "repeat": 3,
+      "case": [
+        "4k",
+        1,
+        1
+      ]
+    }
+  ],
+  "ebs_metadata": {
+    "volume_id": "vol-0ecf37c8b59a83bcf",
+    "volume_type": "gp3",
+    "size_gib": 160,
+    "provisioned_iops": 80000,
+    "provisioned_throughput_mib_s": 500,
+    "initialization_status": "unknown",
+    "other_volume_activity": "unknown"
+  },
+  "target_identity": {
+    "serial_normalized": "vol0ecf37c8b59a83bcf",
+    "namespace": "nvme1n1",
+    "bdf": "0001:10:00.0",
+    "target_path": "/mnt/ebs-test/nvme-read.bin"
+  },
+  "counter_window": "Warmup excluded. Snapshots and fio launch/exit overhead included. Global counters include other devices/domains.",
+  "interpretation": "Automatic checks do not prove balanced EBS provisioning, Xen pinning, residency, or causal attribution; review protocol."
+}

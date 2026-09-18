@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "iperf3",
+    "--version"
+  ],
+  "before": {
+    "utc": "2026-09-10T12:39:28Z",
+    "monotonic_ns": 3601580077548
+  },
+  "after": {
+    "utc": "2026-09-10T12:39:28Z",
+    "monotonic_ns": 3601580333438
+  },
+  "returncode": 127
+}

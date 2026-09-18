@@ -1,0 +1,13 @@
+{
+  "volume_id": "vol-0123456789abcdef0",
+  "volume_type": null,
+  "size_gib": null,
+  "provisioned_iops": null,
+  "provisioned_throughput_mib_s": null,
+  "snapshot_id": null,
+  "initialization_status": "unknown; fill with actual provenance and preparation",
+  "dataset": "4 GiB fully written regular file; replace with actual target and range",
+  "other_volume_activity": "unknown",
+  "configuration_observed_utc": null,
+  "notes": "Template only. Same configuration and data range must be used throughout paired boots. No AWS API calls are made by the runner."
+}

@@ -1,0 +1,80 @@
+{
+  "args": {
+    "target": "/mnt/ebs-test/nvme-read.bin",
+    "expected_serial": "vol0ecf37c8b59a83bcf",
+    "mode": "on",
+    "label": "stress",
+    "block_id": "B01",
+    "scenario": "stress",
+    "cpus": "2",
+    "irq_cpus": "2",
+    "hog_cpus": "3",
+    "observer_cpus": "0",
+    "cases": [
+      [
+        "4k",
+        1,
+        1
+      ]
+    ],
+    "size": "4294967296",
+    "runtime": 180,
+    "warmup": 15,
+    "repeats": 3,
+    "seed": 271828,
+    "output_parent": "/dev/shm/aws-tests/B01-on-3d949bda-70ae-4f0a-b698-acdfef74d6ab",
+    "ebs_metadata": "/home/admin/single-efi/ebs-metadata.json",
+    "vendor_stats": false,
+    "dry_run": false,
+    "command": "fio"
+  },
+  "host": "ip-172-31-17-191",
+  "boot_id": "3d949bda-70ae-4f0a-b698-acdfef74d6ab",
+  "start": {
+    "utc": "2026-09-10T15:10:35Z",
+    "monotonic_ns": 5692391969594
+  },
+  "plan": [
+    {
+      "repeat": 1,
+      "case": [
+        "4k",
+        1,
+        1
+      ]
+    },
+    {
+      "repeat": 2,
+      "case": [
+        "4k",
+        1,
+        1
+      ]
+    },
+    {
+      "repeat": 3,
+      "case": [
+        "4k",
+        1,
+        1
+      ]
+    }
+  ],
+  "ebs_metadata": {
+    "volume_id": "vol-0ecf37c8b59a83bcf",
+    "volume_type": "gp3",
+    "size_gib": 160,
+    "provisioned_iops": 80000,
+    "provisioned_throughput_mib_s": 500,
+    "initialization_status": "unknown",
+    "other_volume_activity": "unknown"
+  },
+  "target_identity": {
+    "serial_normalized": "vol0ecf37c8b59a83bcf",
+    "namespace": "nvme1n1",
+    "bdf": "0001:16:00.0",
+    "target_path": "/mnt/ebs-test/nvme-read.bin"
+  },
+  "counter_window": "Warmup excluded. Snapshots and fio launch/exit overhead included. Global counters include other devices/domains.",
+  "interpretation": "Automatic checks do not prove balanced EBS provisioning, Xen pinning, residency, or causal attribution; review protocol."
+}

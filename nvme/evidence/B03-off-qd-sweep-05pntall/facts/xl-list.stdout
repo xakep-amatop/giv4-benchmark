@@ -1,0 +1,76 @@
+[
+    {
+        "domid": 0,
+        "config": {
+            "c_info": {
+                "type": "pvh",
+                "name": "Domain-0"
+            },
+            "b_info": {
+                "max_memkb": 67108864,
+                "target_memkb": 67108864,
+                "sched_params": {
+                    "sched": "credit2",
+                    "weight": 256,
+                    "cap": 0
+                },
+                "type.pvh": {
+
+                },
+                "arch_arm": {
+                    "arm_sci": {
+
+                    }
+                },
+                "arch_x86": {
+
+                },
+                "xenstore_quota": {
+                    "quota": [
+                        {
+                            "name": "nodes",
+                            "val": 1000
+                        },
+                        {
+                            "name": "watches",
+                            "val": 128
+                        },
+                        {
+                            "name": "outstanding",
+                            "val": 20
+                        },
+                        {
+                            "name": "memory",
+                            "val": 2621440
+                        },
+                        {
+                            "name": "soft-memory",
+                            "val": 2097152
+                        },
+                        {
+                            "name": "transactions",
+                            "val": 10
+                        },
+                        {
+                            "name": "transaction-nodes",
+                            "val": 1024
+                        },
+                        {
+                            "name": "node-permissions",
+                            "val": 5
+                        },
+                        {
+                            "name": "path-max",
+                            "val": 2048
+                        },
+                        {
+                            "name": "node-size",
+                            "val": 2048
+                        }
+                    ]
+                }
+            }
+        }
+    }
+]
+

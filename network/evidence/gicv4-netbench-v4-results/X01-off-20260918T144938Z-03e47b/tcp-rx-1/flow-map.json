@@ -1,0 +1,12 @@
+[
+  {
+    "id": 0,
+    "src_port": 40000,
+    "dst_port": 9000,
+    "irq_cpu": 0,
+    "server_cpu": 0,
+    "gen_cpu": 8,
+    "queue": 15,
+    "irq": 97
+  }
+]

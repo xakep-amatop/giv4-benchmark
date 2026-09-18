@@ -1,0 +1,50 @@
+# v4 configuration: literal NAME=value assignments, not executable shell.
+# An explicit environment value ALWAYS overrides this file.
+# /root/netbench.conf from the old bundle is NOT implicitly sourced.
+GEN_HOST=172.31.18.51
+GEN_USER=admin
+GEN_IF=ens5
+SSH_IDENTITY=/root/.ssh/gicv4-generator
+DUT_IF=''
+DUT_IP=
+
+OUTROOT=/root/gicv4-netbench-v4-results
+PROFILES=tcp-rx-1,tcp-rx-4
+PLACEMENT=colocated
+DURATION=30
+REPEATS=5
+COOLDOWN=10
+MIN_VCPUS=16
+
+# 'auto' means normal TCP autotuning: no -w; no -b cap on measured TCP flows.
+TCP_WINDOW=auto
+# UDP is optional; this is not a maximum-PPS search.
+UDP_WINDOW=4M
+UDP_RATE=200M
+UDP_LENGTH=64
+# Each UDP sender must meet its requested average rate within this tolerance.
+UDP_RATE_TOLERANCE_PCT=2
+SOURCE_PORT=40000
+DEST_PORT=9000
+DISCOVERY_SECONDS=2
+DISCOVERY_ATTEMPTS=32
+IRQ_CPUS=auto
+GEN_CPUS=auto
+
+# Preserve offloads/MTU/RSS table. Only coalescing and affinities are standardized.
+COALESCE=adaptive
+RX_USECS=20
+TX_USECS=64
+SOCKET_MAX=16777216
+
+# auto: save perfc if available; missing counters WARN, never silently become zero.
+# required: perfc failure invalidates run; off: do not trigger perfc.
+PERFC=required
+COUNTER_SETTLE=0
+# Restore original affinity, RPS/RFS, buffer maxima, coalescing and irqbalance.
+RESTORE=1
+# Optional exact build/commit identification, distinct from your arbitrary label.
+BUILD_TAG=
+
+# Read-only Xen performance query. Never uses a reset option.
+XENPERF=xenperf

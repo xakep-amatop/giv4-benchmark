@@ -1,0 +1,805 @@
+(XEN) Checking for initrd in /chosen
+(XEN) RAM: 0000000080000000 - 00000000feffffff
+(XEN) RAM: 0000000880000000 - 00000008ffffffff
+(XEN) 
+(XEN) MODULE[0]: 0000000080400000 - 00000000805b5fff Xen         
+(XEN) MODULE[1]: 00000000fd6ae000 - 00000000fd6b1fff Device Tree 
+(XEN) MODULE[2]: 0000000080800000 - 00000000837d49ff Kernel      
+(XEN) MODULE[3]: 00000000e0000000 - 00000000e5cca536 Ramdisk     
+(XEN)  RESVD[0]: 0000000080000000 - 000000008000ffff
+(XEN)  RESVD[1]: 0000000018000000 - 00000000187fffff
+(XEN) 
+(XEN) 
+(XEN) Command line: console=dtuart dom0_mem=2048M loglvl=all guest_loglvl=all sync_console=yes console_timestamps=boot maxcpus=1 dom0_max_vcpus=2 gicv4_direct_lpi=1 iommu=force,verbose
+(XEN) [0000000064f15316] PFN compression on bits 20...22
+(XEN) [00000000672c32b7] Domain heap initialised
+(XEN) [00000000672c4162] Booting using Device Tree
+(XEN) [000000006734abd3] Platform: Generic System
+(XEN) [    0.000181] Taking dtuart configuration from /chosen/stdout-path
+(XEN) [    0.000222] Looking for dtuart at "serial0", options "115200n8"
+(XEN) [    0.000284] WARNING: UART configuration is not supported
+Xen 4.22-unstable
+(XEN) [    0.001537] Xen version 4.22-unstable (mykola_kvach@) (aarch64-linux-gnu-gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0) debug=y Mon May 25 11:36:31 EEST 2026
+(XEN) [    0.001726] Latest ChangeSet: Mon May 25 11:12:20 2026 +0300 git:6a07bb5025-dirty
+(XEN) [    0.001864] build-id: 1cca73cccceef56985783148ca0366e197a5422d
+(XEN) [    0.001966] Console output is synchronous.
+(XEN) [    0.002066] Processor: 00000000410fd0f0: "ARM Limited", variant: 0x0, part 0xd0f,rev 0x0
+(XEN) [    0.002188] 64-bit Execution:
+(XEN) [    0.002266]   Processor Features: 0000000003002222 0000000000000000
+(XEN) [    0.002381]     Exception Levels: EL3:64+32 EL2:64+32 EL1:64+32 EL0:64+32
+(XEN) [    0.002499]     Extensions: FloatingPoint AdvancedSIMD GICv3-SysReg
+(XEN) [    0.002611]   Debug Features: 00000000f0f0f106 0000000000000000
+(XEN) [    0.002718]   Auxiliary Features: 0000000000000000 0000000000000000
+(XEN) [    0.002830]   Memory Model Features: 0000000000001122 0000000000000000
+(XEN) [    0.002943]   ISA Features:  0000000000000000 0000000000000000
+(XEN) [    0.003041] 32-bit Execution:
+(XEN) [    0.003120]   Processor Features: 0000000000000131:0000000030011011
+(XEN) [    0.003237]     Instruction Sets: AArch32 A32 Thumb Thumb-2 Jazelle
+(XEN) [    0.003345]     Extensions: GenericTimer Security
+(XEN) [    0.003437]   Debug Features: 0000000003011066
+(XEN) [    0.003525]   Auxiliary Features: 0000000000000000
+(XEN) [    0.003635]   Memory Model Features: 0000000010201105 0000000020000000
+(XEN) [    0.003737]                          0000000001260000 0000000002102111
+(XEN) [    0.003869]   ISA Features: 0000000002101110 0000000013112111 0000000021232042
+(XEN) [    0.003978]                 0000000001112131 0000000000011142 0000000000000001
+(XEN) [    0.004393] Using SMC Calling Convention v1.5
+(XEN) [    0.004479] Using PSCI v1.1
+(XEN) [    0.004659] SMP: Allowing 1 CPUs
+(XEN) [    0.004886] Generic Timer IRQ: phys=30 hyp=26 virt=27 Freq: 100000 KHz
+(XEN) [    0.007137] GICv3 initialization:
+(XEN) [    0.007205]       gic_dist_addr=0x0000002f000000
+(XEN) [    0.007286]       gic_maintenance_irq=25
+(XEN) [    0.007360]       gic_rdist_stride=0
+(XEN) [    0.007430]       gic_rdist_regions=1
+(XEN) [    0.007509]       redistributor regions:
+(XEN) [    0.007600]         - region 0: 0x0000002f100000 - 0x0000002f300000
+(XEN) [    0.007717] GICv3 compatible with GICv2 cbase 0x0000002c000000 vbase 0x0000002c02f000
+(XEN) [    0.007852] GICv3: using at most 57344 LPIs on the host.
+(XEN) [    0.008042] GICv3: 256 lines, (IID 00000000).
+(XEN) [    0.008195] GICv3: Found ITS @0x2f020000
+(XEN) [    0.008440] arch/arm/gic-v3-its.c:783: ITS@2f020000: Using ITS number 0
+(XEN) [    0.008557] ITS@2f020000: using GICv4.1 mode mpidr=0 svpet=0
+(XEN) [    0.011113] GICv4: CPU0: VLPI support, direct LPI support, Valid+Dirty support, RVPEID support
+(XEN) [    0.011430] GICv3: CPU0: Found redistributor in region 0 @00000a004001c000
+(XEN) [    0.011667] ITS: Using DirectLPI for GICv4 VPE invalidation
+(XEN) [    0.011770] XSM Framework v1.0.1 initialized
+(XEN) [    0.011858] Initialising XSM SILO mode
+(XEN) [    0.012006] Using scheduler: SMP Credit Scheduler rev2 (credit2)
+(XEN) [    0.012112] Initializing Credit2 scheduler
+(XEN) [    0.012227]  load_precision_shift: 18
+(XEN) [    0.012302]  load_window_shift: 30
+(XEN) [    0.012375]  underload_balance_tolerance: 0
+(XEN) [    0.012456]  overload_balance_tolerance: -3
+(XEN) [    0.012536]  runqueues arrangement: socket
+(XEN) [    0.012616]  cap enforcement granularity: 10ms
+(XEN) [    0.012711] load tracking window length 1073741824 ns
+(XEN) [    0.013499] Allocated console ring of 16 KiB.
+(XEN) [    0.013621] CPU0: Guest atomics will try 3 times before pausing the domain
+(XEN) [    0.013753] Brought up 1 CPUs
+(XEN) [    0.015660] SMMUv3: /iommu@2b400000: ias 48-bit, oas 48-bit (features 0x00001d4f)
+(XEN) [    0.024829] SMMUv3: /iommu@2b400000: allocated 524288 entries for cmdq
+(XEN) [    0.042998] SMMUv3: /iommu@2b400000: allocated 524288 entries for evtq
+(XEN) [    0.043135] SMMUv3: /iommu@2b400000: 2-level strtab only covers 25/32 bits of SID
+(XEN) [    0.072693] I/O virtualisation enabled
+(XEN) [    0.072796]  - Dom0 mode: Relaxed
+(XEN) [    0.072897] P2M: 40-bit IPA with 40-bit PA and 8-bit VMID
+(XEN) [    0.073020] P2M: 3 levels with order-1 root, VTCR 0x0000000080023558
+(XEN) [    0.073273] Scheduling granularity: cpu, 1 CPU per sched-resource
+(XEN) [    0.073418] Initializing Credit2 scheduler
+(XEN) [    0.073547]  load_precision_shift: 18
+(XEN) [    0.073626]  load_window_shift: 30
+(XEN) [    0.073702]  underload_balance_tolerance: 0
+(XEN) [    0.073787]  overload_balance_tolerance: -3
+(XEN) [    0.073872]  runqueues arrangement: socket
+(XEN) [    0.073955]  cap enforcement granularity: 10ms
+(XEN) [    0.074064] load tracking window length 1073741824 ns
+(XEN) [    0.074211] Adding cpu 0 to runqueue 0
+(XEN) [    0.074299]  First cpu on runqueue, activating
+(XEN) [    0.314772] ECAM at [mem 0x0000000040000000-0x000000004fffffff] for [bus 0-ff] 
+(XEN) [    0.317471] alternatives: Patching with alt table 00000a000030ed30 -> 00000a0000310974
+(XEN) [    0.320955] GICv4-DB: VMAPP valid=1 vpeid=0 col=0 db_lpi=8192 alloc=1 vmapp_count=1 cmd=00000008fc3e0129/0000000000002000/800000002f100000/00000008fc3c000f
+(XEN) [    0.321186] GICv4-DB: host doorbell unmask vpeid=0 db_lpi=8192 col=0 resident=0 pending_last=0
+(XEN) [    0.321356] GICv4-DB: INVDB vpeid=0 db_lpi=8192 cmd=000000000000002e/0000000000000000/0000000000000000/0000000000000000
+(XEN) [    0.321539] *** LOADING DOMAIN 0 ***
+(XEN) [    0.321643] Loading d0 kernel from boot module @ 0000000080800000
+(XEN) [    0.321769] Loading ramdisk from boot module @ 00000000e0000000
+(XEN) [    0.321938] Grant table range: 0x00000080400000-0x00000080440000
+(XEN) [    0.322065] Allocating 1:1 mappings totalling 2048MB for d0:
+(XEN) [    5.089218] BANK[0] 0x00000088000000-0x000000e0000000 (1408MB)
+(XEN) [    5.089347] BANK[1] 0x000000e8000000-0x000000f8000000 (256MB)
+(XEN) [    5.089475] BANK[2] 0x000008e0000000-0x000008f8000000 (384MB)
+(XEN) [    5.142818] Allocating PPI 16 for event channel interrupt
+(XEN) [    5.147505] d0: extended region 0: 0->0x8000000
+(XEN) [    5.147620] d0: extended region 1: 0x10000000->0x18000000
+(XEN) [    5.147745] d0: extended region 2: 0x1c400000->0x2a800000
+(XEN) [    5.147868] d0: extended region 3: 0x2f400000->0x40000000
+(XEN) [    5.147993] d0: extended region 4: 0x60000000->0x80000000
+(XEN) [    5.148118] d0: extended region 5: 0xff000000->0x880000000
+(XEN) [    5.148244] d0: extended region 6: 0x900000000->0x10000000000
+(XEN) [    5.153321] Loading zImage from 0000000080800000 to 0000000088000000-000000008afd4a00
+(XEN) [    5.442336] Loading d0 initrd from 00000000e0000000 to 0x0000000090200000-0x0000000095eca537
+(XEN) [    6.003804] Loading d0 DTB to 0x0000000090000000-0x0000000090002994
+(XEN) [    6.004269] GICv4-DB: VMAPP valid=1 vpeid=1 col=0 db_lpi=8193 alloc=1 vmapp_count=1 cmd=00000008fc3e0129/0000000100002001/800000002f100000/00000008fc35000f
+(XEN) [    6.004500] GICv4-DB: host doorbell unmask vpeid=1 db_lpi=8193 col=0 resident=0 pending_last=0
+(XEN) [    6.004672] GICv4-DB: INVDB vpeid=1 db_lpi=8193 cmd=000000000000002e/0000000100000000/0000000000000000/0000000000000000
+(XEN) [    6.018472] Initial low memory virq threshold set at 0x4000 pages.
+(XEN) [    6.018594] Scrubbing Free RAM in background
+(XEN) [    6.033913] Std. Loglevel: All
+(XEN) [    6.034010] Guest Loglevel: All
+(XEN) [    6.034124] ***************************************************
+(XEN) [    6.034267] WARNING: CONSOLE OUTPUT IS SYNCHRONOUS
+(XEN) [    6.034358] This option is intended to aid debugging of Xen by ensuring
+(XEN) [    6.034470] that all output is synchronously delivered on the serial line.
+(XEN) [    6.034583] However it can introduce SIGNIFICANT latencies and affect
+(XEN) [    6.034691] timekeeping. It is NOT recommended for production use!
+(XEN) [    6.034816] ***************************************************
+(XEN) [    6.034952] WARNING: MULTITHREADING HAS BEEN DETECTED ON THE PROCESSOR.
+(XEN) [    6.035062] It might impact the security of the system.
+(XEN) [    6.035178] ***************************************************
+(XEN) [    6.035303] 3... 2... 1... 
+(XEN) [    9.037783] *** Serial input to DOM0 (type 'CTRL-a' three times to switch input)
+(XEN) [    9.038829] Freed 444kB init memory.
+(XEN) [    9.110755] DOM0: [    0.000000] Booting Linux on physical CPU 0x0000000000 [0x410fd0f0]
+(XEN) [    9.117335] DOM0: [    0.000000] Linux version 6.19.0-08320-g37a93dd5c49b (mykola_kvach@EPUAKYIW02F7) (aarch64-linux-gnu-gcc (Ubuntu 13.3.0-6ubu
+(XEN) [    9.122866] DOM0: ntu2~24.04) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #1 SMP PREEMPT Thu Feb 12 15:46:44 EET 2026
+(XEN) [    9.125655] DOM0: [    0.000000] KASLR disabled due to lack of seed
+(XEN) [    9.128092] DOM0: [    0.000000] Machine model: FVP Base RevC
+(XEN) [    9.131889] DOM0: [    0.000000] earlycon: pl11 at MMIO 0x000000001c090000 (options '')
+(XEN) [    9.135005] DOM0: [    0.000000] printk: legacy bootconsole [pl11] enabled
+(XEN) [    9.138562] DOM0: [    0.000000] printk: debug: ignoring loglevel setting.
+(XEN) [    9.142354] DOM0: [    0.000000] Xen 4.22 support found
+(XEN) [    9.146272] DOM0: [    0.000000] efi: UEFI not found.
+(XEN) [    9.231169] DOM0: [    0.000000] Reserved memory: created DMA memory pool at 0x0000000018000000, size 8 MiB
+(XEN) [    9.236281] DOM0: [    0.000000] OF: reserved mem: initialized node vram@18000000, compatible id shared-dma-pool
+(XEN) [    9.242575] DOM0: [    0.000000] OF: reserved mem: 0x0000000018000000..0x00000000187fffff (8192 KiB) nomap non-reusable vram@18000000
+(XEN) [    9.255327] DOM0: [    0.000000] NUMA: Faking a node at [mem 0x0000000018000000-0x00000008f7ffffff]
+(XEN) [    9.259145] DOM0: [    0.000000] NODE_DATA(0) allocated [mem 0x8f7bfc300-0x8f7bfe97f]
+(XEN) [    9.261585] DOM0: [    0.000000] Zone ranges:
+(XEN) [    9.265401] DOM0: [    0.000000]   DMA      [mem 0x0000000018000000-0x00000000ffffffff]
+(XEN) [    9.267300] DOM0: [    0.000000]   DMA32    empty
+(XEN) [    9.271163] DOM0: [    0.000000]   Normal   [mem 0x0000000100000000-0x00000008f7ffffff]
+(XEN) [    9.273849] DOM0: [    0.000000] Movable zone start for each node
+(XEN) [    9.276109] DOM0: [    0.000000] Early memory node ranges
+(XEN) [    9.280007] DOM0: [    0.000000]   node   0: [mem 0x0000000018000000-0x00000000187fffff]
+(XEN) [    9.283891] DOM0: [    0.000000]   node   0: [mem 0x0000000088000000-0x00000000dfffffff]
+(XEN) [    9.287781] DOM0: [    0.000000]   node   0: [mem 0x00000000e8000000-0x00000000f7ffffff]
+(XEN) [    9.291709] DOM0: [    0.000000]   node   0: [mem 0x00000008e0000000-0x00000008f7ffffff]
+(XEN) [    9.296056] DOM0: [    0.000000] Initmem setup node 0 [mem 0x0000000018000000-0x00000008f7ffffff]
+(XEN) [    9.410547] DOM0: [    0.000000] On node 0, zone DMA: 30720 pages in unavailable ranges
+(XEN) [    9.460190] DOM0: [    0.000000] cma: Reserved 32 MiB at 0x00000000f6000000
+(XEN) [    9.463964] DOM0: [    0.000000] psci: probing for conduit method from DT.
+(XEN) [    9.466866] DOM0: [    0.000000] psci: PSCIv1.1 detected in firmware.
+(XEN) [    9.470140] DOM0: [    0.000000] psci: Using standard PSCI v0.2 function IDs
+(XEN) [    9.473183] DOM0: [    0.000000] psci: Trusted OS migration not required
+(XEN) [    9.473379] d0v0 Unhandled SMC/HVC: 0x84000050
+(XEN) [    9.476074] DOM0: [    0.000000] psci: SMC Calling Convention v1.2
+(XEN) [    9.476284] d0v0 Unhandled SMC/HVC: 0x8600ff01
+(XEN) [    9.480928] DOM0: [    0.000000] percpu: Embedded 25 pages/cpu s63064 r8192 d31144 u102400
+(XEN) [    9.484842] DOM0: [    0.000000] pcpu-alloc: s63064 r8192 d31144 u102400 alloc=25*4096
+(XEN) [    9.487267] DOM0: [    0.000000] pcpu-alloc: [0] 0 [0] 1 
+(XEN) [    9.490345] DOM0: [    0.000000] Detected PIPT I-cache on CPU0
+(XEN) [    9.493888] DOM0: [    0.000000] CPU features: detected: GICv3 CPU interface
+(XEN) [    9.496760] DOM0: [    0.000000] CPU features: detected: Spectre-v2
+(XEN) [    9.499607] DOM0: [    0.000000] CPU features: detected: Spectre-v4
+(XEN) [    9.502449] DOM0: [    0.000000] CPU features: detected: Spectre-BHB
+(XEN) [    9.506465] DOM0: [    0.000000] CPU features: detected: Kernel page table isolation (KPTI)
+(XEN) [    9.509647] DOM0: [    0.000000] alternatives: applying boot alternatives
+(XEN) [    9.521773] DOM0: [    0.000000] Kernel command line: earlycon=pl011,0x1c090000 console=hvc0 root=/dev/ram0 rw rdinit=/init init=/init clk_ignor
+(XEN) [    9.523852] DOM0: e_unused ignore_loglevel loglevel=8
+(XEN) [    9.529935] DOM0: [    0.000000] printk: log buffer data + meta data: 131072 + 458752 = 589824 bytes
+(XEN) [    9.534877] DOM0: [    0.000000] Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+(XEN) [    9.539780] DOM0: [    0.000000] Inode-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+(XEN) [    9.542286] DOM0: [    0.000000] software IO TLB: area num 2.
+(XEN) [    9.559480] DOM0: [    0.000000] software IO TLB: mapped [mem 0x00000000f2000000-0x00000000f6000000] (64MB)
+(XEN) [    9.562121] DOM0: [    0.000000] Fallback order for Node 0: 0 
+(XEN) [    9.566233] DOM0: [    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 526336
+(XEN) [    9.568268] DOM0: [    0.000000] Policy zone: Normal
+(XEN) [    9.572469] DOM0: [    0.000000] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+(XEN) [    9.659898] DOM0: [    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+(XEN) [    9.665188] DOM0: [    0.000000] rcu: Preemptible hierarchical RCU implementation.
+(XEN) [    9.668023] DOM0: [    0.000000] rcu: 	RCU event tracing is enabled.
+(XEN) [    9.672181] DOM0: [    0.000000] rcu: 	RCU restricting CPUs from NR_CPUS=512 to nr_cpu_ids=2.
+(XEN) [    9.675332] DOM0: [    0.000000] 	Trampoline variant of Tasks RCU enabled.
+(XEN) [    9.678313] DOM0: [    0.000000] 	Tracing variant of Tasks RCU enabled.
+(XEN) [    9.682978] DOM0: [    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+(XEN) [    9.687118] DOM0: [    0.000000] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=2
+(XEN) [    9.692678] DOM0: [    0.000000] RCU Tasks: Setting shift to 1 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=2.
+(XEN) [    9.696192] DOM0: [    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+(XEN) [    9.705769] DOM0: [    0.000000] GICv3: 224 SPIs implemented
+(XEN) [    9.708539] DOM0: [    0.000000] GICv3: 0 Extended SPIs implemented
+(XEN) [    9.708722] d0v0: vGICD: RAZ on reserved register offset 0x00000c
+(XEN) [    9.711519] DOM0: [    0.000000] Root IRQ handler: gic_handle_irq
+(XEN) [    9.714219] DOM0: [    0.000000] GICv3: GICv3 features: 16 PPIs
+(XEN) [    9.717119] DOM0: [    0.000000] GICv3: GICD_CTLR.DS=0, SCR_EL3.FIQ=0
+(XEN) [    9.718790] d0v0: vGICD: unhandled word write 0x000000ffffffff to ICACTIVER4
+(XEN) [    9.719029] d0v0: vGICD: unhandled word write 0x000000ffffffff to ICACTIVER8
+(XEN) [    9.719218] d0v0: vGICD: unhandled word write 0x000000ffffffff to ICACTIVER12
+(XEN) [    9.719408] d0v0: vGICD: unhandled word write 0x000000ffffffff to ICACTIVER16
+(XEN) [    9.719599] d0v0: vGICD: unhandled word write 0x000000ffffffff to ICACTIVER20
+(XEN) [    9.719789] d0v0: vGICD: unhandled word write 0x000000ffffffff to ICACTIVER24
+(XEN) [    9.719980] d0v0: vGICD: unhandled word write 0x000000ffffffff to ICACTIVER28
+(XEN) [    9.728611] DOM0: [    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x000000002f100000
+(XEN) [    9.728892] d0v0: vGICR: SGI: unhandled word write 0x000000ffffffff to ICACTIVER0
+(XEN) [    9.733160] DOM0: [    0.000000] ITS [mem 0x2f020000-0x2f03ffff]
+(XEN) [    9.739139] DOM0: [    0.000000] ITS@0x000000002f020000: allocated 131072 Devices @8e0100000 (flat, esz 8, psz 64K, shr 1)
+(XEN) [    9.745616] DOM0: [    0.000000] ITS@0x000000002f020000: allocated 32768 Interrupt Collections @8e0060000 (flat, esz 2, psz 64K, shr 1)
+(XEN) [    9.749828] DOM0: [    0.000000] GICv3: using LPI property table @0x00000008e0070000
+(XEN) [    9.754541] DOM0: [    0.000000] GICv3: CPU0: using allocated LPI pending table @0x00000008e0080000
+(XEN) [    9.759092] DOM0: [    0.000000] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+(XEN) [    9.783717] DOM0: [    0.000000] timer_sp804: timer clock not found: -517
+(XEN) [    9.787076] DOM0: [    0.000000] timer_sp804: arm,sp804 clock not found: -2
+(XEN) [    9.793271] DOM0: [    0.000000] Failed to initialize '/bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/timer@110000': -22
+(XEN) [    9.796756] DOM0: [    0.000000] timer_sp804: timer clock not found: -517
+(XEN) [    9.800167] DOM0: [    0.000000] timer_sp804: arm,sp804 clock not found: -2
+(XEN) [    9.806319] DOM0: [    0.000000] Failed to initialize '/bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/timer@120000': -22
+(XEN) [    9.811691] DOM0: [    0.000000] arch_timer: cp15 timer running at 100.00MHz (virt).
+(XEN) [    9.818801] DOM0: [    0.000000] clocksource: arch_sys_counter: mask: 0x1ffffffffffffff max_cycles: 0x171024e7e0, max_idle_ns: 440795205315 ns
+(XEN) [    9.824198] DOM0: [    0.000003] sched_clock: 57 bits at 100MHz, resolution 10ns, wraps every 4398046511100ns
+(XEN) [    9.829691] DOM0: [    0.007940] Console: colour dummy device 80x25
+[    0.010824] printk: legacy console [hvc0] enabled
+(XEN) [    9.833044] DOM0: [    0.010824] printk: legacy console [hvc0] enabled
+[    0.014166] printk: legacy bootconsole [pl11] disabled
+(XEN) [    9.836461] DOM0: [    0.014166] printk: legacy bootconsole [pl11] disabled
+[    0.017896] Calibrating delay loop (skipped), value calculated using timer frequency.. 200.00 BogoMIPS (lpj=400000)
+[    0.018378] pid_max: default: 32768 minimum: 301
+[    0.019781] Mount-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.020165] Mountpoint-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.022160] VFS: Finished mounting rootfs on nullfs
+[    0.026039] cacheinfo: Unable to detect cache hierarchy for CPU 0
+[    0.032845] xen:grant_table: Grant tables using version 1 layout
+[    0.033262] Grant table initialized
+[    0.033532] xen:events: Using FIFO-based ABI
+[    0.033800] Xen: initializing cpu0
+[    0.034712] rcu: Hierarchical SRCU implementation.
+[    0.034928] rcu: 	Max phase no-delay instances is 1000.
+[    0.036585] Timer migration: 1 hierarchy levels; 8 children per group; 1 crossnode level
+[    0.037835] fsl-mc MSI: msi-controller domain created
+[    0.045663] EFI services will not be available.
+[    0.046742] smp: Bringing up secondary CPUs ...
+(XEN) [    9.870101] d0v1: vGICR: SGI: unhandled word write 0x000000ffffffff to ICACTIVER0
+[    0.050559] Detected PIPT I-cache on CPU1
+[    0.050878] GICv3: CPU1: found redistributor 1 region 0:0x000000002f120000
+[    0.051552] GICv3: CPU1: using allocated LPI pending table @0x00000008e0090000
+[    0.051949] Xen: initializing cpu1
+[    0.052278] CPU1: Booted secondary processor 0x0000000001 [0x410fd0f0]
+[    0.053921] smp: Brought up 1 node, 2 CPUs
+[    0.055145] SMP: Total of 2 processors activated.
+[    0.055363] CPU: All CPU(s) started at EL1
+[    0.055751] CPU features: detected: 32-bit EL0 Support
+[    0.056167] CPU features: detected: 32-bit EL1 Support
+[    0.056444] CPU features: detected: PMUv3
+[    0.075411] alternatives: applying system-wide alternatives
+[    0.149696] Memory: 1807612K/2105344K available (18176K kernel code, 5010K rwdata, 13556K rodata, 12096K init, 708K bss, 261608K reserved, 32768K cma-reserved)
+[    0.156646] devtmpfs: initialized
+[    0.218902] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.219316] posixtimers hash table entries: 1024 (order: 2, 16384 bytes, linear)
+[    0.219755] futex hash table entries: 512 (32768 bytes on 1 NUMA nodes, total 32 KiB, linear).
+[    0.225369] 20320 pages in range for non-PLT usage
+[    0.225402] 511840 pages in range for PLT usage
+[    0.257837] DMI not present or invalid.
+[    0.323578] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.340070] DMA: preallocated 256 KiB GFP_KERNEL pool for atomic allocations
+[    0.343905] DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    0.344321] audit: initializing netlink subsys (disabled)
+[    0.349836] audit: type=2000 audit(0.264:1): state=initialized audit_enabled=0 res=1
+[    0.372716] thermal_sys: Registered thermal governor 'step_wise'
+[    0.372751] thermal_sys: Registered thermal governor 'power_allocator'
+[    0.377045] hw-breakpoint: found 16 breakpoint and 16 watchpoint registers.
+[    0.381347] ASID allocator initialised with 32768 entries
+[    0.424212] Serial: AMBA PL011 UART driver
+[    0.554499] 1c0a0000.serial: ttyAMA1 at MMIO 0x1c0a0000 (irq = 15, base_baud = 0) is a PL011 rev2
+[    0.572444] 1c0b0000.serial: ttyAMA2 at MMIO 0x1c0b0000 (irq = 16, base_baud = 0) is a PL011 rev2
+[    0.590904] 1c0c0000.serial: ttyAMA3 at MMIO 0x1c0c0000 (irq = 17, base_baud = 0) is a PL011 rev2
+[    0.651686] /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/clcd@1f0000: Fixed dependency cycle(s) with /panel
+[    0.653645] /panel: Fixed dependency cycle(s) with /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/clcd@1f0000
+[    0.688182] HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+[    0.688459] HugeTLB: 0 KiB vmemmap can be freed for a 1.00 GiB page
+[    0.688736] HugeTLB: registered 32.0 MiB page size, pre-allocated 0 pages
+[    0.690204] HugeTLB: 0 KiB vmemmap can be freed for a 32.0 MiB page
+[    0.690491] HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+[    0.690767] HugeTLB: 0 KiB vmemmap can be freed for a 2.00 MiB page
+[    0.692167] HugeTLB: registered 64.0 KiB page size, pre-allocated 0 pages
+[    0.692443] HugeTLB: 0 KiB vmemmap can be freed for a 64.0 KiB page
+[    0.722430] ACPI: Interpreter disabled.
+[    0.745915] xen:balloon: Initialising balloon driver
+[    0.759394] iommu: Default domain type: Translated
+[    0.759616] iommu: DMA domain TLB invalidation policy: strict mode
+[    0.763972] SCSI subsystem initialized
+[    0.765839] libata version 3.00 loaded.
+[    0.769756] usbcore: registered new interface driver usbfs
+[    0.770226] usbcore: registered new interface driver hub
+[    0.771720] usbcore: registered new device driver usb
+[    0.780688] pps_core: LinuxPPS API ver. 1 registered
+[    0.780909] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.782471] PTP clock support registered
+[    0.784535] EDAC MC: Ver: 3.0.0
+[    0.791526] scmi_core: SCMI protocol bus registered
+[    0.803079] FPGA manager framework
+[    0.819334] vgaarb: loaded
+[    0.829468] clocksource: Switched to clocksource arch_sys_counter
+[    0.832009] VFS: Disk quotas dquot_6.6.0
+[    0.832308] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.837838] pnp: PnP ACPI: disabled
+[    1.006254] NET: Registered PF_INET protocol family
+[    1.008431] IP idents hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    1.068019] tcp_listen_portaddr_hash hash table entries: 1024 (order: 2, 16384 bytes, linear)
+[    1.068539] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    1.070032] TCP established hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    1.073064] TCP bind hash table entries: 16384 (order: 7, 524288 bytes, linear)
+[    1.079199] TCP: Hash tables configured (established 16384 bind 16384)
+[    1.080776] UDP hash table entries: 1024 (order: 4, 65536 bytes, linear)
+[    1.082679] UDP-Lite hash table entries: 1024 (order: 4, 65536 bytes, linear)
+[    1.085150] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    1.092095] RPC: Registered named UNIX socket transport module.
+[    1.092358] RPC: Registered udp transport module.
+[    1.092576] RPC: Registered tcp transport module.
+[    1.093920] RPC: Registered tcp-with-tls transport module.
+[    1.094149] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[    1.094431] PCI: CLS 0 bytes, default 64
+[    1.095747] Unpacking initramfs...
+[    1.098182] kvm [1]: HYP mode not available
+[    1.107000] Initialise system trusted keyrings
+[    1.112778] workingset: timestamp_bits=42 max_order=19 bucket_order=0
+[    1.117363] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    1.121336] NFS: Registering the id_resolver key type
+[    1.122865] Key type id_resolver registered
+[    1.123051] Key type id_legacy registered
+[    1.123328] nfs4filelayout_init: NFSv4 File Layout Driver Registering...
+[    1.124783] nfs4flexfilelayout_init: NFSv4 Flexfile Layout Driver Registering...
+[    1.126843] 9p: Installing v9fs 9p2000 file system support
+[    2.723988] Key type asymmetric registered
+[    2.724177] Asymmetric key parser 'x509' registered
+[    2.726020] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 244)
+[    2.726333] io scheduler mq-deadline registered
+[    2.727747] io scheduler kyber registered
+[    2.728072] io scheduler bfq registered
+[    2.878239] ledtrig-cpu: registered to indicate activity on CPUs
+[    2.888677] pci-host-generic 40000000.pci: host bridge /pci@40000000 ranges:
+[    2.889077] pci-host-generic 40000000.pci:      MEM 0x0050000000..0x005fffffff -> 0x0050000000
+[    2.890779] pci-host-generic 40000000.pci: ECAM at [mem 0x40000000-0x4fffffff] for [bus 00-ff]
+[    2.893059] pci-host-generic 40000000.pci: PCI host bridge to bus 0000:00
+[    2.893365] pci_bus 0000:00: root bus resource [bus 00-ff]
+[    2.893629] pci_bus 0000:00: root bus resource [mem 0x50000000-0x5fffffff]
+[    2.895125] pci 0000:00:00.0: [13b5:00ba] type 00 class 0x060001 PCIe Root Complex Integrated Endpoint
+[    2.895652] pci 0000:00:00.0: BAR 0 [mem 0x00000000-0x00000fff]
+[    2.897266] pci 0000:00:00.0: enabling Extended Tags
+[    2.897600] pci 0000:00:00.0: PME# supported from D3hot
+(XEN) [   12.719206] common/device-tree/device-tree.c:2302: /pci@40000000: iommu-map, using mask ffffffff, id-base: 00000000, out-base: 00000000, length: 00010000, id: 00000000 -> 00000000
+(XEN) [   12.719584] SMMUv3: <no-node>: Added master device (SMMUv3 /iommu@2b400000 StreamIds 1)
+(XEN) [   12.719756] SMMUv3: d0: vmid 0x1 vtcr 0x0000000000053558 p2maddr 0x00000008fc3fe000
+(XEN) [   12.719927] PCI add device 0000:00:00.0
+[    2.902958] pci 0000:00:01.0: [13b5:0def] type 01 class 0x060400 PCIe Root Port
+[    2.903344] pci 0000:00:01.0: BAR 0 [mem 0x00000000-0x00000fff]
+[    2.904821] pci 0000:00:01.0: PCI bridge to [bus 00]
+[    2.905084] pci 0000:00:01.0:   bridge window [mem 0x00000000-0x000fffff]
+[    2.905407] pci 0000:00:01.0:   bridge window [mem 0x00000000-0x000fffff 64bit pref]
+[    2.906890] pci 0000:00:01.0: enabling Extended Tags
+[    2.907240] pci 0000:00:01.0: PME# supported from D3hot
+(XEN) [   12.728872] common/device-tree/device-tree.c:2302: /pci@40000000: iommu-map, using mask ffffffff, id-base: 00000000, out-base: 00000000, length: 00010000, id: 00000008 -> 00000008
+(XEN) [   12.729131] SMMUv3: <no-node>: Added master device (SMMUv3 /iommu@2b400000 StreamIds 1)
+(XEN) [   12.729314] PCI add device 0000:00:01.0
+[    2.912199] pci 0000:00:02.0: [13b5:0def] type 01 class 0x060400 PCIe Root Port
+[    2.912588] pci 0000:00:02.0: BAR 0 [mem 0x00000000-0x00000fff pref]
+[    2.914012] pci 0000:00:02.0: PCI bridge to [bus 00]
+[    2.914275] pci 0000:00:02.0:   bridge window [mem 0x00000000-0x000fffff]
+[    2.914597] pci 0000:00:02.0:   bridge window [mem 0x00000000-0x000fffff 64bit pref]
+[    2.916100] pci 0000:00:02.0: enabling Extended Tags
+[    2.916452] pci 0000:00:02.0: PME# supported from D3hot
+(XEN) [   12.738019] common/device-tree/device-tree.c:2302: /pci@40000000: iommu-map, using mask ffffffff, id-base: 00000000, out-base: 00000000, length: 00010000, id: 00000010 -> 00000010
+(XEN) [   12.738278] SMMUv3: <no-node>: Added master device (SMMUv3 /iommu@2b400000 StreamIds 1)
+(XEN) [   12.738461] PCI add device 0000:00:02.0
+[    2.921343] pci 0000:00:03.0: [13b5:0def] type 01 class 0x060400 PCIe Root Port
+[    2.921731] pci 0000:00:03.0: BAR 0 [mem 0x00000000-0x00000fff pref]
+[    2.923143] pci 0000:00:03.0: PCI bridge to [bus 00]
+[    2.923476] pci 0000:00:03.0:   bridge window [mem 0x00000000-0x000fffff]
+[    2.923800] pci 0000:00:03.0:   bridge window [mem 0x00000000-0x000fffff 64bit pref]
+[    2.925627] pci 0000:00:03.0: enabling Extended Tags
+[    2.925977] pci 0000:00:03.0: PME# supported from D3hot
+(XEN) [   12.747608] common/device-tree/device-tree.c:2302: /pci@40000000: iommu-map, using mask ffffffff, id-base: 00000000, out-base: 00000000, length: 00010000, id: 00000018 -> 00000018
+(XEN) [   12.747865] SMMUv3: <no-node>: Added master device (SMMUv3 /iommu@2b400000 StreamIds 1)
+(XEN) [   12.748049] PCI add device 0000:00:03.0
+[    2.930523] pci 0000:00:04.0: [13b5:0def] type 01 class 0x060400 PCIe Root Port
+[    2.930909] pci 0000:00:04.0: BAR 0 [mem 0x00000000-0x00000fff pref]
+[    2.932369] pci 0000:00:04.0: PCI bridge to [bus 00]
+[    2.932634] pci 0000:00:04.0:   bridge window [mem 0x00000000-0x000fffff]
+[    2.932956] pci 0000:00:04.0:   bridge window [mem 0x00000000-0x000fffff 64bit pref]
+[    2.934426] pci 0000:00:04.0: enabling Extended Tags
+[    2.934776] pci 0000:00:04.0: PME# supported from D3hot
+(XEN) [   12.756374] common/device-tree/device-tree.c:2302: /pci@40000000: iommu-map, using mask ffffffff, id-base: 00000000, out-base: 00000000, length: 00010000, id: 00000020 -> 00000020
+(XEN) [   12.756631] SMMUv3: <no-node>: Added master device (SMMUv3 /iommu@2b400000 StreamIds 1)
+(XEN) [   12.756814] PCI add device 0000:00:04.0
+[    2.948304] pci 0000:00:1e.0: [13b5:ff80] type 00 class 0xff0000 PCIe Root Complex Integrated Endpoint
+[    2.949906] pci 0000:00:1e.0: BAR 0 [mem 0x00000000-0x0003ffff 64bit]
+[    2.950220] pci 0000:00:1e.0: BAR 2 [mem 0x00000000-0x00007fff 64bit]
+[    2.950534] pci 0000:00:1e.0: BAR 4 [mem 0x00000000-0x00000fff 64bit]
+[    2.952099] pci 0000:00:1e.0: enabling Extended Tags
+[    2.952465] pci 0000:00:1e.0: PME# supported from D3hot
+(XEN) [   12.774030] common/device-tree/device-tree.c:2302: /pci@40000000: iommu-map, using mask ffffffff, id-base: 00000000, out-base: 00000000, length: 00010000, id: 000000f0 -> 000000f0
+(XEN) [   12.774281] SMMUv3: <no-node>: Added master device (SMMUv3 /iommu@2b400000 StreamIds 1)
+(XEN) [   12.774466] PCI add device 0000:00:1e.0
+[    2.957374] pci 0000:00:1e.1: [13b5:ff80] type 00 class 0xff0000 PCIe Root Complex Integrated Endpoint
+[    2.957840] pci 0000:00:1e.1: BAR 0 [mem 0x00000000-0x0003ffff 64bit]
+[    2.959257] pci 0000:00:1e.1: BAR 2 [mem 0x00000000-0x00007fff 64bit]
+[    2.959642] pci 0000:00:1e.1: BAR 4 [mem 0x00000000-0x00000fff 64bit]
+[    2.959967] pci 0000:00:1e.1: enabling Extended Tags
+[    2.961826] pci 0000:00:1e.1: PME# supported from D3hot
+(XEN) [   12.783400] common/device-tree/device-tree.c:2302: /pci@40000000: iommu-map, using mask ffffffff, id-base: 00000000, out-base: 00000000, length: 00010000, id: 000000f1 -> 000000f1
+(XEN) [   12.783656] SMMUv3: <no-node>: Added master device (SMMUv3 /iommu@2b400000 StreamIds 1)
+(XEN) [   12.783841] PCI add device 0000:00:1e.1
+[    2.966222] pci 0000:00:1f.0: [0abc:aced] type 00 class 0x010601 PCIe Root Complex Integrated Endpoint
+[    2.966687] pci 0000:00:1f.0: BAR 0 [mem 0x00000000-0x00001fff]
+[    2.968125] pci 0000:00:1f.0: BAR 1 [mem 0x00000000-0x00001fff]
+[    2.968431] pci 0000:00:1f.0: BAR 2 [mem 0x00000000-0x00000fff]
+[    2.968735] pci 0000:00:1f.0: BAR 3 [mem 0x00000000-0x00001fff]
+[    2.970136] pci 0000:00:1f.0: BAR 4 [mem 0x00000000-0x00000fff]
+[    2.970440] pci 0000:00:1f.0: BAR 5 [mem 0x00000000-0x00001fff]
+[    2.970755] pci 0000:00:1f.0: enabling Extended Tags
+[    2.972248] pci 0000:00:1f.0: PME# supported from D3hot
+(XEN) [   12.793780] common/device-tree/device-tree.c:2302: /pci@40000000: iommu-map, using mask ffffffff, id-base: 00000000, out-base: 00000000, length: 00010000, id: 000000f8 -> 000000f8
+(XEN) [   12.794037] SMMUv3: <no-node>: Added master device (SMMUv3 /iommu@2b400000 StreamIds 1)
+(XEN) [   12.794228] PCI add device 0000:00:1f.0
+[    2.976624] pci 0000:00:01.0: bridge configuration invalid ([bus 00-00]), reconfiguring
+[    2.976980] pci 0000:00:02.0: bridge configuration invalid ([bus 00-00]), reconfiguring
+[    2.977334] pci 0000:00:03.0: bridge configuration invalid ([bus 00-00]), reconfiguring
+[    2.978797] pci 0000:00:04.0: bridge configuration invalid ([bus 00-00]), reconfiguring
+[    2.980824] pci 0000:01:00.0: [0abc:aced] type 00 class 0x010601 PCIe Endpoint
+[    2.981236] pci 0000:01:00.0: BAR 0 [mem 0x00000000-0x00001fff]
+[    2.982640] pci 0000:01:00.0: BAR 1 [mem 0x00000000-0x00001fff]
+[    2.982944] pci 0000:01:00.0: BAR 2 [mem 0x00000000-0x00000fff]
+[    2.983248] pci 0000:01:00.0: BAR 3 [mem 0x00000000-0x00001fff]
+[    2.984726] pci 0000:01:00.0: BAR 4 [mem 0x00000000-0x00000fff]
+[    2.985032] pci 0000:01:00.0: BAR 5 [mem 0x00000000-0x00001fff]
+[    2.985346] pci 0000:01:00.0: enabling Extended Tags
+[    2.986812] pci 0000:01:00.0: PME# supported from D3hot
+(XEN) [   12.808442] common/device-tree/device-tree.c:2302: /pci@40000000: iommu-map, using mask ffffffff, id-base: 00000000, out-base: 00000000, length: 00010000, id: 00000100 -> 00000100
+(XEN) [   12.808829] SMMUv3: <no-node>: Added master device (SMMUv3 /iommu@2b400000 StreamIds 1)
+(XEN) [   12.809012] PCI add device 0000:01:00.0
+[    2.991749] pci_bus 0000:01: busn_res: [bus 01-ff] end is updated to 01
+[    2.993683] pci 0000:02:00.0: [13b5:ff80] type 00 class 0xff0000 PCIe Endpoint
+[    2.994093] pci 0000:02:00.0: BAR 0 [mem 0x00000000-0x0003ffff 64bit]
+[    2.994407] pci 0000:02:00.0: BAR 2 [mem 0x00000000-0x00007fff 64bit]
+[    2.995865] pci 0000:02:00.0: BAR 4 [mem 0x00000000-0x00000fff 64bit]
+[    2.996190] pci 0000:02:00.0: enabling Extended Tags
+[    2.996560] pci 0000:02:00.0: PME# supported from D3hot
+(XEN) [   12.819335] common/device-tree/device-tree.c:2302: /pci@40000000: iommu-map, using mask ffffffff, id-base: 00000000, out-base: 00000000, length: 00010000, id: 00000200 -> 00000200
+(XEN) [   12.819714] SMMUv3: <no-node>: Added master device (SMMUv3 /iommu@2b400000 StreamIds 1)
+(XEN) [   12.819905] PCI add device 0000:02:00.0
+[    3.002814] pci 0000:02:00.4: [13b5:ff80] type 00 class 0xff0000 PCIe Endpoint
+[    3.003224] pci 0000:02:00.4: BAR 0 [mem 0x00000000-0x0003ffff 64bit]
+[    3.004732] pci 0000:02:00.4: BAR 2 [mem 0x00000000-0x00007fff 64bit]
+[    3.005047] pci 0000:02:00.4: BAR 4 [mem 0x00000000-0x00000fff 64bit]
+[    3.005370] pci 0000:02:00.4: enabling Extended Tags
+[    3.006838] pci 0000:02:00.4: PME# supported from D3hot
+(XEN) [   12.828427] common/device-tree/device-tree.c:2302: /pci@40000000: iommu-map, using mask ffffffff, id-base: 00000000, out-base: 00000000, length: 00010000, id: 00000204 -> 00000204
+(XEN) [   12.828683] SMMUv3: <no-node>: Added master device (SMMUv3 /iommu@2b400000 StreamIds 1)
+(XEN) [   12.828874] PCI add device 0000:02:00.4
+[    3.011251] pci_bus 0000:02: busn_res: [bus 02-ff] end is updated to 02
+[    3.013260] pci 0000:03:00.0: [13b5:0def] type 01 class 0x060400 PCIe Switch Upstream Port
+[    3.013659] pci 0000:03:00.0: BAR 0 [mem 0x00000000-0x00000fff pref]
+[    3.013973] pci 0000:03:00.0: PCI bridge to [bus 00]
+[    3.015341] pci 0000:03:00.0:   bridge window [mem 0x00000000-0x000fffff]
+[    3.015740] pci 0000:03:00.0:   bridge window [mem 0x00000000-0x000fffff 64bit pref]
+[    3.017211] pci 0000:03:00.0: enabling Extended Tags
+[    3.017561] pci 0000:03:00.0: PME# supported from D3hot
+(XEN) [   12.839232] common/device-tree/device-tree.c:2302: /pci@40000000: iommu-map, using mask ffffffff, id-base: 00000000, out-base: 00000000, length: 00010000, id: 00000300 -> 00000300
+(XEN) [   12.839617] SMMUv3: <no-node>: Added master device (SMMUv3 /iommu@2b400000 StreamIds 1)
+(XEN) [   12.839800] PCI add device 0000:03:00.0
+[    3.022780] pci 0000:03:00.0: bridge configuration invalid ([bus 00-00]), reconfiguring
+[    3.024762] pci 0000:04:00.0: [13b5:0def] type 01 class 0x060400 PCIe Switch Downstream Port
+[    3.025191] pci 0000:04:00.0: BAR 0 [mem 0x00000000-0x00000fff pref]
+[    3.025506] pci 0000:04:00.0: PCI bridge to [bus 00]
+[    3.026873] pci 0000:04:00.0:   bridge window [mem 0x00000000-0x000fffff]
+[    3.027196] pci 0000:04:00.0:   bridge window [mem 0x00000000-0x000fffff 64bit pref]
+[    3.028795] pci 0000:04:00.0: enabling Extended Tags
+[    3.029147] pci 0000:04:00.0: PME# supported from D3hot
+(XEN) [   12.851100] common/device-tree/device-tree.c:2302: /pci@40000000: iommu-map, using mask ffffffff, id-base: 00000000, out-base: 00000000, length: 00010000, id: 00000400 -> 00000400
+(XEN) [   12.851483] SMMUv3: <no-node>: Added master device (SMMUv3 /iommu@2b400000 StreamIds 1)
+(XEN) [   12.851666] PCI add device 0000:04:00.0
+[    3.034410] pci 0000:04:01.0: [13b5:0def] type 01 class 0x060400 PCIe Switch Downstream Port
+[    3.034839] pci 0000:04:01.0: BAR 0 [mem 0x00000000-0x00000fff pref]
+[    3.036338] pci 0000:04:01.0: PCI bridge to [bus 00]
+[    3.036603] pci 0000:04:01.0:   bridge window [mem 0x00000000-0x000fffff]
+[    3.036925] pci 0000:04:01.0:   bridge window [mem 0x00000000-0x000fffff 64bit pref]
+[    3.038394] pci 0000:04:01.0: enabling Extended Tags
+[    3.038970] pci 0000:04:01.0: PME# supported from D3hot
+(XEN) [   12.861882] common/device-tree/device-tree.c:2302: /pci@40000000: iommu-map, using mask ffffffff, id-base: 00000000, out-base: 00000000, length: 00010000, id: 00000408 -> 00000408
+(XEN) [   12.862134] SMMUv3: <no-node>: Added master device (SMMUv3 /iommu@2b400000 StreamIds 1)
+(XEN) [   12.862318] PCI add device 0000:04:01.0
+[    3.044794] pci 0000:04:02.0: [13b5:0def] type 01 class 0x060400 PCIe Switch Downstream Port
+[    3.045224] pci 0000:04:02.0: BAR 0 [mem 0x00000000-0x00000fff pref]
+[    3.045538] pci 0000:04:02.0: PCI bridge to [bus 00]
+[    3.046905] pci 0000:04:02.0:   bridge window [mem 0x00000000-0x000fffff]
+[    3.047228] pci 0000:04:02.0:   bridge window [mem 0x00000000-0x000fffff 64bit pref]
+[    3.048768] pci 0000:04:02.0: enabling Extended Tags
+[    3.049119] pci 0000:04:02.0: PME# supported from D3hot
+(XEN) [   12.870765] common/device-tree/device-tree.c:2302: /pci@40000000: iommu-map, using mask ffffffff, id-base: 00000000, out-base: 00000000, length: 00010000, id: 00000410 -> 00000410
+(XEN) [   12.871023] SMMUv3: <no-node>: Added master device (SMMUv3 /iommu@2b400000 StreamIds 1)
+(XEN) [   12.871206] PCI add device 0000:04:02.0
+[    3.064421] pci 0000:04:00.0: bridge configuration invalid ([bus 00-00]), reconfiguring
+[    3.064778] pci 0000:04:01.0: bridge configuration invalid ([bus 00-00]), reconfiguring
+[    3.065132] pci 0000:04:02.0: bridge configuration invalid ([bus 00-00]), reconfiguring
+[    3.067046] pci 0000:05:00.0: [0abc:aced] type 00 class 0x010601 PCIe Endpoint
+[    3.068792] pci 0000:05:00.0: BAR 0 [mem 0x00000000-0x00001fff]
+[    3.069098] pci 0000:05:00.0: BAR 1 [mem 0x00000000-0x00001fff]
+[    3.069402] pci 0000:05:00.0: BAR 2 [mem 0x00000000-0x00000fff]
+[    3.070803] pci 0000:05:00.0: BAR 3 [mem 0x00000000-0x00001fff]
+[    3.071107] pci 0000:05:00.0: BAR 4 [mem 0x00000000-0x00000fff]
+[    3.071480] pci 0000:05:00.0: BAR 5 [mem 0x00000000-0x00001fff]
+[    3.072897] pci 0000:05:00.0: enabling Extended Tags
+[    3.073257] pci 0000:05:00.0: PME# supported from D3hot
+(XEN) [   12.895993] common/device-tree/device-tree.c:2302: /pci@40000000: iommu-map, using mask ffffffff, id-base: 00000000, out-base: 00000000, length: 00010000, id: 00000500 -> 00000500
+(XEN) [   12.896368] SMMUv3: <no-node>: Added master device (SMMUv3 /iommu@2b400000 StreamIds 1)
+(XEN) [   12.896551] PCI add device 0000:05:00.0
+[    3.078918] pci_bus 0000:05: busn_res: [bus 05-ff] end is updated to 05
+[    3.079778] pci 0000:06:00.0: [13b5:ff80] type 00 class 0xff0000 PCIe Endpoint
+[    3.081295] pci 0000:06:00.0: BAR 0 [mem 0x00000000-0x0003ffff 64bit]
+[    3.081610] pci 0000:06:00.0: BAR 2 [mem 0x00000000-0x00007fff 64bit]
+[    3.083119] pci 0000:06:00.0: BAR 4 [mem 0x00000000-0x00000fff 64bit]
+[    3.083504] pci 0000:06:00.0: enabling Extended Tags
+[    3.083876] pci 0000:06:00.0: PME# supported from D3hot
+(XEN) [   12.906566] common/device-tree/device-tree.c:2302: /pci@40000000: iommu-map, using mask ffffffff, id-base: 00000000, out-base: 00000000, length: 00010000, id: 00000600 -> 00000600
+(XEN) [   12.906964] SMMUv3: <no-node>: Added master device (SMMUv3 /iommu@2b400000 StreamIds 1)
+(XEN) [   12.907148] PCI add device 0000:06:00.0
+[    3.089642] pci 0000:06:00.7: [13b5:ff80] type 00 class 0xff0000 PCIe Endpoint
+[    3.090054] pci 0000:06:00.7: BAR 0 [mem 0x00000000-0x0003ffff 64bit]
+[    3.091535] pci 0000:06:00.7: BAR 2 [mem 0x00000000-0x00007fff 64bit]
+[    3.091851] pci 0000:06:00.7: BAR 4 [mem 0x00000000-0x00000fff 64bit]
+[    3.092174] pci 0000:06:00.7: enabling Extended Tags
+[    3.093644] pci 0000:06:00.7: PME# supported from D3hot
+(XEN) [   12.915403] common/device-tree/device-tree.c:2302: /pci@40000000: iommu-map, using mask ffffffff, id-base: 00000000, out-base: 00000000, length: 00010000, id: 00000607 -> 00000607
+(XEN) [   12.915662] SMMUv3: <no-node>: Added master device (SMMUv3 /iommu@2b400000 StreamIds 1)
+(XEN) [   12.915847] PCI add device 0000:06:00.7
+[    3.098225] pci_bus 0000:06: busn_res: [bus 06-ff] end is updated to 06
+[    3.100217] pci 0000:07:00.0: [13b5:ff80] type 00 class 0xff0000 PCIe Endpoint
+[    3.100629] pci 0000:07:00.0: BAR 0 [mem 0x00000000-0x0003ffff 64bit]
+[    3.100944] pci 0000:07:00.0: BAR 2 [mem 0x00000000-0x00007fff 64bit]
+[    3.102362] pci 0000:07:00.0: BAR 4 [mem 0x00000000-0x00000fff 64bit]
+[    3.102685] pci 0000:07:00.0: enabling Extended Tags
+[    3.104202] pci 0000:07:00.0: PME# supported from D3hot
+(XEN) [   12.925777] common/device-tree/device-tree.c:2302: /pci@40000000: iommu-map, using mask ffffffff, id-base: 00000000, out-base: 00000000, length: 00010000, id: 00000700 -> 00000700
+(XEN) [   12.926159] SMMUv3: <no-node>: Added master device (SMMUv3 /iommu@2b400000 StreamIds 1)
+(XEN) [   12.926350] PCI add device 0000:07:00.0
+[    3.108824] pci 0000:07:00.3: [13b5:ff80] type 00 class 0xff0000 PCIe Endpoint
+[    3.109223] pci 0000:07:00.3: BAR 0 [mem 0x00000000-0x0003ffff 64bit]
+[    3.110663] pci 0000:07:00.3: BAR 2 [mem 0x00000000-0x00007fff 64bit]
+[    3.110977] pci 0000:07:00.3: BAR 4 [mem 0x00000000-0x00000fff 64bit]
+[    3.111300] pci 0000:07:00.3: enabling Extended Tags
+[    3.112848] pci 0000:07:00.3: PME# supported from D3hot
+(XEN) [   12.934410] common/device-tree/device-tree.c:2302: /pci@40000000: iommu-map, using mask ffffffff, id-base: 00000000, out-base: 00000000, length: 00010000, id: 00000703 -> 00000703
+(XEN) [   12.934683] SMMUv3: <no-node>: Added master device (SMMUv3 /iommu@2b400000 StreamIds 1)
+(XEN) [   12.934868] PCI add device 0000:07:00.3
+[    3.117922] pci_bus 0000:07: busn_res: [bus 07-ff] end is updated to 07
+[    3.118250] pci_bus 0000:04: busn_res: [bus 04-ff] end is updated to 07
+[    3.119725] pci_bus 0000:03: busn_res: [bus 03-ff] end is updated to 07
+[    3.120509] pci 0000:08:00.0: [13b5:ff80] type 00 class 0xff0000 PCIe Endpoint
+[    3.122023] pci 0000:08:00.0: BAR 0 [mem 0x00000000-0x0003ffff 64bit]
+[    3.122337] pci 0000:08:00.0: BAR 2 [mem 0x00000000-0x00007fff 64bit]
+[    3.123808] pci 0000:08:00.0: BAR 4 [mem 0x00000000-0x00000fff 64bit]
+[    3.124133] pci 0000:08:00.0: enabling Extended Tags
+[    3.124504] pci 0000:08:00.0: PME# supported from D3hot
+(XEN) [   12.947200] common/device-tree/device-tree.c:2302: /pci@40000000: iommu-map, using mask ffffffff, id-base: 00000000, out-base: 00000000, length: 00010000, id: 00000800 -> 00000800
+(XEN) [   12.947579] SMMUv3: <no-node>: Added master device (SMMUv3 /iommu@2b400000 StreamIds 1)
+(XEN) [   12.947764] PCI add device 0000:08:00.0
+[    3.130133] pci 0000:08:00.1: [13b5:ff80] type 00 class 0xff0000 PCIe Endpoint
+[    3.130543] pci 0000:08:00.1: BAR 0 [mem 0x00000000-0x0003ffff 64bit]
+[    3.132123] pci 0000:08:00.1: BAR 2 [mem 0x00000000-0x00007fff 64bit]
+[    3.132439] pci 0000:08:00.1: BAR 4 [mem 0x00000000-0x00000fff 64bit]
+[    3.132750] pci 0000:08:00.1: enabling Extended Tags
+[    3.134689] pci 0000:08:00.1: PME# supported from D3hot
+(XEN) [   12.956315] common/device-tree/device-tree.c:2302: /pci@40000000: iommu-map, using mask ffffffff, id-base: 00000000, out-base: 00000000, length: 00010000, id: 00000801 -> 00000801
+(XEN) [   12.956569] SMMUv3: <no-node>: Added master device (SMMUv3 /iommu@2b400000 StreamIds 1)
+(XEN) [   12.956760] PCI add device 0000:08:00.1
+[    3.139346] pci_bus 0000:08: busn_res: [bus 08-ff] end is updated to 08
+[    3.141366] pci 0000:00:01.0: bridge window [mem 0x50000000-0x500fffff]: assigned
+[    3.141723] pci 0000:00:02.0: bridge window [mem 0x50100000-0x501fffff]: assigned
+[    3.143179] pci 0000:00:03.0: bridge window [mem 0x50200000-0x506fffff]: assigned
+[    3.143600] pci 0000:00:04.0: bridge window [mem 0x50700000-0x507fffff]: assigned
+[    3.143966] pci 0000:00:1e.0: BAR 0 [mem 0x50800000-0x5083ffff 64bit]: assigned
+[    3.145447] pci 0000:00:1e.1: BAR 0 [mem 0x50840000-0x5087ffff 64bit]: assigned
+[    3.145822] pci 0000:00:1e.0: BAR 2 [mem 0x50880000-0x50887fff 64bit]: assigned
+[    3.147648] pci 0000:00:1e.1: BAR 2 [mem 0x50888000-0x5088ffff 64bit]: assigned
+[    3.148028] pci 0000:00:1f.0: BAR 0 [mem 0x50890000-0x50891fff]: assigned
+[    3.148355] pci 0000:00:1f.0: BAR 1 [mem 0x50892000-0x50893fff]: assigned
+[    3.148682] pci 0000:00:1f.0: BAR 3 [mem 0x50894000-0x50895fff]: assigned
+[    3.150093] pci 0000:00:1f.0: BAR 5 [mem 0x50896000-0x50897fff]: assigned
+[    3.150424] pci 0000:00:01.0: BAR 0 [mem 0x50898000-0x50898fff]: assigned
+[    3.151978] pci 0000:00:02.0: BAR 0 [mem 0x50899000-0x50899fff pref]: assigned
+[    3.152344] pci 0000:00:03.0: BAR 0 [mem 0x5089a000-0x5089afff pref]: assigned
+[    3.152709] pci 0000:00:04.0: BAR 0 [mem 0x5089b000-0x5089bfff pref]: assigned
+[    3.154300] pci 0000:00:1e.0: BAR 4 [mem 0x5089c000-0x5089cfff 64bit]: assigned
+[    3.154678] pci 0000:00:1e.1: BAR 4 [mem 0x5089d000-0x5089dfff 64bit]: assigned
+[    3.155051] pci 0000:00:1f.0: BAR 2 [mem 0x5089e000-0x5089efff]: assigned
+[    3.156519] pci 0000:00:1f.0: BAR 4 [mem 0x5089f000-0x5089ffff]: assigned
+[    3.156891] pci 0000:01:00.0: BAR 0 [mem 0x50000000-0x50001fff]: assigned
+[    3.158587] pci 0000:01:00.0: BAR 1 [mem 0x50002000-0x50003fff]: assigned
+[    3.158911] pci 0000:01:00.0: BAR 3 [mem 0x50004000-0x50005fff]: assigned
+[    3.159236] pci 0000:01:00.0: BAR 5 [mem 0x50006000-0x50007fff]: assigned
+[    3.159676] pci 0000:01:00.0: BAR 2 [mem 0x50008000-0x50008fff]: assigned
+[    3.160003] pci 0000:01:00.0: BAR 4 [mem 0x50009000-0x50009fff]: assigned
+[    3.161846] pci 0000:00:01.0: PCI bridge to [bus 01]
+[    3.162102] pci 0000:00:01.0:   bridge window [mem 0x50000000-0x500fffff]
+[    3.162467] pci 0000:02:00.0: BAR 0 [mem 0x50100000-0x5013ffff 64bit]: assigned
+[    3.163985] pci 0000:02:00.4: BAR 0 [mem 0x50140000-0x5017ffff 64bit]: assigned
+[    3.164360] pci 0000:02:00.0: BAR 2 [mem 0x50180000-0x50187fff 64bit]: assigned
+[    3.165831] pci 0000:02:00.4: BAR 2 [mem 0x50188000-0x5018ffff 64bit]: assigned
+[    3.166206] pci 0000:02:00.0: BAR 4 [mem 0x50190000-0x50190fff 64bit]: assigned
+[    3.166564] pci 0000:02:00.4: BAR 4 [mem 0x50191000-0x50191fff 64bit]: assigned
+[    3.168089] pci 0000:00:02.0: PCI bridge to [bus 02]
+[    3.168347] pci 0000:00:02.0:   bridge window [mem 0x50100000-0x501fffff]
+[    3.168690] pci 0000:03:00.0: bridge window [mem 0x50200000-0x505fffff]: assigned
+[    3.170147] pci 0000:03:00.0: BAR 0 [mem 0x50600000-0x50600fff pref]: assigned
+[    3.170542] pci 0000:04:00.0: bridge window [mem 0x50200000-0x502fffff]: assigned
+[    3.172038] pci 0000:04:01.0: bridge window [mem 0x50300000-0x503fffff]: assigned
+[    3.172397] pci 0000:04:02.0: bridge window [mem 0x50400000-0x504fffff]: assigned
+[    3.172757] pci 0000:04:00.0: BAR 0 [mem 0x50500000-0x50500fff pref]: assigned
+[    3.174250] pci 0000:04:01.0: BAR 0 [mem 0x50501000-0x50501fff pref]: assigned
+[    3.174612] pci 0000:04:02.0: BAR 0 [mem 0x50502000-0x50502fff pref]: assigned
+[    3.176661] pci 0000:05:00.0: BAR 0 [mem 0x50200000-0x50201fff]: assigned
+[    3.176988] pci 0000:05:00.0: BAR 1 [mem 0x50202000-0x50203fff]: assigned
+[    3.177312] pci 0000:05:00.0: BAR 3 [mem 0x50204000-0x50205fff]: assigned
+[    3.177638] pci 0000:05:00.0: BAR 5 [mem 0x50206000-0x50207fff]: assigned
+[    3.179067] pci 0000:05:00.0: BAR 2 [mem 0x50208000-0x50208fff]: assigned
+[    3.179393] pci 0000:05:00.0: BAR 4 [mem 0x50209000-0x50209fff]: assigned
+[    3.179790] pci 0000:04:00.0: PCI bridge to [bus 05]
+[    3.181145] pci 0000:04:00.0:   bridge window [mem 0x50200000-0x502fffff]
+[    3.181510] pci 0000:06:00.0: BAR 0 [mem 0x50300000-0x5033ffff 64bit]: assigned
+[    3.181884] pci 0000:06:00.7: BAR 0 [mem 0x50340000-0x5037ffff 64bit]: assigned
+[    3.183355] pci 0000:06:00.0: BAR 2 [mem 0x50380000-0x50387fff 64bit]: assigned
+[    3.183807] pci 0000:06:00.7: BAR 2 [mem 0x50388000-0x5038ffff 64bit]: assigned
+[    3.185282] pci 0000:06:00.0: BAR 4 [mem 0x50390000-0x50390fff 64bit]: assigned
+[    3.185656] pci 0000:06:00.7: BAR 4 [mem 0x50391000-0x50391fff 64bit]: assigned
+[    3.186029] pci 0000:04:01.0: PCI bridge to [bus 06]
+[    3.187383] pci 0000:04:01.0:   bridge window [mem 0x50300000-0x503fffff]
+[    3.187906] pci 0000:07:00.0: BAR 0 [mem 0x50400000-0x5043ffff 64bit]: assigned
+[    3.189378] pci 0000:07:00.3: BAR 0 [mem 0x50440000-0x5047ffff 64bit]: assigned
+[    3.189752] pci 0000:07:00.0: BAR 2 [mem 0x50480000-0x50487fff 64bit]: assigned
+[    3.190126] pci 0000:07:00.3: BAR 2 [mem 0x50488000-0x5048ffff 64bit]: assigned
+[    3.191664] pci 0000:07:00.0: BAR 4 [mem 0x50490000-0x50490fff 64bit]: assigned
+[    3.192040] pci 0000:07:00.3: BAR 4 [mem 0x50491000-0x50491fff 64bit]: assigned
+[    3.193511] pci 0000:04:02.0: PCI bridge to [bus 07]
+[    3.193768] pci 0000:04:02.0:   bridge window [mem 0x50400000-0x504fffff]
+[    3.194093] pci 0000:03:00.0: PCI bridge to [bus 04-07]
+[    3.194355] pci 0000:03:00.0:   bridge window [mem 0x50200000-0x505fffff]
+[    3.195833] pci 0000:00:03.0: PCI bridge to [bus 03-07]
+[    3.196095] pci 0000:00:03.0:   bridge window [mem 0x50200000-0x506fffff]
+[    3.197576] pci 0000:08:00.0: BAR 0 [mem 0x50700000-0x5073ffff 64bit]: assigned
+[    3.197949] pci 0000:08:00.1: BAR 0 [mem 0x50740000-0x5077ffff 64bit]: assigned
+[    3.198323] pci 0000:08:00.0: BAR 2 [mem 0x50780000-0x50787fff 64bit]: assigned
+[    3.199833] pci 0000:08:00.1: BAR 2 [mem 0x50788000-0x5078ffff 64bit]: assigned
+[    3.200209] pci 0000:08:00.0: BAR 4 [mem 0x50790000-0x50790fff 64bit]: assigned
+[    3.201688] pci 0000:08:00.1: BAR 4 [mem 0x50791000-0x50791fff 64bit]: assigned
+[    3.202060] pci 0000:00:04.0: PCI bridge to [bus 08]
+[    3.202317] pci 0000:00:04.0:   bridge window [mem 0x50700000-0x507fffff]
+[    3.203786] pci_bus 0000:00: resource 4 [mem 0x50000000-0x5fffffff]
+[    3.204098] pci_bus 0000:01: resource 1 [mem 0x50000000-0x500fffff]
+[    3.204408] pci_bus 0000:02: resource 1 [mem 0x50100000-0x501fffff]
+[    3.205817] pci_bus 0000:03: resource 1 [mem 0x50200000-0x506fffff]
+[    3.206128] pci_bus 0000:04: resource 1 [mem 0x50200000-0x505fffff]
+[    3.206438] pci_bus 0000:05: resource 1 [mem 0x50200000-0x502fffff]
+[    3.207895] pci_bus 0000:06: resource 1 [mem 0x50300000-0x503fffff]
+[    3.208208] pci_bus 0000:07: resource 1 [mem 0x50400000-0x504fffff]
+[    3.208518] pci_bus 0000:08: resource 1 [mem 0x50700000-0x507fffff]
+[    3.210299] pcieport 0000:00:01.0: enabling device (0000 -> 0002)
+[    3.212210] pcieport 0000:00:02.0: enabling device (0000 -> 0002)
+[    3.212800] pcieport 0000:00:03.0: enabling device (0000 -> 0002)
+[    3.214486] pcieport 0000:00:04.0: enabling device (0000 -> 0002)
+[    3.217026] pcieport 0000:03:00.0: enabling device (0000 -> 0002)
+[    3.218849] pcieport 0000:04:00.0: enabling device (0000 -> 0002)
+[    3.220784] pcieport 0000:04:01.0: enabling device (0000 -> 0002)
+[    3.222600] pcieport 0000:04:02.0: enabling device (0000 -> 0002)
+[    3.576561] xen:xen_evtchn: Event-channel device installed
+[    3.685019] Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+[    3.735973] msm_serial: driver initialized
+[    3.741814] SuperH (H)SCI(F) driver initialized
+[    3.744265] STM32 USART driver initialized
+[    3.851948] loop: module loaded
+[    3.852281] Invalid max_queues (4), will use default max: 2.
+[    3.865458] basic-mmio-gpio: Failed to locate of_node [id: -2]
+[    3.871969] basic-mmio-gpio: Failed to locate of_node [id: -2]
+[    3.878065] basic-mmio-gpio: Failed to locate of_node [id: -2]
+[    4.014168] megasas: 07.734.00.00-rc1
+[    4.021081] ahci 0000:00:1f.0: enabling device (0000 -> 0002)
+[    4.025291] ahci 0000:00:1f.0: AHCI vers 0001.0301, 32 command slots, 6 Gbps, SATA mode
+[    4.025659] ahci 0000:00:1f.0: 1/1 ports implemented (port mask 0x1)
+[    4.027057] ahci 0000:00:1f.0: flags: 64bit ncq only 
+[    4.042104] scsi host0: ahci
+[    4.044671] ata1: SATA max UDMA/133 abar m8192@0x50896000 port 0x50896100 irq 20 lpm-pol 1
+[    4.046860] ahci 0000:01:00.0: enabling device (0000 -> 0002)
+[    4.049532] ahci 0000:01:00.0: AHCI vers 0001.0301, 32 command slots, 6 Gbps, SATA mode
+[    4.051054] ahci 0000:01:00.0: 1/1 ports implemented (port mask 0x1)
+[    4.051357] ahci 0000:01:00.0: flags: 64bit ncq only 
+[    4.066339] scsi host1: ahci
+[    4.068862] ata2: SATA max UDMA/133 abar m8192@0x50006000 port 0x50006100 irq 21 lpm-pol 1
+[    4.071096] ahci 0000:05:00.0: enabling device (0000 -> 0002)
+[    4.075057] ahci 0000:05:00.0: AHCI vers 0001.0301, 32 command slots, 6 Gbps, SATA mode
+[    4.075470] ahci 0000:05:00.0: 1/1 ports implemented (port mask 0x1)
+[    4.076871] ahci 0000:05:00.0: flags: 64bit ncq only 
+[    4.089069] scsi host2: ahci
+[    4.091561] ata3: SATA max UDMA/133 abar m8192@0x50206000 port 0x50206100 irq 22 lpm-pol 1
+[    4.110384] physmap-flash 8000000.flash: physmap platform flash device: [mem 0x08000000-0x0bffffff]
+[    4.110793] 8000000.flash: Found 2 x16 devices at 0x0 in 32-bit bank. Manufacturer ID 0x000089 Chip ID 0x000018
+[    4.112380] Intel/Sharp Extended Query Table at 0x0031
+[    4.112623] Intel/Sharp Extended Query Table at 0x0031
+[    4.113970] Using buffer write method
+[    4.114148] erase region 0: offset=0x0,size=0x40000,blocks=256
+[    4.114502] physmap-flash 8000000.flash: physmap platform flash device: [mem 0x0c000000-0x0fffffff]
+[    4.116108] 8000000.flash: Found 2 x16 devices at 0x0 in 32-bit bank. Manufacturer ID 0x000089 Chip ID 0x000018
+[    4.116550] Intel/Sharp Extended Query Table at 0x0031
+[    4.116793] Intel/Sharp Extended Query Table at 0x0031
+[    4.117036] Using buffer write method
+[    4.118318] erase region 0: offset=0x0,size=0x40000,blocks=256
+[    4.118600] Concatenating MTD devices:
+[    4.118772] (0): "8000000.flash"
+[    4.118951] (1): "8000000.flash"
+[    4.120260] into device "8000000.flash"
+[    4.355689] ata1: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+[    4.356070] ata1.00: ATA-10: empty-disk.img, 0.1.0, max UDMA/133
+[    4.356365] ata1.00: 524288 sectors, multi 0: LBA48 NCQ (depth 1)
+[    4.358494] ata1.00: configured for UDMA/133
+[    4.372153] scsi 0:0:0:0: Direct-Access     ATA      empty-disk.img   0    PQ: 0 ANSI: 5
+[    4.386619] sd 0:0:0:0: [sda] 524288 512-byte logical blocks: (268 MB/256 MiB)
+[    4.387061] ata2: SATA link down (SStatus 0 SControl 300)
+[    4.388687] sd 0:0:0:0: [sda] Write Protect is off
+[    4.388942] sd 0:0:0:0: [sda] Mode Sense: 00 3a 00 00
+[    4.390784] sd 0:0:0:0: [sda] Write cache: disabled, read cache: enabled, doesn't support DPO or FUA
+[    4.392915] sd 0:0:0:0: [sda] Preferred minimum I/O size 512 bytes
+[    4.405513] ata3: SATA link down (SStatus 0 SControl 300)
+[    4.424998] sd 0:0:0:0: [sda] Attached SCSI disk
+[   88.691723] Freeing initrd memory: 95016K
+[   88.803746] tun: Universal TUN/TAP device driver, 1.6
+[   88.867532] thunder_xcv, ver 1.0
+[   88.869149] thunder_bgx, ver 1.0
+[   88.869652] nicpf, ver 1.0
+[   88.891866] e1000: Intel(R) PRO/1000 Network Driver
+[   88.892087] e1000: Copyright (c) 1999-2006 Intel Corporation.
+[   88.893830] e1000e: Intel(R) PRO/1000 Network Driver
+[   88.894046] e1000e: Copyright(c) 1999 - 2015 Intel Corporation.
+[   88.896049] igb: Intel(R) Gigabit Ethernet Network Driver
+[   88.896280] igb: Copyright (c) 2007-2014 Intel Corporation.
+[   88.897993] igbvf: Intel(R) Gigabit Virtual Function Network Driver
+[   88.898262] igbvf: Copyright (c) 2009 - 2012 Intel Corporation.
+[   88.904224] sky2: driver version 1.30
+[   88.916365] smc91x: not found (-19).
+[   88.924817] xen_netfront: Initialising Xen virtual ethernet driver
+[   88.931219] VFIO - User Level meta-driver version: 0.3
+[   88.985511] usbcore: registered new interface driver usb-storage
+[   89.327549] input: AT Raw Set 2 keyboard as /devices/platform/bus@8000000/bus@8000000:motherboard-bus@8000000/bus@8000000:motherboard-bus@8000000:iofpga-bus@300000000/1c060000.kmi/serio0/input/input0
+[   89.361343] rtc-pl031 1c170000.rtc: registered as rtc0
+[   89.361646] rtc-pl031 1c170000.rtc: setting system clock to 2026-05-25T08:36:44 UTC (1779698204)
+[   89.374984] i2c_dev: i2c /dev entries driver
+[   89.452959] sp805-wdt 1c0f0000.watchdog: registration successful
+[   89.492787] sdhci: Secure Digital Host Controller Interface driver
+[   89.493045] sdhci: Copyright(c) Pierre Ossman
+[   89.497322] mmci-pl18x 1c050000.mmc: Got CD GPIO
+[   89.497727] mmci-pl18x 1c050000.mmc: Got WP GPIO
+[   89.503653] mmci-pl18x 1c050000.mmc: mmc0: PL180 manf 41 rev0 at 0x1c050000 irq 29,30 (pio)
+[   89.505426] Synopsys Designware Multimedia Card Interface Driver
+[   89.522396] sdhci-pltfm: SDHCI platform and OF driver helper
+[   89.568779] SMCCC: SOC_ID: ARCH_SOC_ID not implemented, skipping ....
+[   89.591689] usbcore: registered new interface driver usbhid
+[   89.591937] usbhid: USB HID core driver
+[   89.717082] NET: Registered PF_PACKET protocol family
+[   89.718775] 9pnet: Installing 9P2000 support
+[   89.725244] Key type dns_resolver registered
+[   89.950442] registered taskstats version 1
+[   89.951094] Loading compiled-in X.509 certificates
+[   90.136483] Demotion targets for Node 0: null
+[   90.155128] clk: Not disabling unused clocks
+[   90.155344] PM: genpd: Disabling unused power domains
+[   90.229238] Freeing unused kernel memory: 12096K
+[   90.231233] Run /init as init process
+[   90.231473]   with arguments:
+[   90.231640]     /init
+[   90.231772]   with environment:
+[   90.231938]     HOME=/
+[   90.232071]     TERM=linux
+dom0: debian initramfs alive
+root@(none):/# [   91.174074] input: PS/2 Generic Mouse as /devices/platform/bus@8000000/bus@8000000:motherboard-bus@8000000/bus@8000000:motherboard-bus@8000000:iofpga-bus@300000000/1c070000.kmi/serio1/input/input2
+
+root@(none):/# 
+root@(none):/# 
+root@(none):/# echo 1 > /proc/irq/20/smp_affinity_list
+root@(none):/# echo 0 > /sys/block/sda/queue/read_ahead_kb 2>/dev/null || true
+root@(none):/# blockde -c 0 dd if=/dev/sda of=/dev/null bs=4K count=4096 skip=0 iflag=direct,fullblock
+4096+0 records inblock -c 0 dd if=/dev/sda of=/dev/null bs=4K count=4096 skip=0 i
+4096+0 records out

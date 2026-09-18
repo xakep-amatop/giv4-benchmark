@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "xl",
+    "vcpu-list"
+  ],
+  "before": {
+    "utc": "2026-09-10T16:05:32Z",
+    "monotonic_ns": 2434851812644
+  },
+  "after": {
+    "utc": "2026-09-10T16:05:32Z",
+    "monotonic_ns": 2434855274130
+  },
+  "returncode": 0
+}

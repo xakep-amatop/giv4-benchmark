@@ -1,0 +1,43 @@
+generated_utc=2026-06-19T20:39:32Z
+fvp_gic_mode=gicv3
+
+[xen]
+dir=/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/sources/xen
+git=yes
+head=6a21252a742ec021a814e124b88d273da37065db
+branch=detached
+upstream=xen/master
+ahead_behind=0	0
+dirty=no
+
+[linux]
+dir=/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/sources/linux
+git=yes
+head=9ecfb2f7287a967b418ba69f10d45ead0d360593
+branch=detached
+upstream=origin/master
+ahead_behind=0	0
+dirty=no
+
+[tf-a]
+dir=/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/sources/arm-trusted-firmware
+git=yes
+head=ee2f5959c087bc836cb08c49719be584f17d1116
+branch=detached
+upstream=origin/master
+ahead_behind=0	0
+dirty=no
+
+[u-boot]
+dir=/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/sources/u-boot
+git=yes
+head=922cf29dd8045f7348ce0f20145f46e8235faf21
+branch=detached
+upstream=origin/master
+ahead_behind=0	0
+dirty=no
+
+[external-binaries]
+fvp_bin=/media/mykola_kvach/data/gicv4/arm_fvp/fvp/Base_RevC_AEMvA_pkg/models/Linux64_GCC-9.3/FVP_Base_RevC-2xAEMvA
+dom0_ramdisk=/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/wakeup-autotest-initramfs.cpio.gz
+ahci_img=/media/mykola_kvach/data/gicv4/arm_fvp/empty-disk.img

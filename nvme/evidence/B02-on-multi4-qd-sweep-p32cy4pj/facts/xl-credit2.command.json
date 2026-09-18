@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "xl",
+    "sched-credit2"
+  ],
+  "before": {
+    "utc": "2026-09-12T13:44:02Z",
+    "monotonic_ns": 775451244535
+  },
+  "after": {
+    "utc": "2026-09-12T13:44:02Z",
+    "monotonic_ns": 775454697172
+  },
+  "returncode": 0
+}

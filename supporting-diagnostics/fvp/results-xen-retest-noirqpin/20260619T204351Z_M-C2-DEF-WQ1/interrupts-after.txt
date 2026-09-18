@@ -1,0 +1,26 @@
+            CPU0       CPU1       
+   0:          0          0  xen-dyn                         Edge    -event     xenbus
+  13:      14295      14346  GICv3                       27 Level     arch_timer
+  14:          1          1  GICv3                       16 Level     events
+  18:          0          0  xen-dyn                         Edge    -virq      hvc_console
+  22:          0          0  ITS-pMSI-2b400000.iommu      0 Edge      arm-smmu-v3-evtq
+  23:          0          0  ITS-pMSI-2b400000.iommu      1 Edge      arm-smmu-v3-gerror
+  24:       1872          0  GICv3                       74 Level     virtio0
+  26:          0          0  ITS-PCI-MSIX-0000:00:1f.0    0 Edge      ahci[0000:00:1f.0]
+  27:          0          0  ITS-PCI-MSIX-0000:01:00.0    0 Edge      ahci[0000:01:00.0]
+  28:          0          0  ITS-PCI-MSIX-0000:05:00.0    0 Edge      ahci[0000:05:00.0]
+  29:          1          0  GICv3                       76 Level     virtio2
+  30:          9          0  GICv3                       44 Level     kmi-pl050
+  31:        111          0  GICv3                       45 Level     kmi-pl050
+  32:          0          0  GICv3                       36 Level     rtc-pl031
+  34:          0          0  GICv3                       41 Level     mmci-pl18x (cmd)
+  35:          0          0  GICv3                       42 Level     mmci-pl18x (pio)
+IPI0:        504        120  Rescheduling interrupts
+IPI1:       2168       3358  Function call interrupts
+IPI2:          0          0  CPU stop interrupts
+IPI3:          0          0  CPU stop NMIs
+IPI4:          0          0  Timer broadcast interrupts
+IPI5:          0          4  IRQ work interrupts
+IPI6:          0          0  CPU backtrace interrupts
+IPI7:          0          0  KGDB roundup interrupts
+ Err:          0

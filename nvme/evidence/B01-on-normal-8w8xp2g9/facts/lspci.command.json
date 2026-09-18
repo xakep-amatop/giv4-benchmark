@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "lspci",
+    "-Dnnvv"
+  ],
+  "before": {
+    "utc": "2026-09-10T14:40:59Z",
+    "monotonic_ns": 3917073147929
+  },
+  "after": {
+    "utc": "2026-09-10T14:40:59Z",
+    "monotonic_ns": 3917137965255
+  },
+  "returncode": 0
+}

@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "lscpu",
+    "-e"
+  ],
+  "before": {
+    "utc": "2026-09-10T17:13:09Z",
+    "monotonic_ns": 305139425218
+  },
+  "after": {
+    "utc": "2026-09-10T17:13:09Z",
+    "monotonic_ns": 305142913714
+  },
+  "returncode": 0
+}

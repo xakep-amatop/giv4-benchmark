@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "inspect_only": false,
+  "identity_ok": false,
+  "ready": false,
+  "errors": [
+    "Cannot stat target: [Errno 2] No such file or directory: '/mnt/ebs-test/nvme-read.bin'"
+  ],
+  "readiness_errors": [],
+  "warnings": [],
+  "target": {
+    "requested_path": "/mnt/ebs-test/nvme-read.bin"
+  },
+  "namespace": {},
+  "controller": {},
+  "pci": {},
+  "initialization": {},
+  "queue": {},
+  "module_parameters": {},
+  "expected_serial": "vol0ecf37c8b59a83bcf",
+  "expected_serial_normalized": "vol0ecf37c8b59a83bcf",
+  "capture": {
+    "created_utc": "2026-09-10T11:46:54.308040+00:00",
+    "boot_id_before": "9e64b683-5289-46b8-b259-9291f8262138",
+    "linux_cmdline": "root=PARTUUID=6860156a-17bb-492c-bd24-6420a30cd2cd rw rootfstype=ext4 rootwait console=hvc0 loglevel=3 ignore_loglevel clk_ignore_unused no_console_suspend initcall_blacklist=armv8_pmu_driver_init,serial8250_pci_init 8250_core.nr_uarts=0 8250.nr_uarts=0 iommu.passthrough=1",
+    "linux_version": "Linux version 7.0.0-rc1+ (mykola_kvach@EPUAKYIW02F7) (aarch64-linux-gnu-gcc (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #5 SMP PREEMPT Thu Mar  5 02:23:30 EET 2026",
+    "hypervisor_type": "xen",
+    "xen_capabilities": "control_d",
+    "mountinfo": "28 1 259:4 / / rw,relatime shared:1 - ext4 /dev/root rw,discard,errors=remount-ro\n29 28 0:7 / /dev rw,relatime shared:2 - devtmpfs devtmpfs rw,size=32831920k,nr_inodes=8207980,mode=755,inode64\n30 28 0:25 / /proc rw,nosuid,nodev,noexec,relatime shared:5 - proc proc rw\n31 28 0:26 / /sys rw,nosuid,nodev,noexec,relatime shared:6 - sysfs sysfs rw\n32 31 0:8 / /sys/kernel/security rw,nosuid,nodev,noexec,relatime shared:7 - securityfs securityfs rw\n33 29 0:27 / /dev/shm rw,nosuid,nodev shared:3 - tmpfs tmpfs rw,inode64\n34 29 0:28 / /dev/pts rw,nosuid,noexec,relatime shared:4 - devpts devpts rw,gid=5,mode=600,ptmxmode=000\n35 28 0:29 / /run rw,nosuid,nodev shared:11 - tmpfs tmpfs rw,size=13147144k,nr_inodes=819200,mode=755,inode64\n36 31 0:30 / /sys/fs/cgroup rw,nosuid,nodev,noexec,relatime shared:8 - cgroup2 cgroup2 rw,nsdelegate,memory_recursiveprot\n37 31 0:31 / /sys/fs/pstore rw,nosuid,nodev,noexec,relatime shared:9 - pstore none rw\n38 31 0:32 / /sys/fs/bpf rw,nosuid,nodev,noexec,relatime shared:10 - bpf bpf rw,mode=700\n39 29 0:33 / /dev/hugepages rw,nosuid,nodev,relatime shared:12 - hugetlbfs hugetlbfs rw,pagesize=2M\n40 31 0:14 / /sys/kernel/tracing rw,nosuid,nodev,noexec,relatime shared:13 - tracefs tracefs rw\n41 35 0:34 / /run/lock rw,nosuid,nodev,noexec,relatime shared:14 - tmpfs tmpfs rw,size=5120k,inode64\n42 29 0:24 / /dev/mqueue rw,nosuid,nodev,noexec,relatime shared:15 - mqueue mqueue rw\n43 31 0:9 / /sys/kernel/debug rw,nosuid,nodev,noexec,relatime shared:16 - debugfs debugfs rw\n44 28 0:35 / /tmp rw,nosuid,nodev shared:17 - tmpfs tmpfs rw,nr_inodes=1048576,inode64\n64 35 0:36 / /run/credentials/systemd-journald.service ro,nosuid,nodev,noexec,relatime,nosymfollow shared:18 - tmpfs tmpfs rw,size=1024k,nr_inodes=1024,mode=700,inode64,noswap\n45 31 0:37 / /sys/fs/fuse/connections rw,nosuid,nodev,noexec,relatime shared:19 - fusectl fusectl rw\n67 35 0:38 / /run/credentials/systemd-resolved.service ro,nosuid,nodev,noexec,relatime,nosymfollow shared:20 - tmpfs tmpfs rw,size=1024k,nr_inodes=1024,mode=700,inode64,noswap\n162 35 0:45 / /run/credentials/systemd-networkd.service ro,nosuid,nodev,noexec,relatime,nosymfollow shared:113 - tmpfs tmpfs rw,size=1024k,nr_inodes=1024,mode=700,inode64,noswap\n48 30 0:49 / /proc/xen rw,relatime shared:138 - xenfs xenfs rw\n50 28 259:1 / /mnt/ebs-test ro,relatime shared:147 - ext4 /dev/nvme1n1 ro",
+    "pci_irq_affinity": {},
+    "commands": {
+      "uname": {
+        "argv": [
+          "uname",
+          "-a"
+        ],
+        "returncode": 0,
+        "error": null,
+        "elapsed_ns": 1449403
+      },
+      "xl-info": {
+        "argv": [
+          "xl",
+          "info"
+        ],
+        "returncode": 0,
+        "error": null,
+        "elapsed_ns": 3400011
+      },
+      "xl-vcpu-list": {
+        "argv": [
+          "xl",
+          "vcpu-list"
+        ],
+        "returncode": 0,
+        "error": null,
+        "elapsed_ns": 3369391
+      },
+      "xl-dmesg": {
+        "argv": [
+          "xl",
+          "dmesg"
+        ],
+        "returncode": 0,
+        "error": null,
+        "elapsed_ns": 3354974
+      },
+      "lsblk": {
+        "argv": [
+          "lsblk",
+          "-b",
+          "-O",
+          "-J"
+        ],
+        "returncode": 0,
+        "error": null,
+        "elapsed_ns": 7449454
+      },
+      "findmnt": {
+        "argv": [
+          "findmnt",
+          "-J"
+        ],
+        "returncode": 0,
+        "error": null,
+        "elapsed_ns": 3383231
+      }
+    },
+    "xen_identity": {
+      "nr_cpus": "16",
+      "xen_major": "4",
+      "xen_minor": "23",
+      "xen_extra": "-unstable",
+      "xen_version": "4.23-unstable",
+      "xen_scheduler": "credit2",
+      "xen_changeset": "Fri Aug 21 16:25:58 2026 +0200 git:aec76182a6",
+      "xen_commandline": "acpi=force iommu=no dom0_mem=64G sched=credit2 maxcpus=16 dom0_max_vcpus=8 loglvl=warning guest_loglvl=none/warning vwfi=trap gicv4_direct_lpi=0 sched_ratelimit_us=1000"
+    },
+    "boot_id_after": "9e64b683-5289-46b8-b259-9291f8262138",
+    "boot_identity_unchanged": true
+  }
+}

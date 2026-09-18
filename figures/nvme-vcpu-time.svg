@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="515.2755905511812" height="218" preserveAspectRatio="xMinYMin meet" viewBox="0 0 515 218" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="515.2755905511812" height="218"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-218)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="3.0" y="182" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 9px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,364) scale(1,-1)">Worker vCPU time over full sweep (s)</text>
+			<g transform="">
+				<path d="M 44,32 L 243.637795,32 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.3;"/>
+				<path d="M 44,63.75 L 243.637795,63.75 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.3;"/>
+				<path d="M 44,95.5 L 243.637795,95.5 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.3;"/>
+				<path d="M 44,127.25 L 243.637795,127.25 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.3;"/>
+				<path d="M 44,159 L 243.637795,159 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.3;"/>
+				<g transform="">
+					<rect x="61.61509958314035" y="32.0" width="29.358499305233906" height="83.708875" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(32%,42%,50%); fill-rule: evenodd;"/>
+					<rect x="161.43399722093562" y="32.0" width="29.35849930523392" height="105.36237499999999" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(32%,42%,50%); fill-rule: evenodd;"/>
+					<rect x="96.84529874942103" y="32.0" width="29.358499305233906" height="80.18462500000001" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(0%,52%,45%); fill-rule: evenodd;"/>
+					<rect x="196.66419638721632" y="32.0" width="29.35849930523392" height="99.01237499999999" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(0%,52%,45%); fill-rule: evenodd;"/>
+					<g transform=""/>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 44,32 L 243.637795,32 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 44,32 L 44,27 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 143.818898,32 L 143.818898,27 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 243.637795,32 L 243.637795,27 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,93.909449,27)">
+							<text x="-11.5283203125" y="-7.5" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7.5px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-15) scale(1,-1)">Single</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,193.728346,27)">
+							<text x="-25.40771484375" y="-7.5" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7.5px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-15) scale(1,-1)">Four volumes</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 44,32 L 44,159 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 44,32 L 39,32 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 44,63.75 L 39,63.75 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 44,95.5 L 39,95.5 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 44,127.25 L 39,127.25 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 44,159 L 39,159 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,39,32)">
+							<text x="-4.45361328125" y="-2.8000000000000007" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-5) scale(1,-1)">0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,39,63.75)">
+							<text x="-13.36083984375" y="-2.8000000000000007" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-5) scale(1,-1)">200</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,39,95.5)">
+							<text x="-13.36083984375" y="-2.8000000000000007" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-5) scale(1,-1)">400</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,39,127.25)">
+							<text x="-13.36083984375" y="-2.8000000000000007" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-5) scale(1,-1)">600</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,39,159)">
+							<text x="-13.36083984375" y="-2.8000000000000007" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-5) scale(1,-1)">800</text>
+						</g>
+					</g>
+				</g>
+			</g>
+			<text x="260.6377952755906" y="182" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 9px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,364) scale(1,-1)">All Dom0 vCPU time over full sweep (s)</text>
+			<g transform="">
+				<path d="M 301.637795,32 L 501.275591,32 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.3;"/>
+				<path d="M 301.637795,63.75 L 501.275591,63.75 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.3;"/>
+				<path d="M 301.637795,95.5 L 501.275591,95.5 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.3;"/>
+				<path d="M 301.637795,127.25 L 501.275591,127.25 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.3;"/>
+				<path d="M 301.637795,159 L 501.275591,159 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.3;"/>
+				<g transform="">
+					<rect x="319.25289485873094" y="32.0" width="29.35849930523392" height="85.59800000000001" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(32%,42%,50%); fill-rule: evenodd;"/>
+					<rect x="419.0717924965262" y="32.0" width="29.35849930523392" height="106.94987499999999" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(32%,42%,50%); fill-rule: evenodd;"/>
+					<rect x="354.4830940250116" y="32.0" width="29.35849930523392" height="82.1055" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(0%,52%,45%); fill-rule: evenodd;"/>
+					<rect x="454.30199166280687" y="32.0" width="29.35849930523392" height="100.61574999999999" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(0%,52%,45%); fill-rule: evenodd;"/>
+					<g transform=""/>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 301.637795,32 L 501.275591,32 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 301.637795,32 L 301.637795,27 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 401.456693,32 L 401.456693,27 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 501.275591,32 L 501.275591,27 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,351.547244,27)">
+							<text x="-11.5283203125" y="-7.5" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7.5px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-15) scale(1,-1)">Single</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,451.366142,27)">
+							<text x="-25.40771484375" y="-7.5" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7.5px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-15) scale(1,-1)">Four volumes</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 301.637795,32 L 301.637795,159 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 301.637795,32 L 296.637795,32 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 301.637795,63.75 L 296.637795,63.75 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 301.637795,95.5 L 296.637795,95.5 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 301.637795,127.25 L 296.637795,127.25 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 301.637795,159 L 296.637795,159 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,296.637795,32)">
+							<text x="-4.45361328125" y="-2.8000000000000007" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-5) scale(1,-1)">0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,296.637795,63.75)">
+							<text x="-13.36083984375" y="-2.8000000000000007" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-5) scale(1,-1)">200</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,296.637795,95.5)">
+							<text x="-13.36083984375" y="-2.8000000000000007" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-5) scale(1,-1)">400</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,296.637795,127.25)">
+							<text x="-13.36083984375" y="-2.8000000000000007" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-5) scale(1,-1)">600</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,296.637795,159)">
+							<text x="-13.36083984375" y="-2.8000000000000007" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-5) scale(1,-1)">800</text>
+						</g>
+					</g>
+				</g>
+			</g>
+			<rect x="393.27559055118115" y="201" width="10.0" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,42%,50%); fill-rule: evenodd;"/>
+			<text x="408.27559055118115" y="202" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8px;fill: rgb(31%,38%,44%); stroke:none;" transform="translate(0,404) scale(1,-1)">OFF</text>
+			<rect x="453.27559055118115" y="201" width="10.0" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,52%,45%); fill-rule: evenodd;"/>
+			<text x="468.27559055118115" y="202" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8px;fill: rgb(31%,38%,44%); stroke:none;" transform="translate(0,404) scale(1,-1)">ON</text>
+		</g>
+	</g>
+</svg>

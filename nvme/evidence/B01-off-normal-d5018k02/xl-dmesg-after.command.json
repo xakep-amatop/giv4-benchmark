@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "xl",
+    "dmesg"
+  ],
+  "before": {
+    "utc": "2026-09-10T12:29:08Z",
+    "monotonic_ns": 2981985296216
+  },
+  "after": {
+    "utc": "2026-09-10T12:29:08Z",
+    "monotonic_ns": 2981988751272
+  },
+  "returncode": 0
+}

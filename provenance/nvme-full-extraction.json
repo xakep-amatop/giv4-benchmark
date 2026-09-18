@@ -1,0 +1,34 @@
+{
+  "B01-off-2cb3adf4-c57c-44f0-9159-50d4f752e786.tar.gz": {
+    "selected_run_files": 646,
+    "shared_boot_files": 36
+  },
+  "B01-off-9e64b683-5289-46b8-b259-9291f8262138.tar.gz": {
+    "selected_run_files": 632,
+    "shared_boot_files": 29
+  },
+  "B01-on-3d949bda-70ae-4f0a-b698-acdfef74d6ab.tar.gz": {
+    "selected_run_files": 632,
+    "shared_boot_files": 38
+  },
+  "B02-off-d4ae8c24-59de-47ce-9ae0-db01d83b15fd.tar.gz": {
+    "selected_run_files": 632,
+    "shared_boot_files": 38
+  },
+  "B02-on-4e579f42-922a-4cb5-aa27-70867e2c38bf.tar.gz": {
+    "selected_run_files": 646,
+    "shared_boot_files": 35
+  },
+  "B02-on-a74aa092-0904-4b70-a624-b3cbd2435ed2.tar.gz": {
+    "selected_run_files": 632,
+    "shared_boot_files": 38
+  },
+  "B03-off-1c004aaa-34b4-457d-a459-14726d41954a.tar.gz": {
+    "selected_run_files": 538,
+    "shared_boot_files": 36
+  },
+  "B03-on-0991cc1e-be17-46a7-95b9-994e5508d7c0.tar.gz": {
+    "selected_run_files": 538,
+    "shared_boot_files": 36
+  }
+}

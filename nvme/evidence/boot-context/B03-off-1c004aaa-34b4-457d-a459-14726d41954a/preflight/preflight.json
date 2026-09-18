@@ -1,0 +1,265 @@
+{
+  "schema": 1,
+  "inspect_only": false,
+  "identity_ok": true,
+  "ready": true,
+  "errors": [],
+  "readiness_errors": [],
+  "warnings": [
+    "Identity is a snapshot: re-run preflight immediately before fio and retain device/boot identities with the result"
+  ],
+  "target": {
+    "requested_path": "/mnt/ebs-test/nvme-read.bin",
+    "path": "/mnt/ebs-test/nvme-read.bin",
+    "kind": "file",
+    "major_minor": "259:2",
+    "stat_size": 4294967296,
+    "inode": 13,
+    "mtime_ns": 1789196785558223226,
+    "block_sysfs": "/sys/devices/pci0001:00/0001:00:00.0/0001:01:00.0/0001:02:01.3/0001:0e:00.0/nvme/nvme1/nvme1n1",
+    "block_name": "nvme1n1"
+  },
+  "namespace": {
+    "name": "nvme1n1",
+    "sysfs": "/sys/devices/pci0001:00/0001:00:00.0/0001:01:00.0/0001:02:01.3/0001:0e:00.0/nvme/nvme1/nvme1n1",
+    "dev": "259:2",
+    "nsid": "1",
+    "uuid": "c18055ba-be2b-5748-a4c6-2666d3c6e4e3",
+    "wwid": "uuid.c18055ba-be2b-5748-a4c6-2666d3c6e4e3",
+    "size": "335544320",
+    "ro": "0",
+    "stat": "707        0     9522      405        0        0        0        0        0      380      405        0        0        0        0        0        0",
+    "inflight": "0        0"
+  },
+  "controller": {
+    "name": "nvme1",
+    "sysfs": "/sys/devices/pci0001:00/0001:00:00.0/0001:01:00.0/0001:02:01.3/0001:0e:00.0/nvme/nvme1",
+    "serial": "vol046e36c5a34cc267e",
+    "model": "Amazon Elastic Block Store",
+    "firmware_rev": "2.0",
+    "transport": "pcie",
+    "address": "0001:0e:00.0",
+    "state": "live",
+    "queue_count": "3",
+    "sqsize": "127",
+    "serial_normalized": "vol046e36c5a34cc267e",
+    "ebs_volume_id": "vol-046e36c5a34cc267e"
+  },
+  "pci": {
+    "bdf": "0001:0e:00.0",
+    "sysfs": "/sys/devices/pci0001:00/0001:00:00.0/0001:01:00.0/0001:02:01.3/0001:0e:00.0",
+    "driver": "nvme",
+    "vendor": "0x1d0f",
+    "device": "0x0065",
+    "subsystem_vendor": "0x1d0f",
+    "subsystem_device": "0x0000",
+    "numa_node": "0",
+    "local_cpulist": "0-7",
+    "current_link_speed": "16.0 GT/s PCIe",
+    "current_link_width": "8",
+    "msi_irqs": {
+      "26": "msix",
+      "32": "msix",
+      "33": "msix"
+    }
+  },
+  "initialization": {
+    "required": true,
+    "marker_path": "/mnt/ebs-test/nvme-read.bin.initialized.json",
+    "valid": true,
+    "errors": [],
+    "proof_scope": "Preparation marker plus unchanged file metadata; no full content rescan",
+    "marker": {
+      "path": "/mnt/ebs-test/nvme-read.bin",
+      "size": 4294967296,
+      "inode": 13,
+      "mtime_ns": 1789196785558223226,
+      "created_utc": "2026-09-12T07:06:32Z",
+      "method": "Full sequential write of random data followed by fsync"
+    },
+    "allocated_bytes": 4294971392
+  },
+  "queue": {
+    "limits": {
+      "logical_block_size": "512",
+      "physical_block_size": "4096",
+      "minimum_io_size": "4096",
+      "optimal_io_size": "4096",
+      "nr_requests": "127",
+      "scheduler": "[none]",
+      "nomerges": "0",
+      "max_sectors_kb": "252",
+      "max_hw_sectors_kb": "252",
+      "max_segments": "64",
+      "max_segment_size": "4294967295",
+      "read_ahead_kb": "128",
+      "write_cache": "write through",
+      "rotational": "0"
+    },
+    "hardware_contexts": {
+      "0": {
+        "cpu_list": "0, 1, 2, 3",
+        "nr_tags": "127",
+        "nr_reserved_tags": "0"
+      },
+      "1": {
+        "cpu_list": "4, 5, 6, 7",
+        "nr_tags": "127",
+        "nr_reserved_tags": "0"
+      }
+    }
+  },
+  "module_parameters": {
+    "nvme.io_queue_depth": "1024",
+    "nvme.max_host_mem_size_mb": "128",
+    "nvme.noacpi": "N",
+    "nvme.poll_queues": "0",
+    "nvme.sgl_threshold": "32768",
+    "nvme.use_cmb_sqes": "Y",
+    "nvme.use_threaded_interrupts": "0",
+    "nvme.write_queues": "0",
+    "nvme_core.admin_timeout": "60",
+    "nvme_core.apst_primary_latency_tol_us": "15000",
+    "nvme_core.apst_primary_timeout_ms": "100",
+    "nvme_core.apst_secondary_latency_tol_us": "100000",
+    "nvme_core.apst_secondary_timeout_ms": "2000",
+    "nvme_core.default_ps_max_latency_us": "100000",
+    "nvme_core.disable_pi_offsets": "N",
+    "nvme_core.force_apst": "N",
+    "nvme_core.io_timeout": "30",
+    "nvme_core.iopolicy": "numa",
+    "nvme_core.max_retries": "5",
+    "nvme_core.multipath": "Y",
+    "nvme_core.multipath_always_on": "N",
+    "nvme_core.shutdown_timeout": "5"
+  },
+  "expected_serial": "vol046e36c5a34cc267e",
+  "expected_serial_normalized": "vol046e36c5a34cc267e",
+  "capture": {
+    "created_utc": "2026-09-12T10:08:19.607354+00:00",
+    "boot_id_before": "1c004aaa-34b4-457d-a459-14726d41954a",
+    "linux_cmdline": "root=PARTUUID=6860156a-17bb-492c-bd24-6420a30cd2cd rw rootfstype=ext4 rootwait console=hvc0 loglevel=3 ignore_loglevel clk_ignore_unused no_console_suspend initcall_blacklist=armv8_pmu_driver_init,serial8250_pci_init 8250_core.nr_uarts=0 8250.nr_uarts=0 iommu.passthrough=1",
+    "linux_version": "Linux version 7.0.0-rc1+ (mykola_kvach@EPUAKYIW02F7) (aarch64-linux-gnu-gcc (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #5 SMP PREEMPT Thu Mar  5 02:23:30 EET 2026",
+    "hypervisor_type": "xen",
+    "xen_capabilities": "control_d",
+    "mountinfo": "28 1 259:3 / / rw,relatime shared:1 - ext4 /dev/root rw,discard,errors=remount-ro\n29 28 0:7 / /dev rw,relatime shared:2 - devtmpfs devtmpfs rw,size=32831924k,nr_inodes=8207981,mode=755,inode64\n30 28 0:25 / /proc rw,nosuid,nodev,noexec,relatime shared:5 - proc proc rw\n31 28 0:26 / /sys rw,nosuid,nodev,noexec,relatime shared:6 - sysfs sysfs rw\n32 31 0:8 / /sys/kernel/security rw,nosuid,nodev,noexec,relatime shared:7 - securityfs securityfs rw\n33 29 0:27 / /dev/shm rw,nosuid,nodev shared:3 - tmpfs tmpfs rw,inode64\n34 29 0:28 / /dev/pts rw,nosuid,noexec,relatime shared:4 - devpts devpts rw,gid=5,mode=600,ptmxmode=000\n35 28 0:29 / /run rw,nosuid,nodev shared:11 - tmpfs tmpfs rw,size=13147148k,nr_inodes=819200,mode=755,inode64\n36 31 0:30 / /sys/fs/cgroup rw,nosuid,nodev,noexec,relatime shared:8 - cgroup2 cgroup2 rw,nsdelegate,memory_recursiveprot\n37 31 0:31 / /sys/fs/pstore rw,nosuid,nodev,noexec,relatime shared:9 - pstore none rw\n38 31 0:32 / /sys/fs/bpf rw,nosuid,nodev,noexec,relatime shared:10 - bpf bpf rw,mode=700\n39 31 0:9 / /sys/kernel/debug rw,nosuid,nodev,noexec,relatime shared:12 - debugfs debugfs rw\n40 35 0:33 / /run/lock rw,nosuid,nodev,noexec,relatime shared:13 - tmpfs tmpfs rw,size=5120k,inode64\n41 31 0:14 / /sys/kernel/tracing rw,nosuid,nodev,noexec,relatime shared:14 - tracefs tracefs rw\n42 29 0:24 / /dev/mqueue rw,nosuid,nodev,noexec,relatime shared:15 - mqueue mqueue rw\n43 28 0:34 / /tmp rw,nosuid,nodev shared:16 - tmpfs tmpfs rw,size=32867864k,nr_inodes=1048576,inode64\n44 29 0:35 / /dev/hugepages rw,nosuid,nodev,relatime shared:17 - hugetlbfs hugetlbfs rw,pagesize=2M\n82 35 0:36 / /run/credentials/systemd-journald.service ro,nosuid,nodev,noexec,relatime,nosymfollow shared:18 - tmpfs tmpfs rw,size=1024k,nr_inodes=1024,mode=700,inode64,noswap\n45 31 0:37 / /sys/fs/fuse/connections rw,nosuid,nodev,noexec,relatime shared:19 - fusectl fusectl rw\n67 35 0:38 / /run/credentials/systemd-resolved.service ro,nosuid,nodev,noexec,relatime,nosymfollow shared:20 - tmpfs tmpfs rw,size=1024k,nr_inodes=1024,mode=700,inode64,noswap\n164 35 0:45 / /run/credentials/systemd-networkd.service ro,nosuid,nodev,noexec,relatime,nosymfollow shared:113 - tmpfs tmpfs rw,size=1024k,nr_inodes=1024,mode=700,inode64,noswap\n70 30 0:49 / /proc/xen rw,relatime shared:138 - xenfs xenfs rw\n72 28 259:2 / /mnt/ebs-test ro,relatime shared:147 - ext4 /dev/nvme1n1 ro",
+    "pci_irq_affinity": {
+      "26": {
+        "smp_affinity_list": "0-7",
+        "effective_affinity_list": "1"
+      },
+      "32": {
+        "smp_affinity_list": "0-3",
+        "effective_affinity_list": "2"
+      },
+      "33": {
+        "smp_affinity_list": "4-7",
+        "effective_affinity_list": "4"
+      }
+    },
+    "commands": {
+      "uname": {
+        "argv": [
+          "uname",
+          "-a"
+        ],
+        "returncode": 0,
+        "error": null,
+        "elapsed_ns": 1423497
+      },
+      "xl-info": {
+        "argv": [
+          "xl",
+          "info"
+        ],
+        "returncode": 0,
+        "error": null,
+        "elapsed_ns": 3392662
+      },
+      "xl-vcpu-list": {
+        "argv": [
+          "xl",
+          "vcpu-list"
+        ],
+        "returncode": 0,
+        "error": null,
+        "elapsed_ns": 3381106
+      },
+      "xl-dmesg": {
+        "argv": [
+          "xl",
+          "dmesg"
+        ],
+        "returncode": 0,
+        "error": null,
+        "elapsed_ns": 3361475
+      },
+      "lsblk": {
+        "argv": [
+          "lsblk",
+          "-b",
+          "-O",
+          "-J"
+        ],
+        "returncode": 0,
+        "error": null,
+        "elapsed_ns": 16176933
+      },
+      "findmnt": {
+        "argv": [
+          "findmnt",
+          "-J"
+        ],
+        "returncode": 0,
+        "error": null,
+        "elapsed_ns": 3383366
+      },
+      "nvme-id-ctrl": {
+        "argv": [
+          "nvme",
+          "id-ctrl",
+          "/dev/nvme1",
+          "--output-format=json"
+        ],
+        "returncode": 0,
+        "error": null,
+        "elapsed_ns": 16174661
+      },
+      "nvme-id-ns": {
+        "argv": [
+          "nvme",
+          "id-ns",
+          "/dev/nvme1n1",
+          "--output-format=json"
+        ],
+        "returncode": 0,
+        "error": null,
+        "elapsed_ns": 3385262
+      },
+      "nvme-get-feature8": {
+        "argv": [
+          "nvme",
+          "get-feature",
+          "/dev/nvme1",
+          "-f",
+          "8"
+        ],
+        "returncode": 0,
+        "error": null,
+        "elapsed_ns": 3369866
+      }
+    },
+    "xen_identity": {
+      "nr_cpus": "16",
+      "xen_major": "4",
+      "xen_minor": "23",
+      "xen_extra": "-unstable",
+      "xen_version": "4.23-unstable",
+      "xen_scheduler": "credit2",
+      "xen_changeset": "Fri Aug 21 16:25:58 2026 +0200 git:aec76182a6",
+      "xen_commandline": "acpi=force iommu=no dom0_mem=64G sched=credit2 maxcpus=16 dom0_max_vcpus=8 loglvl=warning guest_loglvl=none/warning sched_ratelimit_us=1000 gicv4_direct_lpi=0"
+    },
+    "boot_id_after": "1c004aaa-34b4-457d-a459-14726d41954a",
+    "boot_identity_unchanged": true
+  }
+}

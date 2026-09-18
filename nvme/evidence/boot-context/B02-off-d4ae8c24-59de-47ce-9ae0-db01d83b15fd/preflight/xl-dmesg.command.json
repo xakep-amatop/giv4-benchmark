@@ -1,0 +1,9 @@
+{
+  "argv": [
+    "xl",
+    "dmesg"
+  ],
+  "returncode": 0,
+  "error": null,
+  "elapsed_ns": 3375098
+}

@@ -1,0 +1,8 @@
+{
+  "finished": {
+    "utc": "2026-09-12T13:09:00Z",
+    "monotonic_ns": 4370490285624
+  },
+  "status": "workloads_and_automatic_checks_passed",
+  "manual_comparability_review_required": true
+}

@@ -1,0 +1,945 @@
+=== N01-native-udp48 | profiles=udp64-rx-4,udp64-rx-8 ===
+[setup] checking SSH and installing a session-private generator worker
+[setup] baremetal, direct=baremetal, DUT=enP1s33/172.31.17.191, generator=172.31.18.51
+=== RECORDED UDP MAP; UDP4 USES THE FIRST FOUR ROWS ===
+flow 0 40000->9000: DUT RX q15, IRQ/receiver CPU0; generator CPU8, target TX q0
+flow 1 40001->9001: DUT RX q6, IRQ/receiver CPU1; generator CPU9, target TX q1
+flow 2 40002->9002: DUT RX q11, IRQ/receiver CPU2; generator CPU10, target TX q2
+flow 3 40003->9003: DUT RX q2, IRQ/receiver CPU3; generator CPU11, target TX q3
+flow 4 40004->9004: DUT RX q5, IRQ/receiver CPU4; generator CPU12, target TX q4
+flow 5 40005->9005: DUT RX q12, IRQ/receiver CPU5; generator CPU13, target TX q5
+flow 6 40006->9006: DUT RX q1, IRQ/receiver CPU6; generator CPU14, target TX q6
+flow 7 40007->9007: DUT RX q8, IRQ/receiver CPU7; generator CPU15, target TX q7
+=== 4 × 200M = 800M aggregate; repeat 1/3 ===
+===== udp64-rx-4 run 1/3 =====
+[xenperf] BEFORE (outside CPU/IRQ/goodput measurement)
+[traffic] run-01: 5.0s, 4 UDP flow(s)
+[traffic] run-01: 10.0s, 4 UDP flow(s)
+[traffic] run-01: 15.0s, 4 UDP flow(s)
+[traffic] run-01: 20.0s, 4 UDP flow(s)
+[traffic] run-01: 25.0s, 4 UDP flow(s)
+[xenperf] AFTER (performance snapshots already saved)
+=== FLOW RESULTS ===
+flow 0 q15 cpu0/0 0.200 Gbit/s receiver
+flow 1 q6 cpu1/1 0.200 Gbit/s receiver
+flow 2 q11 cpu2/2 0.200 Gbit/s receiver
+flow 3 q2 cpu3/3 0.200 Gbit/s receiver
+=== GENERATOR: per-flow offered-load check ===
+generator_load_status: PASS
+flow 0 generator CPU8 sender=0.199999 Gbit/s target_ratio=1.0000 iperf_process_CPU=36.61%
+flow 1 generator CPU9 sender=0.199999 Gbit/s target_ratio=1.0000 iperf_process_CPU=36.38%
+flow 2 generator CPU10 sender=0.199999 Gbit/s target_ratio=1.0000 iperf_process_CPU=36.55%
+flow 3 generator CPU11 sender=0.199999 Gbit/s target_ratio=1.0000 iperf_process_CPU=35.91%
+Generator ENA TX packets by queue (includes control traffic): q0=11718817, q1=11718771, q2=11718745, q3=11718767, q4=6, q5=18, q7=1
+Sender CPU pinning does not guarantee a separate ENA TX queue per flow.
+=== SUMMARY (application goodput; CPU/IRQ explicitly use snapshot envelopes) ===
+generator_load_status                    PASS
+target_sender_gbps                       0.8
+sender_gbps                              0.7999949085694242
+sender_min_rate_ratio                    0.9999930493863897
+gen_iperf_max_cpu_pct                    36.6118637736851
+generator_cpu_accounting_warning         True
+receiver_gbps                            0.7999724095072778
+receiver_bytes                           3000002432
+tcp_retransmits                          unavailable
+iperf_udp_loss_pct                       0.0
+ena_rx_pps_envelope                      1561116.4638730532
+ena_data_irq_per_s_envelope              254167.38918531226
+packets_per_data_irq                     6.142083593429384
+dom0_avg_cpus_envelope                   unavailable
+dom0_cpu_s_per_gib                       unavailable
+linux_accounted_busy_cores               2.099467784645167
+linux_cpu_accounting_warning             False
+gen_pps_allowance_exceeded               0
+dut_pps_allowance_exceeded               0
+gen_bw_out_allowance_exceeded            0
+dut_bw_in_allowance_exceeded             0
+udp_no_ports                             0
+WARNING: Generator CPU accounting inconsistent with wall time; this flag alone does not mean overload
+WARNING: Generator diagnostic: Generator /proc/stat accounting differs from wall time by >10%; this is not proof of CPU overload
+Saved: /root/gicv4-netbench-v4-results/N01-native-udp48-20260918T133800Z-095819/udp64-rx-4/run-01
+=== 8 × 100M = 800M aggregate; repeat 1/3 ===
+===== udp64-rx-8 run 1/3 =====
+[xenperf] BEFORE (outside CPU/IRQ/goodput measurement)
+[traffic] run-01: 5.0s, 8 UDP flow(s)
+[traffic] run-01: 10.0s, 8 UDP flow(s)
+[traffic] run-01: 15.0s, 8 UDP flow(s)
+[traffic] run-01: 20.0s, 8 UDP flow(s)
+[traffic] run-01: 25.0s, 8 UDP flow(s)
+[xenperf] AFTER (performance snapshots already saved)
+=== FLOW RESULTS ===
+flow 0 q15 cpu0/0 0.100 Gbit/s receiver
+flow 1 q6 cpu1/1 0.100 Gbit/s receiver
+flow 2 q11 cpu2/2 0.100 Gbit/s receiver
+flow 3 q2 cpu3/3 0.100 Gbit/s receiver
+flow 4 q5 cpu4/4 0.100 Gbit/s receiver
+flow 5 q12 cpu5/5 0.100 Gbit/s receiver
+flow 6 q1 cpu6/6 0.100 Gbit/s receiver
+flow 7 q8 cpu7/7 0.100 Gbit/s receiver
+=== GENERATOR: per-flow offered-load check ===
+generator_load_status: PASS
+flow 0 generator CPU8 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=19.33%
+flow 1 generator CPU9 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=19.16%
+flow 2 generator CPU10 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=19.21%
+flow 3 generator CPU11 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=18.92%
+flow 4 generator CPU12 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=18.77%
+flow 5 generator CPU13 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=18.72%
+flow 6 generator CPU14 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=18.86%
+flow 7 generator CPU15 sender=0.100000 Gbit/s target_ratio=1.0000 iperf_process_CPU=19.20%
+Generator ENA TX packets by queue (includes control traffic): q0=5859516, q1=5859495, q2=5859469, q3=5859412, q4=5859382, q5=5859398, q6=5859401, q7=5859403
+Sender CPU pinning does not guarantee a separate ENA TX queue per flow.
+=== SUMMARY (application goodput; CPU/IRQ explicitly use snapshot envelopes) ===
+generator_load_status                    PASS
+target_sender_gbps                       0.8
+sender_gbps                              0.7999953109915954
+sender_min_rate_ratio                    0.9999930253795984
+gen_iperf_max_cpu_pct                    19.325910881310932
+generator_cpu_accounting_warning         False
+receiver_gbps                            0.7999713654864969
+receiver_bytes                           3000020416
+tcp_retransmits                          unavailable
+iperf_udp_loss_pct                       0.0
+ena_rx_pps_envelope                      1561022.848442217
+ena_data_irq_per_s_envelope              564523.2323169172
+packets_per_data_irq                     2.765205021266053
+dom0_avg_cpus_envelope                   unavailable
+dom0_cpu_s_per_gib                       unavailable
+linux_accounted_busy_cores               2.608170236181377
+linux_cpu_accounting_warning             False
+gen_pps_allowance_exceeded               0
+dut_pps_allowance_exceeded               0
+gen_bw_out_allowance_exceeded            0
+dut_bw_in_allowance_exceeded             0
+udp_no_ports                             0
+Saved: /root/gicv4-netbench-v4-results/N01-native-udp48-20260918T133800Z-095819/udp64-rx-8/run-01
+=== 8 × 100M = 800M aggregate; repeat 2/3 ===
+===== udp64-rx-8 run 2/3 =====
+[xenperf] BEFORE (outside CPU/IRQ/goodput measurement)
+[traffic] run-02: 5.0s, 8 UDP flow(s)
+[traffic] run-02: 10.0s, 8 UDP flow(s)
+[traffic] run-02: 15.0s, 8 UDP flow(s)
+[traffic] run-02: 20.0s, 8 UDP flow(s)
+[traffic] run-02: 25.0s, 8 UDP flow(s)
+[xenperf] AFTER (performance snapshots already saved)
+=== FLOW RESULTS ===
+flow 0 q15 cpu0/0 0.100 Gbit/s receiver
+flow 1 q6 cpu1/1 0.100 Gbit/s receiver
+flow 2 q11 cpu2/2 0.100 Gbit/s receiver
+flow 3 q2 cpu3/3 0.100 Gbit/s receiver
+flow 4 q5 cpu4/4 0.100 Gbit/s receiver
+flow 5 q12 cpu5/5 0.100 Gbit/s receiver
+flow 6 q1 cpu6/6 0.100 Gbit/s receiver
+flow 7 q8 cpu7/7 0.100 Gbit/s receiver
+=== GENERATOR: per-flow offered-load check ===
+generator_load_status: PASS
+flow 0 generator CPU8 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=19.30%
+flow 1 generator CPU9 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=19.20%
+flow 2 generator CPU10 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=19.30%
+flow 3 generator CPU11 sender=0.100000 Gbit/s target_ratio=1.0000 iperf_process_CPU=18.95%
+flow 4 generator CPU12 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=18.78%
+flow 5 generator CPU13 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=18.78%
+flow 6 generator CPU14 sender=0.100000 Gbit/s target_ratio=1.0000 iperf_process_CPU=18.89%
+flow 7 generator CPU15 sender=0.100000 Gbit/s target_ratio=1.0000 iperf_process_CPU=19.25%
+Generator ENA TX packets by queue (includes control traffic): q0=5859402, q1=5859386, q2=5859399, q3=5859400, q4=5859400, q5=5859392, q6=5859400, q7=5859398
+Sender CPU pinning does not guarantee a separate ENA TX queue per flow.
+=== SUMMARY (application goodput; CPU/IRQ explicitly use snapshot envelopes) ===
+generator_load_status                    PASS
+target_sender_gbps                       0.8
+sender_gbps                              0.7999952513642061
+sender_min_rate_ratio                    0.9999910973989159
+gen_iperf_max_cpu_pct                    19.302030927656705
+generator_cpu_accounting_warning         False
+receiver_gbps                            0.799987648195982
+receiver_bytes                           3000001280
+tcp_retransmits                          unavailable
+iperf_udp_loss_pct                       0.0
+ena_rx_pps_envelope                      1560908.078194543
+ena_data_irq_per_s_envelope              564195.5936129015
+packets_per_data_irq                     2.7666060051909884
+dom0_avg_cpus_envelope                   unavailable
+dom0_cpu_s_per_gib                       unavailable
+linux_accounted_busy_cores               2.5667017441712803
+linux_cpu_accounting_warning             False
+gen_pps_allowance_exceeded               0
+dut_pps_allowance_exceeded               0
+gen_bw_out_allowance_exceeded            0
+dut_bw_in_allowance_exceeded             0
+udp_no_ports                             0
+Saved: /root/gicv4-netbench-v4-results/N01-native-udp48-20260918T133800Z-095819/udp64-rx-8/run-02
+=== 4 × 200M = 800M aggregate; repeat 2/3 ===
+===== udp64-rx-4 run 2/3 =====
+[xenperf] BEFORE (outside CPU/IRQ/goodput measurement)
+[traffic] run-02: 5.0s, 4 UDP flow(s)
+[traffic] run-02: 10.0s, 4 UDP flow(s)
+[traffic] run-02: 15.0s, 4 UDP flow(s)
+[traffic] run-02: 20.0s, 4 UDP flow(s)
+[traffic] run-02: 25.0s, 4 UDP flow(s)
+[xenperf] AFTER (performance snapshots already saved)
+=== FLOW RESULTS ===
+flow 0 q15 cpu0/0 0.200 Gbit/s receiver
+flow 1 q6 cpu1/1 0.200 Gbit/s receiver
+flow 2 q11 cpu2/2 0.200 Gbit/s receiver
+flow 3 q2 cpu3/3 0.200 Gbit/s receiver
+=== GENERATOR: per-flow offered-load check ===
+generator_load_status: PASS
+flow 0 generator CPU8 sender=0.199998 Gbit/s target_ratio=1.0000 iperf_process_CPU=36.65%
+flow 1 generator CPU9 sender=0.199999 Gbit/s target_ratio=1.0000 iperf_process_CPU=36.37%
+flow 2 generator CPU10 sender=0.199999 Gbit/s target_ratio=1.0000 iperf_process_CPU=36.62%
+flow 3 generator CPU11 sender=0.199999 Gbit/s target_ratio=1.0000 iperf_process_CPU=35.84%
+Generator ENA TX packets by queue (includes control traffic): q0=11718752, q1=11718818, q2=11718776, q3=11718771, q5=6, q6=6, q7=9
+Sender CPU pinning does not guarantee a separate ENA TX queue per flow.
+=== SUMMARY (application goodput; CPU/IRQ explicitly use snapshot envelopes) ===
+generator_load_status                    PASS
+target_sender_gbps                       0.8
+sender_gbps                              0.799994950436959
+sender_min_rate_ratio                    0.9999923800515618
+gen_iperf_max_cpu_pct                    36.648203561327925
+generator_cpu_accounting_warning         True
+receiver_gbps                            0.7999916512876615
+receiver_bytes                           3000000192
+tcp_retransmits                          unavailable
+iperf_udp_loss_pct                       0.00010239988858892121
+ena_rx_pps_envelope                      1561125.1823319527
+ena_data_irq_per_s_envelope              251803.20526403302
+packets_per_data_irq                     6.199781900376483
+dom0_avg_cpus_envelope                   unavailable
+dom0_cpu_s_per_gib                       unavailable
+linux_accounted_busy_cores               2.219705934969984
+linux_cpu_accounting_warning             True
+gen_pps_allowance_exceeded               0
+dut_pps_allowance_exceeded               0
+gen_bw_out_allowance_exceeded            0
+dut_bw_in_allowance_exceeded             0
+udp_no_ports                             0
+WARNING: Linux CPU totals inconsistent with wall time: do not interpret as physical CPU savings
+WARNING: Generator CPU accounting inconsistent with wall time; this flag alone does not mean overload
+WARNING: Generator diagnostic: Generator /proc/stat accounting differs from wall time by >10%; this is not proof of CPU overload
+Saved: /root/gicv4-netbench-v4-results/N01-native-udp48-20260918T133800Z-095819/udp64-rx-4/run-02
+=== 4 × 200M = 800M aggregate; repeat 3/3 ===
+===== udp64-rx-4 run 3/3 =====
+[xenperf] BEFORE (outside CPU/IRQ/goodput measurement)
+[traffic] run-03: 5.0s, 4 UDP flow(s)
+[traffic] run-03: 10.0s, 4 UDP flow(s)
+[traffic] run-03: 15.0s, 4 UDP flow(s)
+[traffic] run-03: 20.0s, 4 UDP flow(s)
+[traffic] run-03: 25.0s, 4 UDP flow(s)
+[xenperf] AFTER (performance snapshots already saved)
+=== FLOW RESULTS ===
+flow 0 q15 cpu0/0 0.200 Gbit/s receiver
+flow 1 q6 cpu1/1 0.200 Gbit/s receiver
+flow 2 q11 cpu2/2 0.200 Gbit/s receiver
+flow 3 q2 cpu3/3 0.200 Gbit/s receiver
+=== GENERATOR: per-flow offered-load check ===
+generator_load_status: PASS
+flow 0 generator CPU8 sender=0.199998 Gbit/s target_ratio=1.0000 iperf_process_CPU=36.61%
+flow 1 generator CPU9 sender=0.199999 Gbit/s target_ratio=1.0000 iperf_process_CPU=36.36%
+flow 2 generator CPU10 sender=0.199999 Gbit/s target_ratio=1.0000 iperf_process_CPU=36.54%
+flow 3 generator CPU11 sender=0.199999 Gbit/s target_ratio=1.0000 iperf_process_CPU=35.87%
+Generator ENA TX packets by queue (includes control traffic): q0=11718743, q1=11718743, q2=11718757, q3=11718762, q4=20, q5=13, q7=6
+Sender CPU pinning does not guarantee a separate ENA TX queue per flow.
+=== SUMMARY (application goodput; CPU/IRQ explicitly use snapshot envelopes) ===
+generator_load_status                    PASS
+target_sender_gbps                       0.8
+sender_gbps                              0.7999944928329745
+sender_min_rate_ratio                    0.9999919787180029
+gen_iperf_max_cpu_pct                    36.613288611458245
+generator_cpu_accounting_warning         True
+receiver_gbps                            0.799995372822519
+receiver_bytes                           2999997248
+tcp_retransmits                          unavailable
+iperf_udp_loss_pct                       0.0
+ena_rx_pps_envelope                      1561169.3394070682
+ena_data_irq_per_s_envelope              252411.5010329302
+packets_per_data_irq                     6.184896070764373
+dom0_avg_cpus_envelope                   unavailable
+dom0_cpu_s_per_gib                       unavailable
+linux_accounted_busy_cores               2.0298936890435755
+linux_cpu_accounting_warning             True
+gen_pps_allowance_exceeded               0
+dut_pps_allowance_exceeded               0
+gen_bw_out_allowance_exceeded            0
+dut_bw_in_allowance_exceeded             0
+udp_no_ports                             0
+WARNING: Linux CPU totals inconsistent with wall time: do not interpret as physical CPU savings
+WARNING: Generator CPU accounting inconsistent with wall time; this flag alone does not mean overload
+WARNING: Generator diagnostic: Generator /proc/stat accounting differs from wall time by >10%; this is not proof of CPU overload
+Saved: /root/gicv4-netbench-v4-results/N01-native-udp48-20260918T133800Z-095819/udp64-rx-4/run-03
+=== 8 × 100M = 800M aggregate; repeat 3/3 ===
+===== udp64-rx-8 run 3/3 =====
+[xenperf] BEFORE (outside CPU/IRQ/goodput measurement)
+[traffic] run-03: 5.0s, 8 UDP flow(s)
+[traffic] run-03: 10.0s, 8 UDP flow(s)
+[traffic] run-03: 15.0s, 8 UDP flow(s)
+[traffic] run-03: 20.0s, 8 UDP flow(s)
+[traffic] run-03: 25.0s, 8 UDP flow(s)
+[xenperf] AFTER (performance snapshots already saved)
+=== FLOW RESULTS ===
+flow 0 q15 cpu0/0 0.100 Gbit/s receiver
+flow 1 q6 cpu1/1 0.100 Gbit/s receiver
+flow 2 q11 cpu2/2 0.100 Gbit/s receiver
+flow 3 q2 cpu3/3 0.100 Gbit/s receiver
+flow 4 q5 cpu4/4 0.100 Gbit/s receiver
+flow 5 q12 cpu5/5 0.100 Gbit/s receiver
+flow 6 q1 cpu6/6 0.100 Gbit/s receiver
+flow 7 q8 cpu7/7 0.100 Gbit/s receiver
+=== GENERATOR: per-flow offered-load check ===
+generator_load_status: PASS
+flow 0 generator CPU8 sender=0.100000 Gbit/s target_ratio=1.0000 iperf_process_CPU=19.29%
+flow 1 generator CPU9 sender=0.100000 Gbit/s target_ratio=1.0000 iperf_process_CPU=19.11%
+flow 2 generator CPU10 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=19.23%
+flow 3 generator CPU11 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=18.87%
+flow 4 generator CPU12 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=18.76%
+flow 5 generator CPU13 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=18.71%
+flow 6 generator CPU14 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=18.88%
+flow 7 generator CPU15 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=19.24%
+Generator ENA TX packets by queue (includes control traffic): q0=5859443, q1=5859431, q2=5859417, q3=5859391, q4=5859384, q5=5859390, q6=5859394, q7=5859392
+Sender CPU pinning does not guarantee a separate ENA TX queue per flow.
+=== SUMMARY (application goodput; CPU/IRQ explicitly use snapshot envelopes) ===
+generator_load_status                    PASS
+target_sender_gbps                       0.8
+sender_gbps                              0.7999951732360445
+sender_min_rate_ratio                    0.9999933920414098
+gen_iperf_max_cpu_pct                    19.28515148996021
+generator_cpu_accounting_warning         False
+receiver_gbps                            0.7999949803071589
+receiver_bytes                           3000005376
+tcp_retransmits                          unavailable
+iperf_udp_loss_pct                       0.0
+ena_rx_pps_envelope                      1561033.8310251143
+ena_data_irq_per_s_envelope              556656.6549485528
+packets_per_data_irq                     2.804301143327433
+dom0_avg_cpus_envelope                   unavailable
+dom0_cpu_s_per_gib                       unavailable
+linux_accounted_busy_cores               2.616188949850945
+linux_cpu_accounting_warning             False
+gen_pps_allowance_exceeded               0
+dut_pps_allowance_exceeded               0
+gen_bw_out_allowance_exceeded            0
+dut_bw_in_allowance_exceeded             0
+udp_no_ports                             0
+Saved: /root/gicv4-netbench-v4-results/N01-native-udp48-20260918T133800Z-095819/udp64-rx-8/run-03
+=== 4 × 224M = 896M aggregate; repeat 1/3 ===
+===== udp64-rx-4 run 4/3 =====
+[xenperf] BEFORE (outside CPU/IRQ/goodput measurement)
+[traffic] run-04: 5.0s, 4 UDP flow(s)
+[traffic] run-04: 10.0s, 4 UDP flow(s)
+[traffic] run-04: 15.0s, 4 UDP flow(s)
+[traffic] run-04: 20.0s, 4 UDP flow(s)
+[traffic] run-04: 25.0s, 4 UDP flow(s)
+[xenperf] AFTER (performance snapshots already saved)
+=== FLOW RESULTS ===
+flow 0 q15 cpu0/0 0.223 Gbit/s receiver
+flow 1 q6 cpu1/1 0.223 Gbit/s receiver
+flow 2 q11 cpu2/2 0.223 Gbit/s receiver
+flow 3 q2 cpu3/3 0.223 Gbit/s receiver
+=== GENERATOR: per-flow offered-load check ===
+generator_load_status: PASS
+flow 0 generator CPU8 sender=0.223999 Gbit/s target_ratio=1.0000 iperf_process_CPU=40.77%
+flow 1 generator CPU9 sender=0.223998 Gbit/s target_ratio=1.0000 iperf_process_CPU=40.44%
+flow 2 generator CPU10 sender=0.223999 Gbit/s target_ratio=1.0000 iperf_process_CPU=40.70%
+flow 3 generator CPU11 sender=0.223999 Gbit/s target_ratio=1.0000 iperf_process_CPU=39.93%
+Generator ENA TX packets by queue (includes control traffic): q0=13125425, q1=13125370, q2=13125320, q3=13125283, q6=20, q7=9
+Sender CPU pinning does not guarantee a separate ENA TX queue per flow.
+=== SUMMARY (application goodput; CPU/IRQ explicitly use snapshot envelopes) ===
+generator_load_status                    PASS
+target_sender_gbps                       0.896
+sender_gbps                              0.8959944417751513
+sender_min_rate_ratio                    0.9999924764522957
+gen_iperf_max_cpu_pct                    40.774269402866224
+generator_cpu_accounting_warning         True
+receiver_gbps                            0.891746264219535
+receiver_bytes                           3344148032
+tcp_retransmits                          unavailable
+iperf_udp_loss_pct                       0.47406722329644096
+ena_rx_pps_envelope                      1740303.520595092
+ena_data_irq_per_s_envelope              228598.1628988941
+packets_per_data_irq                     7.612938831807979
+dom0_avg_cpus_envelope                   unavailable
+dom0_cpu_s_per_gib                       unavailable
+linux_accounted_busy_cores               2.1928416427422173
+linux_cpu_accounting_warning             False
+gen_pps_allowance_exceeded               0
+dut_pps_allowance_exceeded               0
+gen_bw_out_allowance_exceeded            0
+dut_bw_in_allowance_exceeded             0
+udp_no_ports                             67
+WARNING: Generator CPU accounting inconsistent with wall time; this flag alone does not mean overload
+WARNING: Generator diagnostic: Generator /proc/stat accounting differs from wall time by >10%; this is not proof of CPU overload
+Saved: /root/gicv4-netbench-v4-results/N01-native-udp48-20260918T133800Z-095819/udp64-rx-4/run-04
+=== 8 × 112M = 896M aggregate; repeat 1/3 ===
+===== udp64-rx-8 run 4/3 =====
+[xenperf] BEFORE (outside CPU/IRQ/goodput measurement)
+[traffic] run-04: 5.0s, 8 UDP flow(s)
+[traffic] run-04: 10.0s, 8 UDP flow(s)
+[traffic] run-04: 15.0s, 8 UDP flow(s)
+[traffic] run-04: 20.0s, 8 UDP flow(s)
+[traffic] run-04: 25.0s, 8 UDP flow(s)
+[xenperf] AFTER (performance snapshots already saved)
+=== FLOW RESULTS ===
+flow 0 q15 cpu0/0 0.109 Gbit/s receiver
+flow 1 q6 cpu1/1 0.109 Gbit/s receiver
+flow 2 q11 cpu2/2 0.109 Gbit/s receiver
+flow 3 q2 cpu3/3 0.109 Gbit/s receiver
+flow 4 q5 cpu4/4 0.109 Gbit/s receiver
+flow 5 q12 cpu5/5 0.109 Gbit/s receiver
+flow 6 q1 cpu6/6 0.109 Gbit/s receiver
+flow 7 q8 cpu7/7 0.109 Gbit/s receiver
+=== GENERATOR: per-flow offered-load check ===
+generator_load_status: PASS
+flow 0 generator CPU8 sender=0.111999 Gbit/s target_ratio=1.0000 iperf_process_CPU=21.38%
+flow 1 generator CPU9 sender=0.111999 Gbit/s target_ratio=1.0000 iperf_process_CPU=21.23%
+flow 2 generator CPU10 sender=0.111999 Gbit/s target_ratio=1.0000 iperf_process_CPU=21.33%
+flow 3 generator CPU11 sender=0.111999 Gbit/s target_ratio=1.0000 iperf_process_CPU=21.06%
+flow 4 generator CPU12 sender=0.111999 Gbit/s target_ratio=1.0000 iperf_process_CPU=20.88%
+flow 5 generator CPU13 sender=0.111999 Gbit/s target_ratio=1.0000 iperf_process_CPU=20.94%
+flow 6 generator CPU14 sender=0.111999 Gbit/s target_ratio=1.0000 iperf_process_CPU=21.04%
+flow 7 generator CPU15 sender=0.111999 Gbit/s target_ratio=1.0000 iperf_process_CPU=21.29%
+Generator ENA TX packets by queue (includes control traffic): q0=6562520, q1=6562519, q2=6562520, q3=6562519, q4=6562512, q5=6562511, q6=6562521, q7=6562513
+Sender CPU pinning does not guarantee a separate ENA TX queue per flow.
+=== SUMMARY (application goodput; CPU/IRQ explicitly use snapshot envelopes) ===
+generator_load_status                    PASS
+target_sender_gbps                       0.896
+sender_gbps                              0.8959940869697413
+sender_min_rate_ratio                    0.9999914524461986
+gen_iperf_max_cpu_pct                    21.382338012045373
+generator_cpu_accounting_warning         True
+receiver_gbps                            0.8717076013465878
+receiver_bytes                           3268900672
+tcp_retransmits                          unavailable
+iperf_udp_loss_pct                       2.7109411363225453
+ena_rx_pps_envelope                      1700889.0521148543
+ena_data_irq_per_s_envelope              435616.90267549694
+packets_per_data_irq                     3.9045581068378863
+dom0_avg_cpus_envelope                   unavailable
+dom0_cpu_s_per_gib                       unavailable
+linux_accounted_busy_cores               2.7133321541912694
+linux_cpu_accounting_warning             False
+gen_pps_allowance_exceeded               0
+dut_pps_allowance_exceeded               0
+gen_bw_out_allowance_exceeded            0
+dut_bw_in_allowance_exceeded             0
+udp_no_ports                             95
+WARNING: Generator CPU accounting inconsistent with wall time; this flag alone does not mean overload
+WARNING: Generator diagnostic: Generator /proc/stat accounting differs from wall time by >10%; this is not proof of CPU overload
+Saved: /root/gicv4-netbench-v4-results/N01-native-udp48-20260918T133800Z-095819/udp64-rx-8/run-04
+=== 8 × 112M = 896M aggregate; repeat 2/3 ===
+===== udp64-rx-8 run 5/3 =====
+[xenperf] BEFORE (outside CPU/IRQ/goodput measurement)
+[traffic] run-05: 5.0s, 8 UDP flow(s)
+[traffic] run-05: 10.0s, 8 UDP flow(s)
+[traffic] run-05: 15.0s, 8 UDP flow(s)
+[traffic] run-05: 20.0s, 8 UDP flow(s)
+[traffic] run-05: 25.0s, 8 UDP flow(s)
+[xenperf] AFTER (performance snapshots already saved)
+=== FLOW RESULTS ===
+flow 0 q15 cpu0/0 0.109 Gbit/s receiver
+flow 1 q6 cpu1/1 0.110 Gbit/s receiver
+flow 2 q11 cpu2/2 0.109 Gbit/s receiver
+flow 3 q2 cpu3/3 0.110 Gbit/s receiver
+flow 4 q5 cpu4/4 0.110 Gbit/s receiver
+flow 5 q12 cpu5/5 0.110 Gbit/s receiver
+flow 6 q1 cpu6/6 0.110 Gbit/s receiver
+flow 7 q8 cpu7/7 0.109 Gbit/s receiver
+=== GENERATOR: per-flow offered-load check ===
+generator_load_status: PASS
+flow 0 generator CPU8 sender=0.111999 Gbit/s target_ratio=1.0000 iperf_process_CPU=21.37%
+flow 1 generator CPU9 sender=0.111999 Gbit/s target_ratio=1.0000 iperf_process_CPU=21.21%
+flow 2 generator CPU10 sender=0.111999 Gbit/s target_ratio=1.0000 iperf_process_CPU=21.37%
+flow 3 generator CPU11 sender=0.111999 Gbit/s target_ratio=1.0000 iperf_process_CPU=21.02%
+flow 4 generator CPU12 sender=0.111999 Gbit/s target_ratio=1.0000 iperf_process_CPU=20.89%
+flow 5 generator CPU13 sender=0.111999 Gbit/s target_ratio=1.0000 iperf_process_CPU=20.91%
+flow 6 generator CPU14 sender=0.111999 Gbit/s target_ratio=1.0000 iperf_process_CPU=21.04%
+flow 7 generator CPU15 sender=0.111999 Gbit/s target_ratio=1.0000 iperf_process_CPU=21.29%
+Generator ENA TX packets by queue (includes control traffic): q0=6562536, q1=6562516, q2=6562515, q3=6562515, q4=6562525, q5=6562512, q6=6562510, q7=6562523
+Sender CPU pinning does not guarantee a separate ENA TX queue per flow.
+=== SUMMARY (application goodput; CPU/IRQ explicitly use snapshot envelopes) ===
+generator_load_status                    PASS
+target_sender_gbps                       0.896
+sender_gbps                              0.8959938699083133
+sender_min_rate_ratio                    0.9999911286474265
+gen_iperf_max_cpu_pct                    21.370132140646472
+generator_cpu_accounting_warning         True
+receiver_gbps                            0.8763113826299165
+receiver_bytes                           3286182144
+tcp_retransmits                          unavailable
+iperf_udp_loss_pct                       2.196727135064607
+ena_rx_pps_envelope                      1709883.1953679821
+ena_data_irq_per_s_envelope              436215.4464095105
+packets_per_data_irq                     3.9198180880033218
+dom0_avg_cpus_envelope                   unavailable
+dom0_cpu_s_per_gib                       unavailable
+linux_accounted_busy_cores               2.635413489462869
+linux_cpu_accounting_warning             False
+gen_pps_allowance_exceeded               0
+dut_pps_allowance_exceeded               0
+gen_bw_out_allowance_exceeded            0
+dut_bw_in_allowance_exceeded             0
+udp_no_ports                             78
+WARNING: Generator CPU accounting inconsistent with wall time; this flag alone does not mean overload
+WARNING: Generator diagnostic: Generator /proc/stat accounting differs from wall time by >10%; this is not proof of CPU overload
+Saved: /root/gicv4-netbench-v4-results/N01-native-udp48-20260918T133800Z-095819/udp64-rx-8/run-05
+=== 4 × 224M = 896M aggregate; repeat 2/3 ===
+===== udp64-rx-4 run 5/3 =====
+[xenperf] BEFORE (outside CPU/IRQ/goodput measurement)
+[traffic] run-05: 5.0s, 4 UDP flow(s)
+[traffic] run-05: 10.0s, 4 UDP flow(s)
+[traffic] run-05: 15.0s, 4 UDP flow(s)
+[traffic] run-05: 20.0s, 4 UDP flow(s)
+[traffic] run-05: 25.0s, 4 UDP flow(s)
+[xenperf] AFTER (performance snapshots already saved)
+=== FLOW RESULTS ===
+flow 0 q15 cpu0/0 0.224 Gbit/s receiver
+flow 1 q6 cpu1/1 0.224 Gbit/s receiver
+flow 2 q11 cpu2/2 0.224 Gbit/s receiver
+flow 3 q2 cpu3/3 0.224 Gbit/s receiver
+=== GENERATOR: per-flow offered-load check ===
+generator_load_status: PASS
+flow 0 generator CPU8 sender=0.223999 Gbit/s target_ratio=1.0000 iperf_process_CPU=40.65%
+flow 1 generator CPU9 sender=0.223999 Gbit/s target_ratio=1.0000 iperf_process_CPU=40.36%
+flow 2 generator CPU10 sender=0.223999 Gbit/s target_ratio=1.0000 iperf_process_CPU=40.69%
+flow 3 generator CPU11 sender=0.223999 Gbit/s target_ratio=1.0000 iperf_process_CPU=39.90%
+Generator ENA TX packets by queue (includes control traffic): q0=13125247, q1=13125250, q2=13125176, q3=13125128, q4=6, q5=19, q7=7
+Sender CPU pinning does not guarantee a separate ENA TX queue per flow.
+=== SUMMARY (application goodput; CPU/IRQ explicitly use snapshot envelopes) ===
+generator_load_status                    PASS
+target_sender_gbps                       0.896
+sender_gbps                              0.8959953227552682
+sender_min_rate_ratio                    0.9999939096360753
+gen_iperf_max_cpu_pct                    40.69350159165469
+generator_cpu_accounting_warning         True
+receiver_gbps                            0.8956214485569164
+receiver_bytes                           3358618496
+tcp_retransmits                          unavailable
+iperf_udp_loss_pct                       0.041976781457043456
+ena_rx_pps_envelope                      1747830.9631255341
+ena_data_irq_per_s_envelope              228136.1223316848
+packets_per_data_irq                     7.661362229554148
+dom0_avg_cpus_envelope                   unavailable
+dom0_cpu_s_per_gib                       unavailable
+linux_accounted_busy_cores               2.211818237558173
+linux_cpu_accounting_warning             False
+gen_pps_allowance_exceeded               0
+dut_pps_allowance_exceeded               0
+gen_bw_out_allowance_exceeded            0
+dut_bw_in_allowance_exceeded             0
+udp_no_ports                             175
+WARNING: Generator CPU accounting inconsistent with wall time; this flag alone does not mean overload
+WARNING: Generator diagnostic: Generator /proc/stat accounting differs from wall time by >10%; this is not proof of CPU overload
+Saved: /root/gicv4-netbench-v4-results/N01-native-udp48-20260918T133800Z-095819/udp64-rx-4/run-05
+=== 4 × 224M = 896M aggregate; repeat 3/3 ===
+===== udp64-rx-4 run 6/3 =====
+[xenperf] BEFORE (outside CPU/IRQ/goodput measurement)
+[traffic] run-06: 5.0s, 4 UDP flow(s)
+[traffic] run-06: 10.0s, 4 UDP flow(s)
+[traffic] run-06: 15.0s, 4 UDP flow(s)
+[traffic] run-06: 20.0s, 4 UDP flow(s)
+[traffic] run-06: 25.0s, 4 UDP flow(s)
+[xenperf] AFTER (performance snapshots already saved)
+=== FLOW RESULTS ===
+flow 0 q15 cpu0/0 0.224 Gbit/s receiver
+flow 1 q6 cpu1/1 0.224 Gbit/s receiver
+flow 2 q11 cpu2/2 0.224 Gbit/s receiver
+flow 3 q2 cpu3/3 0.224 Gbit/s receiver
+=== GENERATOR: per-flow offered-load check ===
+generator_load_status: PASS
+flow 0 generator CPU8 sender=0.223998 Gbit/s target_ratio=1.0000 iperf_process_CPU=40.75%
+flow 1 generator CPU9 sender=0.223998 Gbit/s target_ratio=1.0000 iperf_process_CPU=40.54%
+flow 2 generator CPU10 sender=0.223999 Gbit/s target_ratio=1.0000 iperf_process_CPU=40.71%
+flow 3 generator CPU11 sender=0.223999 Gbit/s target_ratio=1.0000 iperf_process_CPU=39.91%
+Generator ENA TX packets by queue (includes control traffic): q0=13125032, q1=13125032, q2=13125014, q3=13125019, q5=13, q6=7, q7=6
+Sender CPU pinning does not guarantee a separate ENA TX queue per flow.
+=== SUMMARY (application goodput; CPU/IRQ explicitly use snapshot envelopes) ===
+generator_load_status                    PASS
+target_sender_gbps                       0.896
+sender_gbps                              0.8959938347138422
+sender_min_rate_ratio                    0.9999919905482756
+gen_iperf_max_cpu_pct                    40.75052831395824
+generator_cpu_accounting_warning         True
+receiver_gbps                            0.8949596433351321
+receiver_bytes                           3356090496
+tcp_retransmits                          unavailable
+iperf_udp_loss_pct                       0.11630672205082003
+ena_rx_pps_envelope                      1746373.0734986772
+ena_data_irq_per_s_envelope              231904.1963414356
+packets_per_data_irq                     7.530585290856092
+dom0_avg_cpus_envelope                   unavailable
+dom0_cpu_s_per_gib                       unavailable
+linux_accounted_busy_cores               2.209648111170631
+linux_cpu_accounting_warning             False
+gen_pps_allowance_exceeded               0
+dut_pps_allowance_exceeded               0
+gen_bw_out_allowance_exceeded            0
+dut_bw_in_allowance_exceeded             0
+udp_no_ports                             0
+WARNING: Generator CPU accounting inconsistent with wall time; this flag alone does not mean overload
+WARNING: Generator diagnostic: Generator /proc/stat accounting differs from wall time by >10%; this is not proof of CPU overload
+Saved: /root/gicv4-netbench-v4-results/N01-native-udp48-20260918T133800Z-095819/udp64-rx-4/run-06
+=== 8 × 112M = 896M aggregate; repeat 3/3 ===
+===== udp64-rx-8 run 6/3 =====
+[xenperf] BEFORE (outside CPU/IRQ/goodput measurement)
+[traffic] run-06: 5.0s, 8 UDP flow(s)
+[traffic] run-06: 10.0s, 8 UDP flow(s)
+[traffic] run-06: 15.0s, 8 UDP flow(s)
+[traffic] run-06: 20.0s, 8 UDP flow(s)
+[traffic] run-06: 25.0s, 8 UDP flow(s)
+[xenperf] AFTER (performance snapshots already saved)
+=== FLOW RESULTS ===
+flow 0 q15 cpu0/0 0.109 Gbit/s receiver
+flow 1 q6 cpu1/1 0.109 Gbit/s receiver
+flow 2 q11 cpu2/2 0.109 Gbit/s receiver
+flow 3 q2 cpu3/3 0.109 Gbit/s receiver
+flow 4 q5 cpu4/4 0.109 Gbit/s receiver
+flow 5 q12 cpu5/5 0.109 Gbit/s receiver
+flow 6 q1 cpu6/6 0.109 Gbit/s receiver
+flow 7 q8 cpu7/7 0.109 Gbit/s receiver
+=== GENERATOR: per-flow offered-load check ===
+generator_load_status: PASS
+flow 0 generator CPU8 sender=0.111999 Gbit/s target_ratio=1.0000 iperf_process_CPU=21.31%
+flow 1 generator CPU9 sender=0.111999 Gbit/s target_ratio=1.0000 iperf_process_CPU=21.25%
+flow 2 generator CPU10 sender=0.112000 Gbit/s target_ratio=1.0000 iperf_process_CPU=21.39%
+flow 3 generator CPU11 sender=0.111999 Gbit/s target_ratio=1.0000 iperf_process_CPU=21.09%
+flow 4 generator CPU12 sender=0.111999 Gbit/s target_ratio=1.0000 iperf_process_CPU=20.93%
+flow 5 generator CPU13 sender=0.111999 Gbit/s target_ratio=1.0000 iperf_process_CPU=20.90%
+flow 6 generator CPU14 sender=0.111999 Gbit/s target_ratio=1.0000 iperf_process_CPU=21.03%
+flow 7 generator CPU15 sender=0.111999 Gbit/s target_ratio=1.0000 iperf_process_CPU=21.36%
+Generator ENA TX packets by queue (includes control traffic): q0=6562521, q1=6562515, q2=6562529, q3=6562519, q4=6562512, q5=6562519, q6=6562520, q7=6562516
+Sender CPU pinning does not guarantee a separate ENA TX queue per flow.
+=== SUMMARY (application goodput; CPU/IRQ explicitly use snapshot envelopes) ===
+generator_load_status                    PASS
+target_sender_gbps                       0.896
+sender_gbps                              0.8959941888378075
+sender_min_rate_ratio                    0.9999911905484279
+gen_iperf_max_cpu_pct                    21.387311598784954
+generator_cpu_accounting_warning         True
+receiver_gbps                            0.8713212522616135
+receiver_bytes                           3267471360
+tcp_retransmits                          unavailable
+iperf_udp_loss_pct                       2.7536785342468812
+ena_rx_pps_envelope                      1700179.2440713034
+ena_data_irq_per_s_envelope              443910.1206902366
+packets_per_data_irq                     3.8300131169259357
+dom0_avg_cpus_envelope                   unavailable
+dom0_cpu_s_per_gib                       unavailable
+linux_accounted_busy_cores               2.5472163200917044
+linux_cpu_accounting_warning             False
+gen_pps_allowance_exceeded               0
+dut_pps_allowance_exceeded               0
+gen_bw_out_allowance_exceeded            0
+dut_bw_in_allowance_exceeded             0
+udp_no_ports                             30
+WARNING: Generator CPU accounting inconsistent with wall time; this flag alone does not mean overload
+WARNING: Generator diagnostic: Generator /proc/stat accounting differs from wall time by >10%; this is not proof of CPU overload
+Saved: /root/gicv4-netbench-v4-results/N01-native-udp48-20260918T133800Z-095819/udp64-rx-8/run-06
+=== 4 × 250M = 1000M aggregate; repeat 1/3 ===
+===== udp64-rx-4 run 7/3 =====
+[xenperf] BEFORE (outside CPU/IRQ/goodput measurement)
+[traffic] run-07: 5.0s, 4 UDP flow(s)
+[traffic] run-07: 10.0s, 4 UDP flow(s)
+[traffic] run-07: 15.0s, 4 UDP flow(s)
+[traffic] run-07: 20.0s, 4 UDP flow(s)
+[traffic] run-07: 25.0s, 4 UDP flow(s)
+[xenperf] AFTER (performance snapshots already saved)
+=== FLOW RESULTS ===
+flow 0 q15 cpu0/0 0.227 Gbit/s receiver
+flow 1 q6 cpu1/1 0.226 Gbit/s receiver
+flow 2 q11 cpu2/2 0.226 Gbit/s receiver
+flow 3 q2 cpu3/3 0.220 Gbit/s receiver
+=== GENERATOR: per-flow offered-load check ===
+generator_load_status: PASS
+flow 0 generator CPU8 sender=0.249998 Gbit/s target_ratio=1.0000 iperf_process_CPU=44.81%
+flow 1 generator CPU9 sender=0.249998 Gbit/s target_ratio=1.0000 iperf_process_CPU=44.63%
+flow 2 generator CPU10 sender=0.249999 Gbit/s target_ratio=1.0000 iperf_process_CPU=44.69%
+flow 3 generator CPU11 sender=0.249998 Gbit/s target_ratio=1.0000 iperf_process_CPU=44.07%
+Generator ENA TX packets by queue (includes control traffic): q0=14648447, q1=14648495, q2=14648490, q3=14648463, q5=14, q7=3
+Sender CPU pinning does not guarantee a separate ENA TX queue per flow.
+=== SUMMARY (application goodput; CPU/IRQ explicitly use snapshot envelopes) ===
+generator_load_status                    PASS
+target_sender_gbps                       1.0
+sender_gbps                              0.9999937038478968
+sender_min_rate_ratio                    0.9999920643288294
+gen_iperf_max_cpu_pct                    44.80569767404264
+generator_cpu_accounting_warning         True
+receiver_gbps                            0.8995740300827131
+receiver_bytes                           3373449728
+tcp_retransmits                          unavailable
+iperf_udp_loss_pct                       10.041045809165574
+ena_rx_pps_envelope                      1755476.2015804388
+ena_data_irq_per_s_envelope              232996.40647246354
+packets_per_data_irq                     7.5343510064643855
+dom0_avg_cpus_envelope                   unavailable
+dom0_cpu_s_per_gib                       unavailable
+linux_accounted_busy_cores               2.210725248946232
+linux_cpu_accounting_warning             False
+gen_pps_allowance_exceeded               0
+dut_pps_allowance_exceeded               0
+gen_bw_out_allowance_exceeded            0
+dut_bw_in_allowance_exceeded             0
+udp_no_ports                             151
+WARNING: Generator CPU accounting inconsistent with wall time; this flag alone does not mean overload
+WARNING: Generator diagnostic: Generator /proc/stat accounting differs from wall time by >10%; this is not proof of CPU overload
+Saved: /root/gicv4-netbench-v4-results/N01-native-udp48-20260918T133800Z-095819/udp64-rx-4/run-07
+=== 8 × 125M = 1000M aggregate; repeat 1/3 ===
+===== udp64-rx-8 run 7/3 =====
+[xenperf] BEFORE (outside CPU/IRQ/goodput measurement)
+[traffic] run-07: 5.0s, 8 UDP flow(s)
+[traffic] run-07: 10.0s, 8 UDP flow(s)
+[traffic] run-07: 15.0s, 8 UDP flow(s)
+[traffic] run-07: 20.0s, 8 UDP flow(s)
+[traffic] run-07: 25.0s, 8 UDP flow(s)
+[xenperf] AFTER (performance snapshots already saved)
+=== FLOW RESULTS ===
+flow 0 q15 cpu0/0 0.108 Gbit/s receiver
+flow 1 q6 cpu1/1 0.109 Gbit/s receiver
+flow 2 q11 cpu2/2 0.108 Gbit/s receiver
+flow 3 q2 cpu3/3 0.109 Gbit/s receiver
+flow 4 q5 cpu4/4 0.110 Gbit/s receiver
+flow 5 q12 cpu5/5 0.110 Gbit/s receiver
+flow 6 q1 cpu6/6 0.110 Gbit/s receiver
+flow 7 q8 cpu7/7 0.108 Gbit/s receiver
+=== GENERATOR: per-flow offered-load check ===
+generator_load_status: PASS
+flow 0 generator CPU8 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=23.42%
+flow 1 generator CPU9 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=23.26%
+flow 2 generator CPU10 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=23.40%
+flow 3 generator CPU11 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=22.90%
+flow 4 generator CPU12 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=22.76%
+flow 5 generator CPU13 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=22.78%
+flow 6 generator CPU14 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=22.88%
+flow 7 generator CPU15 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=23.33%
+Generator ENA TX packets by queue (includes control traffic): q0=7324230, q1=7324234, q2=7324221, q3=7324251, q4=7324234, q5=7324233, q6=7324235, q7=7324241
+Sender CPU pinning does not guarantee a separate ENA TX queue per flow.
+=== SUMMARY (application goodput; CPU/IRQ explicitly use snapshot envelopes) ===
+generator_load_status                    PASS
+target_sender_gbps                       1.0
+sender_gbps                              0.9999931771441308
+sender_min_rate_ratio                    0.9999913008759724
+gen_iperf_max_cpu_pct                    23.424388388980436
+generator_cpu_accounting_warning         True
+receiver_gbps                            0.872108784346296
+receiver_bytes                           3270597952
+tcp_retransmits                          unavailable
+iperf_udp_loss_pct                       12.783791150609641
+ena_rx_pps_envelope                      1701693.569979437
+ena_data_irq_per_s_envelope              471175.1276482977
+packets_per_data_irq                     3.611601770174806
+dom0_avg_cpus_envelope                   unavailable
+dom0_cpu_s_per_gib                       unavailable
+linux_accounted_busy_cores               2.6259644142223393
+linux_cpu_accounting_warning             False
+gen_pps_allowance_exceeded               0
+dut_pps_allowance_exceeded               0
+gen_bw_out_allowance_exceeded            0
+dut_bw_in_allowance_exceeded             0
+udp_no_ports                             107
+WARNING: Generator CPU accounting inconsistent with wall time; this flag alone does not mean overload
+WARNING: Generator diagnostic: Generator /proc/stat accounting differs from wall time by >10%; this is not proof of CPU overload
+Saved: /root/gicv4-netbench-v4-results/N01-native-udp48-20260918T133800Z-095819/udp64-rx-8/run-07
+=== 8 × 125M = 1000M aggregate; repeat 2/3 ===
+===== udp64-rx-8 run 8/3 =====
+[xenperf] BEFORE (outside CPU/IRQ/goodput measurement)
+[traffic] run-08: 5.0s, 8 UDP flow(s)
+[traffic] run-08: 10.0s, 8 UDP flow(s)
+[traffic] run-08: 15.0s, 8 UDP flow(s)
+[traffic] run-08: 20.0s, 8 UDP flow(s)
+[traffic] run-08: 25.0s, 8 UDP flow(s)
+[xenperf] AFTER (performance snapshots already saved)
+=== FLOW RESULTS ===
+flow 0 q15 cpu0/0 0.108 Gbit/s receiver
+flow 1 q6 cpu1/1 0.109 Gbit/s receiver
+flow 2 q11 cpu2/2 0.108 Gbit/s receiver
+flow 3 q2 cpu3/3 0.109 Gbit/s receiver
+flow 4 q5 cpu4/4 0.110 Gbit/s receiver
+flow 5 q12 cpu5/5 0.109 Gbit/s receiver
+flow 6 q1 cpu6/6 0.109 Gbit/s receiver
+flow 7 q8 cpu7/7 0.108 Gbit/s receiver
+=== GENERATOR: per-flow offered-load check ===
+generator_load_status: PASS
+flow 0 generator CPU8 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=23.41%
+flow 1 generator CPU9 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=23.33%
+flow 2 generator CPU10 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=23.43%
+flow 3 generator CPU11 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=22.91%
+flow 4 generator CPU12 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=22.82%
+flow 5 generator CPU13 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=22.76%
+flow 6 generator CPU14 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=22.88%
+flow 7 generator CPU15 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=23.35%
+Generator ENA TX packets by queue (includes control traffic): q0=7324477, q1=7324335, q2=7324394, q3=7324384, q4=7324273, q5=7324277, q6=7324261, q7=7324221
+Sender CPU pinning does not guarantee a separate ENA TX queue per flow.
+=== SUMMARY (application goodput; CPU/IRQ explicitly use snapshot envelopes) ===
+generator_load_status                    PASS
+target_sender_gbps                       1.0
+sender_gbps                              0.9999938224185643
+sender_min_rate_ratio                    0.9999920435156071
+gen_iperf_max_cpu_pct                    23.4260059074412
+generator_cpu_accounting_warning         True
+receiver_gbps                            0.8706907718124048
+receiver_bytes                           3265356608
+tcp_retransmits                          unavailable
+iperf_udp_loss_pct                       12.924491040486789
+ena_rx_pps_envelope                      1699039.0183475073
+ena_data_irq_per_s_envelope              475352.5840059933
+packets_per_data_irq                     3.5742764527268998
+dom0_avg_cpus_envelope                   unavailable
+dom0_cpu_s_per_gib                       unavailable
+linux_accounted_busy_cores               2.6074209886881783
+linux_cpu_accounting_warning             False
+gen_pps_allowance_exceeded               0
+dut_pps_allowance_exceeded               0
+gen_bw_out_allowance_exceeded            0
+dut_bw_in_allowance_exceeded             0
+udp_no_ports                             173
+WARNING: Generator CPU accounting inconsistent with wall time; this flag alone does not mean overload
+WARNING: Generator diagnostic: Generator /proc/stat accounting differs from wall time by >10%; this is not proof of CPU overload
+Saved: /root/gicv4-netbench-v4-results/N01-native-udp48-20260918T133800Z-095819/udp64-rx-8/run-08
+=== 4 × 250M = 1000M aggregate; repeat 2/3 ===
+===== udp64-rx-4 run 8/3 =====
+[xenperf] BEFORE (outside CPU/IRQ/goodput measurement)
+[traffic] run-08: 5.0s, 4 UDP flow(s)
+[traffic] run-08: 10.0s, 4 UDP flow(s)
+[traffic] run-08: 15.0s, 4 UDP flow(s)
+[traffic] run-08: 20.0s, 4 UDP flow(s)
+[traffic] run-08: 25.0s, 4 UDP flow(s)
+[xenperf] AFTER (performance snapshots already saved)
+=== FLOW RESULTS ===
+flow 0 q15 cpu0/0 0.226 Gbit/s receiver
+flow 1 q6 cpu1/1 0.225 Gbit/s receiver
+flow 2 q11 cpu2/2 0.226 Gbit/s receiver
+flow 3 q2 cpu3/3 0.222 Gbit/s receiver
+=== GENERATOR: per-flow offered-load check ===
+generator_load_status: PASS
+flow 0 generator CPU8 sender=0.249998 Gbit/s target_ratio=1.0000 iperf_process_CPU=44.83%
+flow 1 generator CPU9 sender=0.249998 Gbit/s target_ratio=1.0000 iperf_process_CPU=44.60%
+flow 2 generator CPU10 sender=0.249998 Gbit/s target_ratio=1.0000 iperf_process_CPU=44.97%
+flow 3 generator CPU11 sender=0.249998 Gbit/s target_ratio=1.0000 iperf_process_CPU=43.97%
+Generator ENA TX packets by queue (includes control traffic): q0=14648438, q1=14648458, q2=14648489, q3=14648442, q4=14
+Sender CPU pinning does not guarantee a separate ENA TX queue per flow.
+=== SUMMARY (application goodput; CPU/IRQ explicitly use snapshot envelopes) ===
+generator_load_status                    PASS
+target_sender_gbps                       1.0
+sender_gbps                              0.9999930599819924
+sender_min_rate_ratio                    0.9999920499241722
+gen_iperf_max_cpu_pct                    44.97320566772068
+generator_cpu_accounting_warning         True
+receiver_gbps                            0.8996155451903116
+receiver_bytes                           3373707968
+tcp_retransmits                          unavailable
+iperf_udp_loss_pct                       10.034101040524618
+ena_rx_pps_envelope                      1755598.8330887489
+ena_data_irq_per_s_envelope              237844.75159005146
+packets_per_data_irq                     7.381279116170633
+dom0_avg_cpus_envelope                   unavailable
+dom0_cpu_s_per_gib                       unavailable
+linux_accounted_busy_cores               2.2526744089658526
+linux_cpu_accounting_warning             False
+gen_pps_allowance_exceeded               0
+dut_pps_allowance_exceeded               0
+gen_bw_out_allowance_exceeded            0
+dut_bw_in_allowance_exceeded             0
+udp_no_ports                             123
+WARNING: Generator CPU accounting inconsistent with wall time; this flag alone does not mean overload
+WARNING: Generator diagnostic: Generator /proc/stat accounting differs from wall time by >10%; this is not proof of CPU overload
+Saved: /root/gicv4-netbench-v4-results/N01-native-udp48-20260918T133800Z-095819/udp64-rx-4/run-08
+=== 4 × 250M = 1000M aggregate; repeat 3/3 ===
+===== udp64-rx-4 run 9/3 =====
+[xenperf] BEFORE (outside CPU/IRQ/goodput measurement)
+[traffic] run-09: 5.0s, 4 UDP flow(s)
+[traffic] run-09: 10.0s, 4 UDP flow(s)
+[traffic] run-09: 15.0s, 4 UDP flow(s)
+[traffic] run-09: 20.0s, 4 UDP flow(s)
+[traffic] run-09: 25.0s, 4 UDP flow(s)
+[xenperf] AFTER (performance snapshots already saved)
+=== FLOW RESULTS ===
+flow 0 q15 cpu0/0 0.226 Gbit/s receiver
+flow 1 q6 cpu1/1 0.226 Gbit/s receiver
+flow 2 q11 cpu2/2 0.226 Gbit/s receiver
+flow 3 q2 cpu3/3 0.220 Gbit/s receiver
+=== GENERATOR: per-flow offered-load check ===
+generator_load_status: PASS
+flow 0 generator CPU8 sender=0.249998 Gbit/s target_ratio=1.0000 iperf_process_CPU=44.88%
+flow 1 generator CPU9 sender=0.249998 Gbit/s target_ratio=1.0000 iperf_process_CPU=44.62%
+flow 2 generator CPU10 sender=0.249999 Gbit/s target_ratio=1.0000 iperf_process_CPU=44.83%
+flow 3 generator CPU11 sender=0.249998 Gbit/s target_ratio=1.0000 iperf_process_CPU=44.22%
+Generator ENA TX packets by queue (includes control traffic): q0=14648461, q1=14648439, q2=14648490, q3=14648469, q6=20
+Sender CPU pinning does not guarantee a separate ENA TX queue per flow.
+=== SUMMARY (application goodput; CPU/IRQ explicitly use snapshot envelopes) ===
+generator_load_status                    PASS
+target_sender_gbps                       1.0
+sender_gbps                              0.9999938672429918
+sender_min_rate_ratio                    0.9999925533951401
+gen_iperf_max_cpu_pct                    44.884151898673416
+generator_cpu_accounting_warning         True
+receiver_gbps                            0.8978281870777955
+receiver_bytes                           3366986560
+tcp_retransmits                          unavailable
+iperf_udp_loss_pct                       10.213215169022593
+ena_rx_pps_envelope                      1752109.639845386
+ena_data_irq_per_s_envelope              230625.1483674638
+packets_per_data_irq                     7.59722454477688
+dom0_avg_cpus_envelope                   unavailable
+dom0_cpu_s_per_gib                       unavailable
+linux_accounted_busy_cores               2.242025099112955
+linux_cpu_accounting_warning             False
+gen_pps_allowance_exceeded               0
+dut_pps_allowance_exceeded               0
+gen_bw_out_allowance_exceeded            0
+dut_bw_in_allowance_exceeded             0
+udp_no_ports                             185
+WARNING: Generator CPU accounting inconsistent with wall time; this flag alone does not mean overload
+WARNING: Generator diagnostic: Generator /proc/stat accounting differs from wall time by >10%; this is not proof of CPU overload
+Saved: /root/gicv4-netbench-v4-results/N01-native-udp48-20260918T133800Z-095819/udp64-rx-4/run-09
+=== 8 × 125M = 1000M aggregate; repeat 3/3 ===
+===== udp64-rx-8 run 9/3 =====
+[xenperf] BEFORE (outside CPU/IRQ/goodput measurement)
+[traffic] run-09: 5.0s, 8 UDP flow(s)
+[traffic] run-09: 10.0s, 8 UDP flow(s)
+[traffic] run-09: 15.0s, 8 UDP flow(s)
+[traffic] run-09: 20.0s, 8 UDP flow(s)
+[traffic] run-09: 25.0s, 8 UDP flow(s)
+[xenperf] AFTER (performance snapshots already saved)
+=== FLOW RESULTS ===
+flow 0 q15 cpu0/0 0.108 Gbit/s receiver
+flow 1 q6 cpu1/1 0.109 Gbit/s receiver
+flow 2 q11 cpu2/2 0.108 Gbit/s receiver
+flow 3 q2 cpu3/3 0.109 Gbit/s receiver
+flow 4 q5 cpu4/4 0.110 Gbit/s receiver
+flow 5 q12 cpu5/5 0.109 Gbit/s receiver
+flow 6 q1 cpu6/6 0.110 Gbit/s receiver
+flow 7 q8 cpu7/7 0.108 Gbit/s receiver
+=== GENERATOR: per-flow offered-load check ===
+generator_load_status: PASS
+flow 0 generator CPU8 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=23.39%
+flow 1 generator CPU9 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=23.29%
+flow 2 generator CPU10 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=23.44%
+flow 3 generator CPU11 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=22.95%
+flow 4 generator CPU12 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=22.85%
+flow 5 generator CPU13 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=22.79%
+flow 6 generator CPU14 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=22.93%
+flow 7 generator CPU15 sender=0.124999 Gbit/s target_ratio=1.0000 iperf_process_CPU=23.37%
+Generator ENA TX packets by queue (includes control traffic): q0=7324233, q1=7324237, q2=7324230, q3=7324249, q4=7324240, q5=7324264, q6=7324221, q7=7324226
+Sender CPU pinning does not guarantee a separate ENA TX queue per flow.
+=== SUMMARY (application goodput; CPU/IRQ explicitly use snapshot envelopes) ===
+generator_load_status                    PASS
+target_sender_gbps                       1.0
+sender_gbps                              0.9999932714450289
+sender_min_rate_ratio                    0.9999908771539419
+gen_iperf_max_cpu_pct                    23.437167609684344
+generator_cpu_accounting_warning         True
+receiver_gbps                            0.8712171745162142
+receiver_bytes                           3267199552
+tcp_retransmits                          unavailable
+iperf_udp_loss_pct                       12.874454084993141
+ena_rx_pps_envelope                      1699956.2072167299
+ena_data_irq_per_s_envelope              485523.47174685803
+packets_per_data_irq                     3.5012900515588536
+dom0_avg_cpus_envelope                   unavailable
+dom0_cpu_s_per_gib                       unavailable
+linux_accounted_busy_cores               2.6536496729612677
+linux_cpu_accounting_warning             False
+gen_pps_allowance_exceeded               0
+dut_pps_allowance_exceeded               0
+gen_bw_out_allowance_exceeded            0
+dut_bw_in_allowance_exceeded             0
+udp_no_ports                             84
+WARNING: Generator CPU accounting inconsistent with wall time; this flag alone does not mean overload
+WARNING: Generator diagnostic: Generator /proc/stat accounting differs from wall time by >10%; this is not proof of CPU overload
+Saved: /root/gicv4-netbench-v4-results/N01-native-udp48-20260918T133800Z-095819/udp64-rx-8/run-09
+[cleanup] restoring only settings changed by this session

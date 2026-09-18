@@ -1,0 +1,1 @@
+Linux (none) 7.1.0-10053-g9ecfb2f7287a #1 SMP PREEMPT Fri Jun 19 12:08:14 EEST 2026 aarch64 GNU/Linux

@@ -1,0 +1,9 @@
+{
+  "argv": [
+    "findmnt",
+    "-J"
+  ],
+  "returncode": 0,
+  "error": null,
+  "elapsed_ns": 3385604
+}

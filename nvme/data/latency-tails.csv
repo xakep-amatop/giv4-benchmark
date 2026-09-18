@@ -1,0 +1,9 @@
+family,mode,trials,total_ios,bin_centres_over_20ms,definitely_over_20ms,possibly_over_20ms,max_clat_ns,max_source
+initial_normal,off,18,39541135,1,1,1,27114119,evidence/B02-off-normal-6zjil63u/009-r3-4k-1-1/fio.json
+initial_normal,on,18,39681102,136,133,136,43220503,evidence/B02-on-normal-qdmbe19t/004-r2-4k-16-1/fio.json
+initial_stress,off,6,108828,6,5,6,21520891,evidence/B02-off-stress-51wdu0li/001-r1-4k-1-1/fio.json
+initial_stress,on,6,108587,6,6,6,1049516259,evidence/B02-on-stress-hfujla2b/001-r1-4k-1-1/fio.json
+multi4,off,12,131018904,14,13,14,26839991,evidence/B01-off-multi4-qd-sweep-2_r2l_h_/010-r3-4k-12-1/fio.json
+multi4,on,12,131201104,26,25,26,62523336,evidence/B02-on-multi4-qd-sweep-p32cy4pj/004-r1-4k-8-1/fio.json
+single_qd,off,12,131307203,0,0,0,11808322,evidence/B03-off-qd-sweep-05pntall/010-r3-4k-48-1/fio.json
+single_qd,on,12,131472235,0,0,0,11807351,evidence/B03-on-qd-sweep-iqmu88ip/012-r3-4k-32-1/fio.json

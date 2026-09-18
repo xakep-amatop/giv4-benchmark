@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "xl",
+    "cpupool-list",
+    "-c"
+  ],
+  "before": {
+    "utc": "2026-09-12T09:06:43Z",
+    "monotonic_ns": 645611361028
+  },
+  "after": {
+    "utc": "2026-09-12T09:06:43Z",
+    "monotonic_ns": 645614815787
+  },
+  "returncode": 0
+}

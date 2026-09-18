@@ -1,0 +1,17 @@
+Name                                ID  VCPU   CPU State   Time(s) Affinity (Hard / Soft)
+Domain-0                             0     0    0   -b-       0.8  all / all
+Domain-0                             0     1    1   -b-       0.6  all / all
+Domain-0                             0     2    2   -b-       0.8  all / all
+Domain-0                             0     3    3   -b-       0.6  all / all
+Domain-0                             0     4    4   -b-       0.5  all / all
+Domain-0                             0     5    5   -b-       0.5  all / all
+Domain-0                             0     6    6   -b-       0.6  all / all
+Domain-0                             0     7    7   -b-       0.6  all / all
+Domain-0                             0     8    8   -b-       0.5  all / all
+Domain-0                             0     9    9   -b-       0.5  all / all
+Domain-0                             0    10   10   -b-       0.6  all / all
+Domain-0                             0    11   11   -b-       0.5  all / all
+Domain-0                             0    12   12   -b-       0.6  all / all
+Domain-0                             0    13   13   -b-       0.5  all / all
+Domain-0                             0    14   14   -b-       0.6  all / all
+Domain-0                             0    15   15   r--       0.6  all / all

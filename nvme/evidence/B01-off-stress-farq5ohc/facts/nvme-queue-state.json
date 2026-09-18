@@ -1,0 +1,129 @@
+{
+  "module_parameters": {
+    "nvme.use_threaded_interrupts": "0",
+    "nvme.poll_queues": "0",
+    "nvme.max_host_mem_size_mb": "128",
+    "nvme.noacpi": "N",
+    "nvme.sgl_threshold": "32768",
+    "nvme.write_queues": "0",
+    "nvme.io_queue_depth": "1024",
+    "nvme.use_cmb_sqes": "Y",
+    "nvme_core.force_apst": "N",
+    "nvme_core.disable_pi_offsets": "N",
+    "nvme_core.apst_primary_latency_tol_us": "15000",
+    "nvme_core.max_retries": "5",
+    "nvme_core.apst_secondary_latency_tol_us": "100000",
+    "nvme_core.iopolicy": "numa",
+    "nvme_core.io_timeout": "30",
+    "nvme_core.shutdown_timeout": "5",
+    "nvme_core.apst_primary_timeout_ms": "100",
+    "nvme_core.default_ps_max_latency_us": "100000",
+    "nvme_core.admin_timeout": "60",
+    "nvme_core.multipath_always_on": "N",
+    "nvme_core.apst_secondary_timeout_ms": "2000",
+    "nvme_core.multipath": "Y"
+  },
+  "controllers": {
+    "nvme1": {
+      "serial": "vol0ecf37c8b59a83bcf",
+      "model": "Amazon Elastic Block Store",
+      "transport": "pcie",
+      "address": "0001:16:00.0",
+      "state": "live",
+      "queue_count": "3",
+      "sqsize": "127"
+    },
+    "nvme2": {
+      "serial": "vol01d52809df1022bdb",
+      "model": "Amazon Elastic Block Store",
+      "transport": "pcie",
+      "address": "0001:17:00.0",
+      "state": "live",
+      "queue_count": "3",
+      "sqsize": "127"
+    },
+    "nvme0": {
+      "serial": "vol058580a5ea4eddfbd",
+      "model": "Amazon Elastic Block Store",
+      "transport": "pcie",
+      "address": "0001:04:00.0",
+      "state": "live",
+      "queue_count": "3",
+      "sqsize": "127"
+    }
+  },
+  "namespaces": {
+    "nvme0n1": {
+      "queue_limits": {
+        "nr_requests": "127",
+        "scheduler": "[none]",
+        "nomerges": "0",
+        "max_sectors_kb": "252",
+        "max_hw_sectors_kb": "252",
+        "max_segments": "64",
+        "logical_block_size": "512",
+        "physical_block_size": "4096"
+      },
+      "hardware_contexts": {
+        "1": {
+          "cpu_list": "4, 5, 6, 7",
+          "nr_tags": "127",
+          "nr_reserved_tags": "0"
+        },
+        "0": {
+          "cpu_list": "0, 1, 2, 3",
+          "nr_tags": "127",
+          "nr_reserved_tags": "0"
+        }
+      }
+    },
+    "nvme2n1": {
+      "queue_limits": {
+        "nr_requests": "127",
+        "scheduler": "[none]",
+        "nomerges": "0",
+        "max_sectors_kb": "252",
+        "max_hw_sectors_kb": "252",
+        "max_segments": "64",
+        "logical_block_size": "512",
+        "physical_block_size": "4096"
+      },
+      "hardware_contexts": {
+        "1": {
+          "cpu_list": "4, 5, 6, 7",
+          "nr_tags": "127",
+          "nr_reserved_tags": "0"
+        },
+        "0": {
+          "cpu_list": "0, 1, 2, 3",
+          "nr_tags": "127",
+          "nr_reserved_tags": "0"
+        }
+      }
+    },
+    "nvme1n1": {
+      "queue_limits": {
+        "nr_requests": "127",
+        "scheduler": "[none]",
+        "nomerges": "0",
+        "max_sectors_kb": "252",
+        "max_hw_sectors_kb": "252",
+        "max_segments": "64",
+        "logical_block_size": "512",
+        "physical_block_size": "4096"
+      },
+      "hardware_contexts": {
+        "1": {
+          "cpu_list": "4, 5, 6, 7",
+          "nr_tags": "127",
+          "nr_reserved_tags": "0"
+        },
+        "0": {
+          "cpu_list": "0, 1, 2, 3",
+          "nr_tags": "127",
+          "nr_reserved_tags": "0"
+        }
+      }
+    }
+  }
+}

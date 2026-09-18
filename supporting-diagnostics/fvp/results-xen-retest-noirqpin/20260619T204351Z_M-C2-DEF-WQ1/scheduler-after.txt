@@ -1,0 +1,5 @@
+### xl cpupool-list -c
+ERROR:  Can't find version 4.22 of xen utils (maybe xen-utils-4.22 was already removed before rebooting out of Xen 4.22), bailing out!
+
+### xl sched-credit2 -s
+ERROR:  Can't find version 4.22 of xen utils (maybe xen-utils-4.22 was already removed before rebooting out of Xen 4.22), bailing out!

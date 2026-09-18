@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "bash",
+    "/etc/init.d/xencommons",
+    "start"
+  ],
+  "rc": 1,
+  "stdout": "Starting /usr/sbin/xenstored...Setting domain 0 name, domid and JSON config...\nDone setting up Dom0\nStarting xenconsoled...\nStarting QEMU as disk backend for dom0\n",
+  "stderr": "",
+  "begin": 103.803243901,
+  "end": 103.867495138,
+  "timed_out": false
+}

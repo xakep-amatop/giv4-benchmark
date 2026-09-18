@@ -1,0 +1,11 @@
+NAME      KNAME     TYPE  SIZE MODEL ROTA RO MOUNTPOINTS FSTYPE UUID
+loop0     loop0     loop    0B          0  0                    
+loop1     loop1     loop    0B          0  0                    
+loop2     loop2     loop    0B          0  0                    
+loop3     loop3     loop    0B          0  0                    
+loop4     loop4     loop    0B          0  0                    
+loop5     loop5     loop    0B          0  0                    
+loop6     loop6     loop    0B          0  0                    
+loop7     loop7     loop    0B          0  0                    
+mtdblock0 mtdblock0 disk  128M          0  0                    
+vda       vda       disk  256M          1  1                    

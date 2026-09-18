@@ -1,0 +1,391 @@
+$ /media/mykola_kvach/data/gicv4/arm_fvp_vlpi/run.sh build-xen
+make: Entering directory '/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/sources/xen/xen'
+set -e; {  echo 'CONFIG_XSM_FLASK_POLICY=n';  :; } > .allconfig.tmp
+tools/kconfig/conf  --olddefconfig Kconfig
+#
+# configuration written to .config
+#
+make: Leaving directory '/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/sources/xen/xen'
+make: Entering directory '/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/sources/xen/xen'
+tools/kconfig/conf  --syncconfig Kconfig
+  UPD     include/xen/compile.h
+Xen 4.22.0-rc2
+  CPP     include/hypercall-defs.i
+  GEN     include/xen/hypercall-defs.h
+make[1]: Nothing to be done for 'include'.
+aarch64-linux-gnu-gcc -MMD -MP -MF ./.asm-offsets.s.d -DBUILD_ID -fno-strict-aliasing -std=gnu99 -Wall -Wstrict-prototypes -Wno-unused-but-set-variable -Wno-unused-local-typedefs -O1 -fno-omit-frame-pointer -nostdinc -fno-builtin -fno-common -Werror -Wredundant-decls -Wwrite-strings -Wno-pointer-arith -Wdeclaration-after-statement -Wuninitialized -Wvla -Winit-self -pipe -D__XEN__ -include ./include/xen/config.h -g -mcpu=generic -mgeneral-regs-only -mno-outline-atomics -fno-stack-protector -I./include -I./arch/arm/include -I./arch/arm/include/generated -fno-pie -fno-exceptions -fno-asynchronous-unwind-tables -Wnested-externs -S -g0 -o asm-offsets.s.new -MQ asm-offsets.s arch/arm/arm64/asm-offsets.c
+if ! cmp -s asm-offsets.s.new asm-offsets.s; then mv -f asm-offsets.s.new asm-offsets.s; else rm -f asm-offsets.s.new; fi
+  CC      xsm/xsm_core.o
+  CC      xsm/xsm_policy.o
+  CC      lib/bsearch.o
+  CC      lib/ctors.o
+  CC      lib/ctype.o
+  CC      xsm/dummy.o
+  CC      lib/earlycpio.o
+  CC      lib/find-next-bit.o
+  CC      xsm/silo.o
+  CC      common/bitmap.o
+  CC      lib/generic-ffsl.o
+  CC      lib/generic-flsl.o
+  LDS     arch/arm/xen.lds
+  CC      lib/generic-hweightl.o
+  CC      lib/guest-strcpy.o
+  CC      drivers/vpci/cap.o
+  CC      drivers/pci/pci.o
+  CC      drivers/passthrough/iommu.o
+  CC      drivers/char/console.o
+  CC      drivers/vpci/vpci.o
+  CC      drivers/char/ns16550.o
+gzip -n -c .config >common/config.gz
+  CC      xsm/flask/avc.o
+  CC      drivers/char/cadence-uart.o
+  CC      drivers/vpci/header.o
+  CC      drivers/passthrough/arm/iommu.o
+  CC      arch/arm/mmu/mm.o
+  CC      drivers/acpi/tables/tbutils.o
+  CC      drivers/vpci/rebar.o
+  CC      drivers/pci/physdev.o
+  CC      common/cpu.o
+  CC      lib/list-sort.o
+  CC      arch/arm/mmu/p2m.o
+  CC      drivers/acpi/tables/tbfadt.o
+  CC      common/device.o
+  CC      lib/memchr.o
+  CC      drivers/passthrough/arm/iommu_helpers.o
+  CC      arch/arm/arm64/lib/bitops.o
+  CC      xsm/flask/hooks.o
+  CC      arch/arm/mmu/pt.o
+  CC      lib/memchr_inv.o
+  LD      drivers/pci/built_in.o
+  CC      arch/arm/arm64/lib/clear_page.o
+  CC      drivers/acpi/tables/tbinstal.o
+  CC      xsm/flask/flask_op.o
+  CC      drivers/char/pl011.o
+  CC      arch/arm/mmu/setup.o
+  CC      lib/memcmp.o
+  CC      drivers/acpi/utilities/utglobal.o
+  CC      arch/arm/arm64/lib/memchr.o
+  CC      drivers/passthrough/arm/iommu_fwspec.o
+  CC      drivers/passthrough/arm/smmu.o
+  CC      arch/arm/arm64/lib/memcmp.o
+  CC      lib/memcpy.o
+  CC      drivers/acpi/tables/tbxface.o
+  CC      arch/arm/arm64/lib/memcpy.o
+  CC      arch/arm/arm64/mmu/head.o
+  CC      arch/arm/arm64/lib/memmove.o
+  LD      drivers/vpci/built_in.o
+  CC      lib/memmove.o
+  CC      arch/arm/arm64/mmu/mm.o
+  CC      arch/arm/arm64/lib/memset.o
+  CC      common/device-tree/bootfdt.o
+  CC      lib/memset.o
+  CC      drivers/acpi/utilities/utmisc.o
+  CC      arch/arm/arm64/lib/strchr.o
+  CC      arch/arm/mmu/smpboot.o
+  CC      arch/arm/arm64/lib/strcmp.o
+  CC      lib/muldiv64.o
+  CC      arch/arm/arm64/lib/strlen.o
+  CC      drivers/acpi/tables/tbxfroot.o
+  CC      drivers/acpi/osl.o
+  CC      common/device-tree/bootinfo-fdt.o
+  CC      arch/arm/arm64/lib/strncmp.o
+  CC      lib/parse-size.o
+  CC      arch/arm/arm64/lib/strnlen.o
+  LD      arch/arm/arm64/mmu/built_in.o
+  CC      arch/arm/arm64/cache.o
+  CC      lib/rbtree.o
+  CC      lib/sha1.o
+  INIT_O  drivers/acpi/utilities/utmisc.init.o
+  CC      drivers/passthrough/pci.o
+  CC      drivers/char/meson-uart.o
+  CC      arch/arm/arm64/cpufeature.o
+  CC      arch/arm/arm64/lib/strrchr.o
+  CC      arch/arm/acpi/lib.o
+  LD      drivers/acpi/utilities/built_in.o
+  CC      common/domain.o
+  AR      arch/arm/arm64/lib/lib.a
+  CC      arch/arm/acpi/domain_build.o
+  CC      arch/arm/arm64/bpi.o
+  CC      drivers/char/mvebu-uart.o
+  INIT_O  drivers/acpi/tables/tbfadt.init.o
+  INIT_O  drivers/acpi/tables/tbinstal.init.o
+  CC      arch/arm/pci/pci.o
+  CC      arch/arm/pci/pci-access.o
+  CC      arch/arm/arm64/domctl.o
+  CC      arch/arm/acpi/boot.o
+  CC      lib/sha2-256.o
+  INIT_O  drivers/acpi/tables/tbxface.init.o
+  CC      drivers/acpi/tables.o
+  INIT_O  drivers/acpi/tables/tbxfroot.init.o
+  LD      drivers/acpi/tables/built_in.o
+  CC      arch/arm/platforms/seattle.o
+  CC      drivers/passthrough/device_tree.o
+  CC      xsm/flask/ss/ebitmap.o
+  CC      drivers/char/omap-uart.o
+  CC      common/device-tree/bootinfo.o
+  CC      common/domid.o
+  CC      drivers/char/scif-uart.o
+  CC      arch/arm/arm64/domain.o
+  CC      arch/arm/pci/pci-host-generic.o
+  CC      lib/sort.o
+  CC      arch/arm/platforms/sunxi.o
+  LD      arch/arm/mmu/built_in.o
+  CC      drivers/char/imx-lpuart.o
+  CC      drivers/passthrough/ats.o
+  CC      lib/strcasecmp.o
+  CC      arch/arm/pci/pci-host-common.o
+  CC      lib/strchr.o
+  INIT_O  drivers/acpi/tables.init.o
+  CC      lib/strcmp.o
+  CC      xsm/flask/ss/hashtab.o
+  CC      arch/arm/arm64/entry.o
+  LD      drivers/acpi/built_in.o
+  CC      xsm/flask/ss/symtab.o
+  INIT_O  arch/arm/acpi/boot.init.o
+  CC      common/device-tree/device-tree.o
+  CC      lib/strcspn.o
+  CC      arch/arm/arm64/head.o
+  INIT_O  arch/arm/acpi/domain_build.init.o
+  CC      xsm/flask/ss/sidtab.o
+  CC      lib/strlcat.o
+  CC      arch/arm/pci/ecam.o
+  CC      arch/arm/platforms/thunderx.o
+  CC      arch/arm/arm64/insn.o
+  CC      common/event_2l.o
+  LD      arch/arm/acpi/built_in.o
+  CC      drivers/char/linflex-uart.o
+  CC      common/device-tree/domain-build.o
+  CC      arch/arm/pci/pci-host-zynqmp.o
+  CC      lib/strlcpy.o
+  CC      arch/arm/arm64/smc.o
+  CC      arch/arm/pci/pci-designware.o
+  LD      drivers/passthrough/arm/built_in.o
+  CC      common/event_channel.o
+  CC      arch/arm/platforms/xgene-storm.o
+  CC      arch/arm/arm64/smpboot.o
+  CC      drivers/char/uart-init.o
+  CC      lib/strlen.o
+  CC      arch/arm/firmware/sci.o
+  CC      lib/strncasecmp.o
+  CC      lib/strncmp.o
+  CC      xsm/flask/ss/avtab.o
+  CC      common/device-tree/dom0less-build.o
+  CC      common/device-tree/dom0less-bindings.o
+  CC      lib/strnlen.o
+  CC      arch/arm/arm64/traps.o
+  CC      arch/arm/firmware/scmi-smc.o
+  CC      arch/arm/pci/pci-host-rcar4.o
+  CC      arch/arm/platforms/brcm-raspberry-pi.o
+  CC      lib/strpbrk.o
+  CC      xsm/flask/ss/policydb.o
+  CC      arch/arm/vpci.o
+  CC      lib/strrchr.o
+  CC      arch/arm/arm64/vfp.o
+  CC      drivers/char/serial.o
+  CC      common/device-tree/intc.o
+  LD      drivers/passthrough/built_in.o
+  CC      lib/strsep.o
+  CC      arch/arm/alternative.o
+  CC      lib/strspn.o
+  CC      arch/arm/platforms/imx8qm.o
+  CC      arch/arm/cpuerrata.o
+  LD      arch/arm/firmware/built_in.o
+  LD      arch/arm/pci/built_in.o
+  CC      common/event_fifo.o
+  CC      xsm/flask/ss/services.o
+  CC      arch/arm/arm64/vsysreg.o
+  CC      arch/arm/platforms/xilinx-zynqmp.o
+  CC      lib/strstr.o
+  CC      xsm/flask/ss/conditional.o
+  CC      lib/strtol.o
+  CC      common/device-tree/kernel.o
+  CC      common/grant_table.o
+  CC      lib/strtoll.o
+  CC      arch/arm/platforms/xilinx-zynqmp-eemi.o
+  CC      arch/arm/cpufeature.o
+  CC      common/hypfs.o
+  CC      lib/strtoul.o
+  LD      drivers/char/built_in.o
+  LD      drivers/built_in.o
+  CC      lib/strtoull.o
+  CC      common/irq.o
+  CC      common/gzip/gunzip.o
+  CC      arch/arm/decode.o
+  INIT_O  lib/earlycpio.init.o
+  CC      xsm/flask/ss/mls.o
+  CC      arch/arm/device.o
+  LD      arch/arm/platforms/built_in.o
+  CC      common/kernel.o
+  AR      lib/lib.a
+  CC      common/keyhandler.o
+  CC      common/device-tree/static-evtchn.o
+  CC      arch/arm/dom0less-build.o
+  INIT_O  common/device-tree/bootfdt.init.o
+  LD      arch/arm/arm64/built_in.o
+  INIT_O  common/device-tree/bootinfo-fdt.init.o
+  INIT_O  common/device-tree/bootinfo.init.o
+  CC      common/memory.o
+  CC      arch/arm/domain.o
+  INIT_O  common/device-tree/domain-build.init.o
+  INIT_O  common/device-tree/dom0less-build.init.o
+  CC      common/multicall.o
+  CC      common/notifier.o
+  CC      arch/arm/domain_build.o
+  CC      common/page_alloc.o
+  CC      arch/arm/domctl.o
+  CC      common/pdx.o
+  INIT_O  common/gzip/gunzip.init.o
+  INIT_O  common/device-tree/dom0less-bindings.init.o
+  CC      arch/arm/gic.o
+  LD      common/gzip/built_in.o
+  INIT_O  common/device-tree/static-evtchn.init.o
+  CC      arch/arm/gic-v2.o
+  CC      common/percpu.o
+  CC      common/perfc.o
+  LD      common/device-tree/built_in.o
+  CC      common/preempt.o
+  CC      arch/arm/gic-v3.o
+  CC      common/random.o
+  LD      xsm/flask/ss/built_in.o
+  CC      arch/arm/gic-v3-its.o
+  LD      xsm/flask/built_in.o
+  CC      arch/arm/gic-v3-lpi.o
+  CC      common/rangeset.o
+  CC      arch/arm/efi/efi-dom0.o
+  LD      xsm/built_in.o
+  CC      common/radix-tree.o
+  CC      arch/arm/guestcopy.o
+  CC      common/rcupdate.o
+  CC      arch/arm/guest_atomics.o
+  CC      arch/arm/efi/boot.o
+  CC      common/rwlock.o
+  CC      arch/arm/guest_walk.o
+  CC      common/shutdown.o
+  CC      arch/arm/hvm.o
+  CC      common/softirq.o
+  CC      common/smp.o
+  CC      arch/arm/io.o
+  CC      common/spinlock.o
+  CC      arch/arm/irq.o
+  CC      arch/arm/kernel.o
+  CC      common/stop_machine.o
+  CC      common/symbols.o
+  CC      arch/arm/efi/pe.o
+  CC      common/sysctl.o
+  CC      common/tasklet.o
+  CC      arch/arm/mm.o
+  CC      arch/arm/p2m.o
+  CC      common/time.o
+  CC      arch/arm/efi/ebmalloc.o
+  CC      arch/arm/efi/runtime.o
+  INIT_O  arch/arm/efi/efi-dom0.init.o
+  CC      arch/arm/platform.o
+  CC      common/timer.o
+  INIT_O  arch/arm/efi/pe.init.o
+  CC      common/trace.o
+  CC      arch/arm/platform_hypercall.o
+  CC      common/version.o
+  CC      arch/arm/physdev.o
+  CC      common/virtual_region.o
+  CC      arch/arm/processor.o
+  CC      common/vmap.o
+  CC      arch/arm/psci.o
+  CC      common/vsprintf.o
+  CC      arch/arm/setup.o
+  CC      common/xmalloc_tlsf.o
+  CC      arch/arm/shutdown.o
+  CC      arch/arm/smp.o
+  CC      common/domctl.o
+  CC      arch/arm/smpboot.o
+  CC      common/bitops.o
+  CC      arch/arm/sysctl.o
+  CC      common/pmap.o
+  CC      arch/arm/time.o
+  INIT_O  arch/arm/efi/boot.init.o
+  CC      arch/arm/traps.o
+  CC      common/sched/cpupool.o
+  CC      common/libfdt/fdt.o
+  LD      arch/arm/efi/built_in.o
+  CC      arch/arm/vcpreg.o
+  CC      common/libfdt/fdt_ro.o
+  CC      common/sched/arinc653.o
+  CC      common/warning.o
+  CC      arch/arm/gic-vgic.o
+  CC      common/libfdt/fdt_wip.o
+  CC      common/sched/credit.o
+  CC      common/libfdt/fdt_sw.o
+  CC      arch/arm/vgic.o
+  CC      common/sched/credit2.o
+  CC      common/sched/rt.o
+  CC      common/libfdt/fdt_rw.o
+  CC      arch/arm/vgic-v3.o
+  CC      arch/arm/vgic-v2.o
+  CC      common/sched/null.o
+  CC      common/config_data.o
+  INIT_O  common/bitops.init.o
+  CC      arch/arm/vgic-v3-its.o
+  INIT_O  common/pmap.init.o
+  CC      common/sched/core.o
+  CC      arch/arm/vtimer.o
+  CC      common/libfdt/fdt_strerror.o
+  CC      arch/arm/vpl011.o
+  INIT_O  common/warning.init.o
+  CC      common/libfdt/fdt_empty_tree.o
+  CC      arch/arm/vsmc.o
+  CC      common/libfdt/fdt_addresses.o
+  CC      common/libfdt/fdt_overlay.o
+  CC      arch/arm/vpsci.o
+  CC      common/libfdt/fdt_check.o
+  CC      arch/arm/vuart.o
+  INIT_O  arch/arm/device.init.o
+  INIT_O  arch/arm/dom0less-build.init.o
+  INIT_O  arch/arm/domain_build.init.o
+  INIT_O  arch/arm/kernel.init.o
+  LD      common/libfdt/libfdt-temp.o
+  OBJCOPY common/libfdt/libfdt.o
+  LD      common/libfdt/built_in.o
+  LD      arch/arm/built_in.o
+  LD      common/sched/built_in.o
+  LD      common/built_in.o
+  LD      prelink.o
+./tools/symbols  --empty > ./.xen-syms.0.S
+make -f ./Rules.mk obj=. ./.xen-syms.0.o
+  CC      .xen-syms.0.o
+aarch64-linux-gnu-ld    -EL --no-warn-rwx-segments --fix-cortex-a53-843419 -T arch/arm/xen.lds prelink.o --build-id=sha1 \
+      ./.xen-syms.0.o -o ./.xen-syms.0
+aarch64-linux-gnu-nm -pa --format=sysv ./.xen-syms.0 \
+	| ./tools/symbols  --sysv --sort \
+	> ./.xen-syms.1.S
+make -f ./Rules.mk obj=. ./.xen-syms.1.o
+  CC      .xen-syms.1.o
+aarch64-linux-gnu-ld    -EL --no-warn-rwx-segments --fix-cortex-a53-843419 -T arch/arm/xen.lds prelink.o --build-id=sha1 \
+    ./.xen-syms.1.o -o ./.xen-syms.1
+aarch64-linux-gnu-nm -pa --format=sysv ./.xen-syms.1 \
+	| ./tools/symbols  --sysv --sort \
+	> ./.xen-syms.2.S
+make -f ./Rules.mk obj=. ./.xen-syms.2.o
+  CC      .xen-syms.2.o
+if ! {     ln -f  ./.xen-syms.1.o ./.cst.$$; aarch64-linux-gnu-objdump -t ./.cst.$$ >  ./.xen-syms.1.o.sym; ln -f  ./.xen-syms.2.o ./.cst.$$; aarch64-linux-gnu-objdump -t ./.cst.$$ >  ./.xen-syms.2.o.sym; rm -f ./.cst.$$; diff -u  ./.xen-syms.1.o.sym  ./.xen-syms.2.o.sym >/dev/null; }; \
+then \
+	set -e; \
+	aarch64-linux-gnu-ld    -EL --no-warn-rwx-segments --fix-cortex-a53-843419 -T arch/arm/xen.lds prelink.o --build-id=sha1 \
+	    ./.xen-syms.2.o -o ./.xen-syms.2; \
+	aarch64-linux-gnu-nm -pa --format=sysv ./.xen-syms.2 \
+		| ./tools/symbols  --sysv --sort \
+		> ./.xen-syms.3.S; \
+	make -f ./Rules.mk obj=. ./.xen-syms.3.o; \
+	    ln -f  ./.xen-syms.2.o ./.cst.$$; aarch64-linux-gnu-objdump -t ./.cst.$$ >  ./.xen-syms.2.o.sym; ln -f  ./.xen-syms.3.o ./.cst.$$; aarch64-linux-gnu-objdump -t ./.cst.$$ >  ./.xen-syms.3.o.sym; rm -f ./.cst.$$; diff -u  ./.xen-syms.2.o.sym  ./.xen-syms.3.o.sym; \
+else \
+	ln -sf ./.xen-syms.2.o ./.xen-syms.3.o; \
+fi
+aarch64-linux-gnu-ld    -EL --no-warn-rwx-segments --fix-cortex-a53-843419 -T arch/arm/xen.lds prelink.o --build-id=sha1 \
+    ./.xen-syms.3.o -o xen-syms
+aarch64-linux-gnu-nm -pa --format=sysv xen-syms \
+	| ./tools/symbols --all-symbols --xensyms --sysv --sort \
+	> xen-syms.map
+rm -f ./.xen-syms.[0-9]*
+aarch64-linux-gnu-objcopy -O binary -S xen-syms xen
+ln -sf xen xen.efi
+make: Leaving directory '/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/sources/xen/xen'
+
+# exit 0

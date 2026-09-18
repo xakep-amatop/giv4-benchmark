@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "xl",
+    "info"
+  ],
+  "before": {
+    "utc": "2026-09-10T15:36:09Z",
+    "monotonic_ns": 671936424654
+  },
+  "after": {
+    "utc": "2026-09-10T15:36:09Z",
+    "monotonic_ns": 671939895722
+  },
+  "returncode": 0
+}

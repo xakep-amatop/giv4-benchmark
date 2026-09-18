@@ -1,0 +1,2 @@
+[Fri Jun 19 20:38:54 2026] Xen: initializing cpu0
+[Fri Jun 19 20:38:54 2026] Xen: initializing cpu1

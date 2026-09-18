@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "ip",
+    "-details",
+    "-statistics",
+    "link"
+  ],
+  "before": {
+    "utc": "2026-09-12T12:29:46Z",
+    "monotonic_ns": 2016579879720
+  },
+  "after": {
+    "utc": "2026-09-12T12:29:46Z",
+    "monotonic_ns": 2016596054484
+  },
+  "returncode": 0
+}

@@ -1,0 +1,5 @@
+[20:44:40] collecting M-C2-DEF-WQ1 wakeup_qd1 into /run/wakeup-results/20260619T204351Z_M-C2-DEF-WQ1
+[20:44:41] resetting configured Xen perfc counters
+[20:44:41] starting CPU stress on CPU0
+[20:44:41] fio repeat 1/1: bs=4k qd=1 numjobs=1
+[20:45:15] finished M-C2-DEF-WQ1: PASS

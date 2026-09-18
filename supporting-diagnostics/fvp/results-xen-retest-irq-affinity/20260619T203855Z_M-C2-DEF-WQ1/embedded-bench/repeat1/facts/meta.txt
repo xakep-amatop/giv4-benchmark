@@ -1,0 +1,13 @@
+stamp_utc=20260619T203946Z
+label=M-C2-DEF-WQ1_wakeup_qd1_r1
+nvme_dev=/dev/vda
+fio_engine=libaio
+runtime=20
+iodepths=1
+numjobs=1
+bs_list=4k
+rw_list=randread
+rw_mixread=70
+size=2G
+direct=1
+verify=0

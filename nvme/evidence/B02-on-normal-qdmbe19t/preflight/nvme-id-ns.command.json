@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "nvme",
+    "id-ns",
+    "/dev/nvme1n1",
+    "--output-format=json"
+  ],
+  "returncode": 0,
+  "error": null,
+  "elapsed_ns": 3484914
+}

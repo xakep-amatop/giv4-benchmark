@@ -1,0 +1,8 @@
+{
+  "status": "skipped",
+  "side": "before",
+  "capture_begin": 605.395130552,
+  "backend": "xenperf",
+  "attempts": [],
+  "capture_end": 605.395132039
+}

@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "ethtool",
+    "-x",
+    "enP1s33"
+  ],
+  "rc": 0,
+  "stdout": "\nRX flow hash indirection table for enP1s33 with 16 RX ring(s):\n    0:      0     1     2     3     4     5     6     7\n    8:      8     9    10    11    12    13    14    15\n   16:      0     1     2     3     4     5     6     7\n   24:      8     9    10    11    12    13    14    15\n   32:      0     1     2     3     4     5     6     7\n   40:      8     9    10    11    12    13    14    15\n   48:      0     1     2     3     4     5     6     7\n   56:      8     9    10    11    12    13    14    15\n   64:      0     1     2     3     4     5     6     7\n   72:      8     9    10    11    12    13    14    15\n   80:      0     1     2     3     4     5     6     7\n   88:      8     9    10    11    12    13    14    15\n   96:      0     1     2     3     4     5     6     7\n  104:      8     9    10    11    12    13    14    15\n  112:      0     1     2     3     4     5     6     7\n  120:      8     9    10    11    12    13    14    15\nRSS hash key:\n5d:02:68:e7:77:fd:a4:88:6f:f1:0f:ae:7f:9d:21:a5:9a:40:77:d1:c3:8e:14:a7:6e:ac:bd:56:5c:88:86:15:2c:73:40:91:99:7b:13:1e\nRSS hash function:\n    toeplitz: on\n    xor: off\n    crc32: off\nRSS input transformation:\n    symmetric-xor: off\n",
+  "stderr": "",
+  "begin": 570.7272376,
+  "end": 570.728393931,
+  "timed_out": false
+}

@@ -1,0 +1,533 @@
+xen_gicv4_off_vcpu2_db_stress /dev/nvme2n1
+[23:01:55] Setting IRQ affinity: pattern='nvme2q2' explicit='' target_cpu=1
+WARNING: failed to set IRQ 33 affinity to CPU1
+[23:01:55] Starting hog on CPU0
+[23:01:55] workload=rr4k_qd1 repeat=1 fio_cpus=1 irq_cpu=1
+(XEN) *** Serial input to Xen (type 'CTRL-a' three times to switch input)
+(XEN) Xen performance counters RESET (now = 657500028600)
+(XEN) Xen performance counters SHOW  (now = 663100938873)
+(XEN) invalid hypercalls                TOTAL[           0]
+(XEN) trap: wfi                         TOTAL[         557]  CPU00[       557]
+(XEN) trap: wfe                         TOTAL[           0]
+(XEN) trap: cp15 32-bit access          TOTAL[           0]
+(XEN) trap: cp15 64-bit access          TOTAL[           0]
+(XEN) trap: cp14 32-bit access          TOTAL[           0]
+(XEN) trap: cp14 64-bit access          TOTAL[           0]
+(XEN) trap: cp14 dbg access             TOTAL[           0]
+(XEN) trap: cp10 access                 TOTAL[           0]
+(XEN) trap: cp access                   TOTAL[           0]
+(XEN) trap: 32-bit smc                  TOTAL[           0]
+(XEN) trap: 32-bit hvc                  TOTAL[           0]
+(XEN) trap: 64-bit smc                  TOTAL[           0]
+(XEN) trap: 64-bit hvc                  TOTAL[           0]
+(XEN) trap: sysreg access               TOTAL[         552]  CPU00[       552]
+(XEN) trap: guest instr abort           TOTAL[           0]
+(XEN) trap: guest data abort            TOTAL[           0]
+(XEN) trap: condition failed            TOTAL[           0]
+(XEN) vpsci: cpu_on                     TOTAL[           0]
+(XEN) vpsci: cpu_off                    TOTAL[           0]
+(XEN) vpsci: version                    TOTAL[           0]
+(XEN) vpsci: migrate_info_type          TOTAL[           0]
+(XEN) vpsci: system_off                 TOTAL[           0]
+(XEN) vpsci: system_reset               TOTAL[           0]
+(XEN) vpsci: cpu_suspend                TOTAL[           0]
+(XEN) vpsci: cpu_affinity_info          TOTAL[           0]
+(XEN) vpsci: features                   TOTAL[           0]
+(XEN) vpsci: system_suspend             TOTAL[           0]
+(XEN) vcpu: notify other vcpu           TOTAL[           0]
+(XEN) vgicd: read                       TOTAL[           0]
+(XEN) vgicd: write                      TOTAL[           0]
+(XEN) vgicr: read                       TOTAL[           0]
+(XEN) vgicr: write                      TOTAL[           0]
+(XEN) vgic: cp64 read                   TOTAL[           0]
+(XEN) vgic: cp64 write                  TOTAL[           0]
+(XEN) vgic: sysreg read                 TOTAL[           0]
+(XEN) vgic: sysreg write                TOTAL[         552]  CPU00[       552]
+(XEN) vgic: SGI send to list            TOTAL[         552]  CPU00[       552]
+(XEN) vgic: SGI send to others          TOTAL[           0]
+(XEN) vgic: SGI send to self            TOTAL[           0]
+(XEN) vgic: irq migration               TOTAL[           0]
+(XEN) vuart: read                       TOTAL[           0]
+(XEN) vuart: write                      TOTAL[           0]
+(XEN) vtimer: cp32 read                 TOTAL[           0]
+(XEN) vtimer: cp32 write                TOTAL[           0]
+(XEN) vtimer: cp64 read                 TOTAL[           0]
+(XEN) vtimer: cp64 write                TOTAL[           0]
+(XEN) vtimer: sysreg read               TOTAL[           0]
+(XEN) vtimer: sysreg write              TOTAL[           0]
+(XEN) vtimer: phys expired, injected    TOTAL[           0]
+(XEN) vtimer: phys expired, masked      TOTAL[           0]
+(XEN) vtimer: virt expired, injected    TOTAL[         555]  CPU00[       555]
+(XEN) #PPIs                             TOTAL[        2699]  CPU00[      2699]
+(XEN) #SPIs                             TOTAL[           0]
+(XEN) #GUEST-IRQS                       TOTAL[           0]
+(XEN) LPI: traps                        TOTAL[         560]  CPU00[       560]
+(XEN) LPI: doorbell                     TOTAL[           0]
+(XEN) Hypervisor timer interrupts       TOTAL[        1299]  CPU00[      1299]
+(XEN) Virtual timer interrupts          TOTAL[        1400]  CPU00[      1400]
+(XEN) Maintenance interrupts            TOTAL[           0]
+(XEN) atomics: guest access             TOTAL[           0]
+(XEN) atomics: guest paused             TOTAL[           0]
+(XEN) hypercalls                        TOTAL[           0]
+(XEN) calls from multicall              TOTAL[           0]
+(XEN) #interrupts                       TOTAL[        2699]  CPU00[      2699]
+(XEN) #IPIs                             TOTAL[           0]
+(XEN) RCU: idle_timer                   TOTAL[           0]
+(XEN) sched: timer                      TOTAL[         557]  CPU00[       557]
+(XEN) sched: runs through scheduler     TOTAL[        1114]  CPU00[      1114]
+(XEN) sched: context switches           TOTAL[        1114]  CPU00[      1114]
+(XEN) sched: specific scheduler         TOTAL[        1114]  CPU00[      1114]
+(XEN) sched: dom_init                   TOTAL[           0]
+(XEN) sched: dom_destroy                TOTAL[           0]
+(XEN) sched: vcpu_yield                 TOTAL[           0]
+(XEN) sched: unit_alloc                 TOTAL[           0]
+(XEN) sched: unit_insert                TOTAL[           0]
+(XEN) sched: unit_remove                TOTAL[           0]
+(XEN) sched: unit_sleep                 TOTAL[           0]
+(XEN) sched: unit_wake_running          TOTAL[           0]
+(XEN) sched: unit_wake_onrunq           TOTAL[           0]
+(XEN) sched: unit_wake_runnable         TOTAL[         557]  CPU00[       557]
+(XEN) sched: unit_wake_not_runnable     TOTAL[           0]
+(XEN) sched: tickled_no_cpu             TOTAL[        1114]  CPU00[      1114]
+(XEN) sched: tickled_idle_cpu           TOTAL[           0]
+(XEN) sched: tickled_idle_cpu_exclusive  TOTAL[           0]
+(XEN) sched: tickled_busy_cpu           TOTAL[           0]
+(XEN) sched: unit_check                 TOTAL[        2228]  CPU00[      2228]
+(XEN) sched: migrate_running            TOTAL[           0]
+(XEN) sched: migrate_on_runq            TOTAL[           0]
+(XEN) sched: migrated                   TOTAL[           0]
+(XEN) csched: delay                     TOTAL[           0]
+(XEN) csched: acct_run                  TOTAL[           0]
+(XEN) csched: acct_no_work              TOTAL[           0]
+(XEN) csched: acct_balance              TOTAL[           0]
+(XEN) csched: acct_reorder              TOTAL[           0]
+(XEN) csched: acct_min_credit           TOTAL[           0]
+(XEN) csched: acct_unit_active          TOTAL[           0]
+(XEN) csched: acct_unit_idle            TOTAL[           0]
+(XEN) csched: unit_boost                TOTAL[           0]
+(XEN) csched: unit_park                 TOTAL[           0]
+(XEN) csched: unit_unpark               TOTAL[           0]
+(XEN) csched: load_balance_idle         TOTAL[           0]
+(XEN) csched: load_balance_over         TOTAL[           0]
+(XEN) csched: load_balance_other        TOTAL[           0]
+(XEN) csched: steal_trylock             TOTAL[           0]
+(XEN) csched: steal_trylock_failed      TOTAL[           0]
+(XEN) csched: steal_peer_idle           TOTAL[           0]
+(XEN) csched: migrate_queued            TOTAL[           0]
+(XEN) csched: migrate_kicked_away       TOTAL[           0]
+(XEN) csched: unit_hot                  TOTAL[           0]
+(XEN) csched2: burn_credits_t2c         TOTAL[        1114]  CPU00[      1114]
+(XEN) csched2: acct_load_balance        TOTAL[           0]
+(XEN) csched2: update_max_weight_quick  TOTAL[           0]
+(XEN) csched2: update_max_weight_full   TOTAL[           0]
+(XEN) csched2: migrate_requested        TOTAL[           0]
+(XEN) csched2: migrate_no_runq          TOTAL[           0]
+(XEN) csched2: runtime_min_timer        TOTAL[           0]
+(XEN) csched2: runtime_max_timer        TOTAL[         557]  CPU00[       557]
+(XEN) csched2: pick_resource            TOTAL[           0]
+(XEN) csched2: need_fallback_cpu        TOTAL[           0]
+(XEN) csched2: migrate_resisted         TOTAL[           0]
+(XEN) csched2: credit_reset             TOTAL[         557]  CPU00[       557]
+(XEN) csched2: deferred_to_tickled_cpu  TOTAL[           0]
+(XEN) csched2: tickled_cpu_overwritten  TOTAL[           0]
+(XEN) csched2: tickled_cpu_overridden   TOTAL[           0]
+(XEN) PG_need_flush tlb flushes         TOTAL[           0]
+Traceback (most recent call last):
+  File "/usr/bin/fio_jsonplus_clat2csv", line 87, in <module>
+    import six
+ModuleNotFoundError: No module named 'six'
+[23:03:46] workload=rr4k_qd1 repeat=2 fio_cpus=1 irq_cpu=1
+(XEN) Xen performance counters SHOW  (now = 703369318056)
+(XEN) invalid hypercalls                TOTAL[           0]
+(XEN) trap: wfi                         TOTAL[        3994]  CPU00[      3994]
+(XEN) trap: wfe                         TOTAL[          10]  CPU00[        10]
+(XEN) trap: cp15 32-bit access          TOTAL[           0]
+(XEN) trap: cp15 64-bit access          TOTAL[           0]
+(XEN) trap: cp14 32-bit access          TOTAL[           0]
+(XEN) trap: cp14 64-bit access          TOTAL[           0]
+(XEN) trap: cp14 dbg access             TOTAL[           0]
+(XEN) trap: cp10 access                 TOTAL[           0]
+(XEN) trap: cp access                   TOTAL[           0]
+(XEN) trap: 32-bit smc                  TOTAL[           0]
+(XEN) trap: 32-bit hvc                  TOTAL[           0]
+(XEN) trap: 64-bit smc                  TOTAL[           0]
+(XEN) trap: 64-bit hvc                  TOTAL[           8]  CPU00[         8]
+(XEN) trap: sysreg access               TOTAL[        3908]  CPU00[      3908]
+(XEN) trap: guest instr abort           TOTAL[           0]
+(XEN) trap: guest data abort            TOTAL[           0]
+(XEN) trap: condition failed            TOTAL[           0]
+(XEN) vpsci: cpu_on                     TOTAL[           0]
+(XEN) vpsci: cpu_off                    TOTAL[           0]
+(XEN) vpsci: version                    TOTAL[           0]
+(XEN) vpsci: migrate_info_type          TOTAL[           0]
+(XEN) vpsci: system_off                 TOTAL[           0]
+(XEN) vpsci: system_reset               TOTAL[           0]
+(XEN) vpsci: cpu_suspend                TOTAL[           0]
+(XEN) vpsci: cpu_affinity_info          TOTAL[           0]
+(XEN) vpsci: features                   TOTAL[           0]
+(XEN) vpsci: system_suspend             TOTAL[           0]
+(XEN) vcpu: notify other vcpu           TOTAL[           0]
+(XEN) vgicd: read                       TOTAL[           0]
+(XEN) vgicd: write                      TOTAL[           0]
+(XEN) vgicr: read                       TOTAL[           0]
+(XEN) vgicr: write                      TOTAL[           0]
+(XEN) vgic: cp64 read                   TOTAL[           0]
+(XEN) vgic: cp64 write                  TOTAL[           0]
+(XEN) vgic: sysreg read                 TOTAL[           0]
+(XEN) vgic: sysreg write                TOTAL[        3908]  CPU00[      3908]
+(XEN) vgic: SGI send to list            TOTAL[        3908]  CPU00[      3908]
+(XEN) vgic: SGI send to others          TOTAL[           0]
+(XEN) vgic: SGI send to self            TOTAL[           0]
+(XEN) vgic: irq migration               TOTAL[           0]
+(XEN) vuart: read                       TOTAL[           0]
+(XEN) vuart: write                      TOTAL[           0]
+(XEN) vtimer: cp32 read                 TOTAL[           0]
+(XEN) vtimer: cp32 write                TOTAL[           0]
+(XEN) vtimer: cp64 read                 TOTAL[           0]
+(XEN) vtimer: cp64 write                TOTAL[           0]
+(XEN) vtimer: sysreg read               TOTAL[           0]
+(XEN) vtimer: sysreg write              TOTAL[           0]
+(XEN) vtimer: phys expired, injected    TOTAL[           0]
+(XEN) vtimer: phys expired, masked      TOTAL[           0]
+(XEN) vtimer: virt expired, injected    TOTAL[        3980]  CPU00[      3980]
+(XEN) #PPIs                             TOTAL[       20536]  CPU00[     20536]
+(XEN) #SPIs                             TOTAL[           0]
+(XEN) #GUEST-IRQS                       TOTAL[           0]
+(XEN) LPI: traps                        TOTAL[        3897]  CPU00[      3897]
+(XEN) LPI: doorbell                     TOTAL[           0]
+(XEN) Hypervisor timer interrupts       TOTAL[        9915]  CPU00[      9915]
+(XEN) Virtual timer interrupts          TOTAL[       10621]  CPU00[     10621]
+(XEN) Maintenance interrupts            TOTAL[           0]
+(XEN) atomics: guest access             TOTAL[           0]
+(XEN) atomics: guest paused             TOTAL[           0]
+(XEN) hypercalls                        TOTAL[           8]
+(XEN)                   ARR00[         0]  ARR01[         0]  ARR02[         0]  ARR03[         0]
+(XEN)                   ARR04[         0]  ARR05[         0]  ARR06[         0]  ARR07[         0]
+(XEN)                   ARR08[         0]  ARR09[         0]  ARR10[         0]  ARR11[         0]
+(XEN)                   ARR12[         0]  ARR13[         0]  ARR14[         0]  ARR15[         0]
+(XEN)                   ARR16[         0]  ARR17[         0]  ARR18[         8]  ARR19[         0]
+(XEN)                   ARR20[         0]  ARR21[         0]  ARR22[         0]  ARR23[         0]
+(XEN)                   ARR24[         0]  ARR25[         0]  ARR26[         0]  ARR27[         0]
+(XEN)                   ARR28[         0]  ARR29[         0]  ARR30[         0]  ARR31[         0]
+(XEN)                   ARR32[         0]  ARR33[         0]  ARR34[         0]  ARR35[         0]
+(XEN)                   ARR36[         0]  ARR37[         0]  ARR38[         0]  ARR39[         0]
+(XEN)                   ARR40[         0]  ARR41[         0]  ARR42[         0]  ARR43[         0]
+(XEN)                   ARR44[         0]  ARR45[         0]  ARR46[         0]  ARR47[         0]
+(XEN)                   ARR48[         0]  ARR49[         0]  ARR50[         0]  ARR51[         0]
+(XEN)                   ARR52[         0]  ARR53[         0]  ARR54[         0]  ARR55[         0]
+(XEN)                   ARR56[         0]  ARR57[         0]  ARR58[         0]  ARR59[         0]
+(XEN)                   ARR60[         0]  ARR61[         0]  ARR62[         0]  ARR63[         0]
+(XEN) calls from multicall              TOTAL[           0]
+(XEN) #interrupts                       TOTAL[       20536]  CPU00[     20536]
+(XEN) #IPIs                             TOTAL[           0]
+(XEN) RCU: idle_timer                   TOTAL[           0]
+(XEN) sched: timer                      TOTAL[        4525]  CPU00[      4525]
+(XEN) sched: runs through scheduler     TOTAL[        8637]  CPU00[      8637]
+(XEN) sched: context switches           TOTAL[        8330]  CPU00[      8330]
+(XEN) sched: specific scheduler         TOTAL[        8637]  CPU00[      8637]
+(XEN) sched: dom_init                   TOTAL[           0]
+(XEN) sched: dom_destroy                TOTAL[           0]
+(XEN) sched: vcpu_yield                 TOTAL[          10]  CPU00[        10]
+(XEN) sched: unit_alloc                 TOTAL[           0]
+(XEN) sched: unit_insert                TOTAL[           0]
+(XEN) sched: unit_remove                TOTAL[           0]
+(XEN) sched: unit_sleep                 TOTAL[           0]
+(XEN) sched: unit_wake_running          TOTAL[           1]  CPU00[         1]
+(XEN) sched: unit_wake_onrunq           TOTAL[           0]
+(XEN) sched: unit_wake_runnable         TOTAL[        3993]  CPU00[      3993]
+(XEN) sched: unit_wake_not_runnable     TOTAL[           0]
+(XEN) sched: tickled_no_cpu             TOTAL[        8222]  CPU00[      8222]
+(XEN) sched: tickled_idle_cpu           TOTAL[           0]
+(XEN) sched: tickled_idle_cpu_exclusive  TOTAL[           0]
+(XEN) sched: tickled_busy_cpu           TOTAL[         108]  CPU00[       108]
+(XEN) sched: unit_check                 TOTAL[       17274]  CPU00[     17274]
+(XEN) sched: migrate_running            TOTAL[           0]
+(XEN) sched: migrate_on_runq            TOTAL[           0]
+(XEN) sched: migrated                   TOTAL[           0]
+(XEN) csched: delay                     TOTAL[           0]
+(XEN) csched: acct_run                  TOTAL[           0]
+(XEN) csched: acct_no_work              TOTAL[           0]
+(XEN) csched: acct_balance              TOTAL[           0]
+(XEN) csched: acct_reorder              TOTAL[           0]
+(XEN) csched: acct_min_credit           TOTAL[           0]
+(XEN) csched: acct_unit_active          TOTAL[           0]
+(XEN) csched: acct_unit_idle            TOTAL[           0]
+(XEN) csched: unit_boost                TOTAL[           0]
+(XEN) csched: unit_park                 TOTAL[           0]
+(XEN) csched: unit_unpark               TOTAL[           0]
+(XEN) csched: load_balance_idle         TOTAL[           0]
+(XEN) csched: load_balance_over         TOTAL[           0]
+(XEN) csched: load_balance_other        TOTAL[           0]
+(XEN) csched: steal_trylock             TOTAL[           0]
+(XEN) csched: steal_trylock_failed      TOTAL[           0]
+(XEN) csched: steal_peer_idle           TOTAL[           0]
+(XEN) csched: migrate_queued            TOTAL[           0]
+(XEN) csched: migrate_kicked_away       TOTAL[           0]
+(XEN) csched: unit_hot                  TOTAL[           0]
+(XEN) csched2: burn_credits_t2c         TOTAL[        8745]  CPU00[      8745]
+(XEN) csched2: acct_load_balance        TOTAL[           0]
+(XEN) csched2: update_max_weight_quick  TOTAL[           0]
+(XEN) csched2: update_max_weight_full   TOTAL[           0]
+(XEN) csched2: migrate_requested        TOTAL[           0]
+(XEN) csched2: migrate_no_runq          TOTAL[           0]
+(XEN) csched2: runtime_min_timer        TOTAL[         338]  CPU00[       338]
+(XEN) csched2: runtime_max_timer        TOTAL[        3883]  CPU00[      3883]
+(XEN) csched2: pick_resource            TOTAL[           0]
+(XEN) csched2: need_fallback_cpu        TOTAL[           0]
+(XEN) csched2: migrate_resisted         TOTAL[           0]
+(XEN) csched2: credit_reset             TOTAL[        4202]  CPU00[      4202]
+(XEN) csched2: deferred_to_tickled_cpu  TOTAL[           0]
+(XEN) csched2: tickled_cpu_overwritten  TOTAL[           0]
+(XEN) csched2: tickled_cpu_overridden   TOTAL[           0]
+(XEN) PG_need_flush tlb flushes         TOTAL[           0]
+(XEN) *** Serial input to DOM0 (type 'CTRL-a' three times to switch input)
+
+
+
+
+
+
+
+
+
+
+Traceback (most recent call last):
+  File "/usr/bin/fio_jsonplus_clat2csv", line 87, in <module>
+    import six
+ModuleNotFoundError: No module named 'six'
+[23:05:35] workload=rr4k_qd1 repeat=3 fio_cpus=1 irq_cpu=1
+Traceback (most recent call last):
+  File "/usr/bin/fio_jsonplus_clat2csv", line 87, in <module>
+    import six
+ModuleNotFoundError: No module named 'six'
+[23:07:24] workload=rr4k_qd1 repeat=4 fio_cpus=1 irq_cpu=1
+Traceback (most recent call last):
+  File "/usr/bin/fio_jsonplus_clat2csv", line 87, in <module>
+    import six
+ModuleNotFoundError: No module named 'six'
+[23:09:13] workload=rr4k_qd1 repeat=5 fio_cpus=1 irq_cpu=1
+Traceback (most recent call last):
+  File "/usr/bin/fio_jsonplus_clat2csv", line 87, in <module>
+    import six
+ModuleNotFoundError: No module named 'six'
+[23:11:02] workload=rr16k_qd1 repeat=1 fio_cpus=1 irq_cpu=1
+Traceback (most recent call last):
+  File "/usr/bin/fio_jsonplus_clat2csv", line 87, in <module>
+    import six
+ModuleNotFoundError: No module named 'six'
+[23:12:51] workload=rr16k_qd1 repeat=2 fio_cpus=1 irq_cpu=1
+Traceback (most recent call last):
+  File "/usr/bin/fio_jsonplus_clat2csv", line 87, in <module>
+    import six
+ModuleNotFoundError: No module named 'six'
+[23:14:40] workload=rr16k_qd1 repeat=3 fio_cpus=1 irq_cpu=1
+Traceback (most recent call last):
+  File "/usr/bin/fio_jsonplus_clat2csv", line 87, in <module>
+    import six
+ModuleNotFoundError: No module named 'six'
+[23:16:29] workload=rr16k_qd1 repeat=4 fio_cpus=1 irq_cpu=1
+Traceback (most recent call last):
+  File "/usr/bin/fio_jsonplus_clat2csv", line 87, in <module>
+    import six
+ModuleNotFoundError: No module named 'six'
+[23:18:18] workload=rr16k_qd1 repeat=5 fio_cpus=1 irq_cpu=1
+Traceback (most recent call last):
+  File "/usr/bin/fio_jsonplus_clat2csv", line 87, in <module>
+    import six
+ModuleNotFoundError: No module named 'six'
+[23:20:07] workload=rr4k_qd4 repeat=1 fio_cpus=1 irq_cpu=1
+Traceback (most recent call last):
+  File "/usr/bin/fio_jsonplus_clat2csv", line 87, in <module>
+    import six
+ModuleNotFoundError: No module named 'six'
+[23:21:56] workload=rr4k_qd4 repeat=2 fio_cpus=1 irq_cpu=1
+Traceback (most recent call last):
+  File "/usr/bin/fio_jsonplus_clat2csv", line 87, in <module>
+    import six
+ModuleNotFoundError: No module named 'six'
+[23:23:45] workload=rr4k_qd4 repeat=3 fio_cpus=1 irq_cpu=1
+Traceback (most recent call last):
+  File "/usr/bin/fio_jsonplus_clat2csv", line 87, in <module>
+    import six
+ModuleNotFoundError: No module named 'six'
+[23:25:35] workload=rr4k_qd4 repeat=4 fio_cpus=1 irq_cpu=1
+Traceback (most recent call last):
+  File "/usr/bin/fio_jsonplus_clat2csv", line 87, in <module>
+    import six
+ModuleNotFoundError: No module named 'six'
+[23:27:23] workload=rr4k_qd4 repeat=5 fio_cpus=1 irq_cpu=1
+Traceback (most recent call last):
+  File "/usr/bin/fio_jsonplus_clat2csv", line 87, in <module>
+    import six
+ModuleNotFoundError: No module named 'six'
+[23:29:12] workload=rr4k_qd1_nj4 repeat=1 fio_cpus=1 irq_cpu=1
+Traceback (most recent call last):
+  File "/usr/bin/fio_jsonplus_clat2csv", line 87, in <module>
+    import six
+ModuleNotFoundError: No module named 'six'
+[23:31:01] workload=rr4k_qd1_nj4 repeat=2 fio_cpus=1 irq_cpu=1
+Traceback (most recent call last):
+  File "/usr/bin/fio_jsonplus_clat2csv", line 87, in <module>
+    import six
+ModuleNotFoundError: No module named 'six'
+[23:32:50] workload=rr4k_qd1_nj4 repeat=3 fio_cpus=1 irq_cpu=1
+Traceback (most recent call last):
+  File "/usr/bin/fio_jsonplus_clat2csv", line 87, in <module>
+    import six
+ModuleNotFoundError: No module named 'six'
+[23:34:40] workload=rr4k_qd1_nj4 repeat=4 fio_cpus=1 irq_cpu=1
+Traceback (most recent call last):
+  File "/usr/bin/fio_jsonplus_clat2csv", line 87, in <module>
+    import six
+ModuleNotFoundError: No module named 'six'
+[23:36:29] workload=rr4k_qd1_nj4 repeat=5 fio_cpus=1 irq_cpu=1
+Traceback (most recent call last):
+  File "/usr/bin/fio_jsonplus_clat2csv", line 87, in <module>
+    import six
+ModuleNotFoundError: No module named 'six'
+Archive: bench-runs/20260526T230155Z_ip-172-31-17-191_xen_gicv4_off_vcpu2_db_stress.tar.gz
+Run dir: bench-runs/20260526T230155Z_ip-172-31-17-191_xen_gicv4_off_vcpu2_db_stress
+root@ip-172-31-17-191:~# (XEN) *** Serial input to Xen (type 'CTRL-a' three times to switch input)
+(XEN) Xen performance counters SHOW  (now = 2859125460102)
+(XEN) invalid hypercalls                TOTAL[           0]
+(XEN) trap: wfi                         TOTAL[      203247]  CPU00[    203247]
+(XEN) trap: wfe                         TOTAL[         179]  CPU00[       179]
+(XEN) trap: cp15 32-bit access          TOTAL[           0]
+(XEN) trap: cp15 64-bit access          TOTAL[           0]
+(XEN) trap: cp14 32-bit access          TOTAL[           0]
+(XEN) trap: cp14 64-bit access          TOTAL[           0]
+(XEN) trap: cp14 dbg access             TOTAL[           0]
+(XEN) trap: cp10 access                 TOTAL[           0]
+(XEN) trap: cp access                   TOTAL[           0]
+(XEN) trap: 32-bit smc                  TOTAL[           0]
+(XEN) trap: 32-bit hvc                  TOTAL[           0]
+(XEN) trap: 64-bit smc                  TOTAL[           0]
+(XEN) trap: 64-bit hvc                  TOTAL[         189]  CPU00[       189]
+(XEN) trap: sysreg access               TOTAL[      200374]  CPU00[    200374]
+(XEN) trap: guest instr abort           TOTAL[           0]
+(XEN) trap: guest data abort            TOTAL[           0]
+(XEN) trap: condition failed            TOTAL[           0]
+(XEN) vpsci: cpu_on                     TOTAL[           0]
+(XEN) vpsci: cpu_off                    TOTAL[           0]
+(XEN) vpsci: version                    TOTAL[           0]
+(XEN) vpsci: migrate_info_type          TOTAL[           0]
+(XEN) vpsci: system_off                 TOTAL[           0]
+(XEN) vpsci: system_reset               TOTAL[           0]
+(XEN) vpsci: cpu_suspend                TOTAL[           0]
+(XEN) vpsci: cpu_affinity_info          TOTAL[           0]
+(XEN) vpsci: features                   TOTAL[           0]
+(XEN) vpsci: system_suspend             TOTAL[           0]
+(XEN) vcpu: notify other vcpu           TOTAL[           0]
+(XEN) vgicd: read                       TOTAL[           0]
+(XEN) vgicd: write                      TOTAL[           0]
+(XEN) vgicr: read                       TOTAL[           0]
+(XEN) vgicr: write                      TOTAL[           0]
+(XEN) vgic: cp64 read                   TOTAL[           0]
+(XEN) vgic: cp64 write                  TOTAL[           0]
+(XEN) vgic: sysreg read                 TOTAL[           0]
+(XEN) vgic: sysreg write                TOTAL[      200374]  CPU00[    200374]
+(XEN) vgic: SGI send to list            TOTAL[      200374]  CPU00[    200374]
+(XEN) vgic: SGI send to others          TOTAL[           0]
+(XEN) vgic: SGI send to self            TOTAL[           0]
+(XEN) vgic: irq migration               TOTAL[           0]
+(XEN) vuart: read                       TOTAL[           0]
+(XEN) vuart: write                      TOTAL[           0]
+(XEN) vtimer: cp32 read                 TOTAL[           0]
+(XEN) vtimer: cp32 write                TOTAL[           0]
+(XEN) vtimer: cp64 read                 TOTAL[           0]
+(XEN) vtimer: cp64 write                TOTAL[           0]
+(XEN) vtimer: sysreg read               TOTAL[           0]
+(XEN) vtimer: sysreg write              TOTAL[           0]
+(XEN) vtimer: phys expired, injected    TOTAL[           0]
+(XEN) vtimer: phys expired, masked      TOTAL[           0]
+(XEN) vtimer: virt expired, injected    TOTAL[      203312]  CPU00[    203312]
+(XEN) #PPIs                             TOTAL[     1009423]  CPU00[   1009423]
+(XEN) #SPIs                             TOTAL[           0]
+(XEN) #GUEST-IRQS                       TOTAL[           0]
+(XEN) LPI: traps                        TOTAL[      200831]  CPU00[    200831]
+(XEN) LPI: doorbell                     TOTAL[           0]
+(XEN) Hypervisor timer interrupts       TOTAL[      489106]  CPU00[    489106]
+(XEN) Virtual timer interrupts          TOTAL[      520317]  CPU00[    520317]
+(XEN) Maintenance interrupts            TOTAL[           0]
+(XEN) atomics: guest access             TOTAL[          40]  CPU00[        40]
+(XEN) atomics: guest paused             TOTAL[           0]
+(XEN) hypercalls                        TOTAL[         189]
+(XEN)                   ARR00[         0]  ARR01[         0]  ARR02[         0]  ARR03[         0]
+(XEN)                   ARR04[         0]  ARR05[         0]  ARR06[         0]  ARR07[         4]
+(XEN)                   ARR08[         0]  ARR09[         0]  ARR10[         0]  ARR11[         0]
+(XEN)                   ARR12[         0]  ARR13[         0]  ARR14[         0]  ARR15[         0]
+(XEN)                   ARR16[         0]  ARR17[         0]  ARR18[       185]  ARR19[         0]
+(XEN)                   ARR20[         0]  ARR21[         0]  ARR22[         0]  ARR23[         0]
+(XEN)                   ARR24[         0]  ARR25[         0]  ARR26[         0]  ARR27[         0]
+(XEN)                   ARR28[         0]  ARR29[         0]  ARR30[         0]  ARR31[         0]
+(XEN)                   ARR32[         0]  ARR33[         0]  ARR34[         0]  ARR35[         0]
+(XEN)                   ARR36[         0]  ARR37[         0]  ARR38[         0]  ARR39[         0]
+(XEN)                   ARR40[         0]  ARR41[         0]  ARR42[         0]  ARR43[         0]
+(XEN)                   ARR44[         0]  ARR45[         0]  ARR46[         0]  ARR47[         0]
+(XEN)                   ARR48[         0]  ARR49[         0]  ARR50[         0]  ARR51[         0]
+(XEN)                   ARR52[         0]  ARR53[         0]  ARR54[         0]  ARR55[         0]
+(XEN)                   ARR56[         0]  ARR57[         0]  ARR58[         0]  ARR59[         0]
+(XEN)                   ARR60[         0]  ARR61[         0]  ARR62[         0]  ARR63[         0]
+(XEN) calls from multicall              TOTAL[           0]
+(XEN) #interrupts                       TOTAL[     1009423]  CPU00[   1009423]
+(XEN) #IPIs                             TOTAL[           0]
+(XEN) RCU: idle_timer                   TOTAL[           0]
+(XEN) sched: timer                      TOTAL[      213274]  CPU00[    213274]
+(XEN) sched: runs through scheduler     TOTAL[      419361]  CPU00[    419361]
+(XEN) sched: context switches           TOTAL[      413007]  CPU00[    413007]
+(XEN) sched: specific scheduler         TOTAL[      419361]  CPU00[    419361]
+(XEN) sched: dom_init                   TOTAL[           0]
+(XEN) sched: dom_destroy                TOTAL[           0]
+(XEN) sched: vcpu_yield                 TOTAL[         179]  CPU00[       179]
+(XEN) sched: unit_alloc                 TOTAL[           0]
+(XEN) sched: unit_insert                TOTAL[           0]
+(XEN) sched: unit_remove                TOTAL[           0]
+(XEN) sched: unit_sleep                 TOTAL[           0]
+(XEN) sched: unit_wake_running          TOTAL[          50]  CPU00[        50]
+(XEN) sched: unit_wake_onrunq           TOTAL[           0]
+(XEN) sched: unit_wake_runnable         TOTAL[      203195]  CPU00[    203195]
+(XEN) sched: unit_wake_not_runnable     TOTAL[           0]
+(XEN) sched: tickled_no_cpu             TOTAL[      409792]  CPU00[    409792]
+(XEN) sched: tickled_idle_cpu           TOTAL[           0]
+(XEN) sched: tickled_idle_cpu_exclusive  TOTAL[         544]  CPU00[       544]
+(XEN) sched: tickled_busy_cpu           TOTAL[        2125]  CPU00[      2125]
+(XEN) sched: unit_check                 TOTAL[      838722]  CPU00[    838722]
+(XEN) sched: migrate_running            TOTAL[           0]
+(XEN) sched: migrate_on_runq            TOTAL[           0]
+(XEN) sched: migrated                   TOTAL[           0]
+(XEN) csched: delay                     TOTAL[           0]
+(XEN) csched: acct_run                  TOTAL[           0]
+(XEN) csched: acct_no_work              TOTAL[           0]
+(XEN) csched: acct_balance              TOTAL[           0]
+(XEN) csched: acct_reorder              TOTAL[           0]
+(XEN) csched: acct_min_credit           TOTAL[           0]
+(XEN) csched: acct_unit_active          TOTAL[           0]
+(XEN) csched: acct_unit_idle            TOTAL[           0]
+(XEN) csched: unit_boost                TOTAL[           0]
+(XEN) csched: unit_park                 TOTAL[           0]
+(XEN) csched: unit_unpark               TOTAL[           0]
+(XEN) csched: load_balance_idle         TOTAL[           0]
+(XEN) csched: load_balance_over         TOTAL[           0]
+(XEN) csched: load_balance_other        TOTAL[           0]
+(XEN) csched: steal_trylock             TOTAL[           0]
+(XEN) csched: steal_trylock_failed      TOTAL[           0]
+(XEN) csched: steal_peer_idle           TOTAL[           0]
+(XEN) csched: migrate_queued            TOTAL[           0]
+(XEN) csched: migrate_kicked_away       TOTAL[           0]
+(XEN) csched: unit_hot                  TOTAL[           0]
+(XEN) csched2: burn_credits_t2c         TOTAL[      420942]  CPU00[    420942]
+(XEN) csched2: acct_load_balance        TOTAL[           0]
+(XEN) csched2: update_max_weight_quick  TOTAL[           0]
+(XEN) csched2: update_max_weight_full   TOTAL[           0]
+(XEN) csched2: migrate_requested        TOTAL[           0]
+(XEN) csched2: migrate_no_runq          TOTAL[           0]
+(XEN) csched2: runtime_min_timer        TOTAL[        7177]  CPU00[      7177]
+(XEN) csched2: runtime_max_timer        TOTAL[      200075]  CPU00[    200075]
+(XEN) csched2: pick_resource            TOTAL[           0]
+(XEN) csched2: need_fallback_cpu        TOTAL[           0]
+(XEN) csched2: migrate_resisted         TOTAL[           0]
+(XEN) csched2: credit_reset             TOTAL[      206562]  CPU00[    206562]
+(XEN) csched2: deferred_to_tickled_cpu  TOTAL[           0]
+(XEN) csched2: tickled_cpu_overwritten  TOTAL[           0]
+(XEN) csched2: tickled_cpu_overridden   TOTAL[           0]
+(XEN) PG_need_flush tlb flushes         TOTAL[           0]

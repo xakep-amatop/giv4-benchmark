@@ -1,0 +1,11 @@
+                    CPU0       CPU1       
+          HI:          0          0
+       TIMER:       2288       2206
+      NET_TX:          0          0
+      NET_RX:          0          0
+       BLOCK:          1          0
+    IRQ_POLL:          0          0
+     TASKLET:          1          0
+       SCHED:       2916       2394
+     HRTIMER:          0          0
+         RCU:       2480       3538

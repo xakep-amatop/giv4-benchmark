@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "fio",
+    "--version"
+  ],
+  "before": {
+    "utc": "2026-09-10T11:59:45Z",
+    "monotonic_ns": 1219026994078
+  },
+  "after": {
+    "utc": "2026-09-10T11:59:45Z",
+    "monotonic_ns": 1219059249836
+  },
+  "returncode": 0
+}

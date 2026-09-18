@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "inspect_only": false,
+  "identity_ok": true,
+  "ready": true,
+  "errors": [],
+  "readiness_errors": [],
+  "warnings": [
+    "Identity is a snapshot: re-run preflight immediately before fio and retain device/boot identities with the result"
+  ],
+  "target": {
+    "requested_path": "/mnt/ebs-test/nvme-read.bin",
+    "path": "/mnt/ebs-test/nvme-read.bin",
+    "kind": "file",
+    "major_minor": "259:0",
+    "stat_size": 4294967296,
+    "inode": 13,
+    "mtime_ns": 1789041417445732130,
+    "block_sysfs": "/sys/devices/pci0001:00/0001:00:00.0/0001:01:00.0/0001:02:01.5/0001:10:00.0/nvme/nvme1/nvme1n1",
+    "block_name": "nvme1n1"
+  },
+  "namespace": {
+    "name": "nvme1n1",
+    "sysfs": "/sys/devices/pci0001:00/0001:00:00.0/0001:01:00.0/0001:02:01.5/0001:10:00.0/nvme/nvme1/nvme1n1",
+    "dev": "259:0",
+    "nsid": "1",
+    "uuid": "b9a8a03a-901f-5c04-8454-3e8a39c1db44",
+    "wwid": "uuid.b9a8a03a-901f-5c04-8454-3e8a39c1db44",
+    "size": "335544320",
+    "ro": "0",
+    "stat": "21680884        0 173450938 12809407        0        0        0        0        0  2405216 12809407        0        0        0        0        0        0",
+    "inflight": "0        0"
+  },
+  "controller": {
+    "name": "nvme1",
+    "sysfs": "/sys/devices/pci0001:00/0001:00:00.0/0001:01:00.0/0001:02:01.5/0001:10:00.0/nvme/nvme1",
+    "serial": "vol0ecf37c8b59a83bcf",
+    "model": "Amazon Elastic Block Store",
+    "firmware_rev": "2.0",
+    "transport": "pcie",
+    "address": "0001:10:00.0",
+    "state": "live",
+    "queue_count": "3",
+    "sqsize": "127",
+    "serial_normalized": "vol0ecf37c8b59a83bcf",
+    "ebs_volume_id": "vol-0ecf37c8b59a83bcf"
+  },
+  "pci": {
+    "bdf": "0001:10:00.0",
+    "sysfs": "/sys/devices/pci0001:00/0001:00:00.0/0001:01:00.0/0001:02:01.5/0001:10:00.0",
+    "driver": "nvme",
+    "vendor": "0x1d0f",
+    "device": "0x0065",
+    "subsystem_vendor": "0x1d0f",
+    "subsystem_device": "0x0000",
+    "numa_node": "0",
+    "local_cpulist": "0-7",
+    "current_link_speed": "16.0 GT/s PCIe",
+    "current_link_width": "8",
+    "msi_irqs": {
+      "26": "msix",
+      "28": "msix",
+      "29": "msix"
+    }
+  },
+  "initialization": {
+    "required": true,
+    "marker_path": "/mnt/ebs-test/nvme-read.bin.initialized.json",
+    "valid": true,
+    "errors": [],
+    "proof_scope": "Preparation marker plus unchanged file metadata; no full content rescan",
+    "marker": {
+      "path": "/mnt/ebs-test/nvme-read.bin",
+      "size": 4294967296,
+      "inode": 13,
+      "mtime_ns": 1789041417445732130,
+      "created_utc": "2026-09-10T11:57:04Z",
+      "method": "Full sequential write of random data followed by fsync"
+    },
+    "allocated_bytes": 4294971392
+  },
+  "queue": {
+    "limits": {
+      "logical_block_size": "512",
+      "physical_block_size": "4096",
+      "minimum_io_size": "4096",
+      "optimal_io_size": "4096",
+      "nr_requests": "127",
+      "scheduler": "[none]",
+      "nomerges": "0",
+      "max_sectors_kb": "252",
+      "max_hw_sectors_kb": "252",
+      "max_segments": "64",
+      "max_segment_size": "4294967295",
+      "read_ahead_kb": "128",
+      "write_cache": "write through",
+      "rotational": "0"
+    },
+    "hardware_contexts": {
+      "0": {
+        "cpu_list": "0, 1, 2, 3",
+        "nr_tags": "127",
+        "nr_reserved_tags": "0"
+      },
+      "1": {
+        "cpu_list": "4, 5, 6, 7",
+        "nr_tags": "127",
+        "nr_reserved_tags": "0"
+      }
+    }
+  },
+  "module_parameters": {
+    "nvme.io_queue_depth": "1024",
+    "nvme.max_host_mem_size_mb": "128",
+    "nvme.noacpi": "N",
+    "nvme.poll_queues": "0",
+    "nvme.sgl_threshold": "32768",
+    "nvme.use_cmb_sqes": "Y",
+    "nvme.use_threaded_interrupts": "0",
+    "nvme.write_queues": "0",
+    "nvme_core.admin_timeout": "60",
+    "nvme_core.apst_primary_latency_tol_us": "15000",
+    "nvme_core.apst_primary_timeout_ms": "100",
+    "nvme_core.apst_secondary_latency_tol_us": "100000",
+    "nvme_core.apst_secondary_timeout_ms": "2000",
+    "nvme_core.default_ps_max_latency_us": "100000",
+    "nvme_core.disable_pi_offsets": "N",
+    "nvme_core.force_apst": "N",
+    "nvme_core.io_timeout": "30",
+    "nvme_core.iopolicy": "numa",
+    "nvme_core.max_retries": "5",
+    "nvme_core.multipath": "Y",
+    "nvme_core.multipath_always_on": "N",
+    "nvme_core.shutdown_timeout": "5"
+  },
+  "expected_serial": "vol0ecf37c8b59a83bcf",
+  "expected_serial_normalized": "vol0ecf37c8b59a83bcf"
+}

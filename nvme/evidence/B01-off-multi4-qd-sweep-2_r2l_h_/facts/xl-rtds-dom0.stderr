@@ -1,0 +1,2 @@
+libxl: error: libxl_sched.c:960:libxl_vcpu_sched_params_get_all: per-VCPU parameter getting not supported for this scheduler
+libxl_vcpu_sched_params_get_all failed.

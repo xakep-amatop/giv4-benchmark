@@ -1,0 +1,48 @@
+=== FLOW RESULTS ===
+flow 0 q15 cpu0/0 0.009 Gbit/s receiver
+flow 1 q6 cpu1/1 0.100 Gbit/s receiver
+flow 2 q11 cpu2/2 0.100 Gbit/s receiver
+flow 3 q2 cpu3/3 0.100 Gbit/s receiver
+flow 4 q5 cpu4/4 0.100 Gbit/s receiver
+flow 5 q12 cpu5/5 0.100 Gbit/s receiver
+flow 6 q1 cpu6/6 0.100 Gbit/s receiver
+flow 7 q8 cpu7/7 0.100 Gbit/s receiver
+=== GENERATOR: per-flow offered-load check ===
+generator_load_status: PASS
+flow 0 generator CPU8 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=19.83%
+flow 1 generator CPU9 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=19.15%
+flow 2 generator CPU10 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=19.66%
+flow 3 generator CPU11 sender=0.100000 Gbit/s target_ratio=1.0000 iperf_process_CPU=19.00%
+flow 4 generator CPU12 sender=0.100000 Gbit/s target_ratio=1.0000 iperf_process_CPU=18.79%
+flow 5 generator CPU13 sender=0.100000 Gbit/s target_ratio=1.0000 iperf_process_CPU=18.73%
+flow 6 generator CPU14 sender=0.099999 Gbit/s target_ratio=1.0000 iperf_process_CPU=19.35%
+flow 7 generator CPU15 sender=0.100000 Gbit/s target_ratio=1.0000 iperf_process_CPU=19.24%
+Generator ENA TX packets by queue (includes control traffic): q0=5859398, q1=5859378, q2=5859576, q3=5859551, q4=5859484, q5=5859460, q6=5859473, q7=5859419
+Sender CPU pinning does not guarantee a separate ENA TX queue per flow.
+=== SUMMARY (application goodput; CPU/IRQ explicitly use snapshot envelopes) ===
+generator_load_status                    PASS
+target_sender_gbps                       0.8
+sender_gbps                              0.7999954795458869
+sender_min_rate_ratio                    0.999991297395702
+gen_iperf_max_cpu_pct                    19.833056289345187
+generator_cpu_accounting_warning         True
+receiver_gbps                            0.7086722500702056
+receiver_bytes                           2657625024
+tcp_retransmits                          unavailable
+iperf_udp_loss_pct                       10.293815717127275
+ena_rx_pps_envelope                      1498510.339282703
+ena_data_irq_per_s_envelope              385866.0535214379
+packets_per_data_irq                     3.8835049478908688
+dom0_avg_cpus_envelope                   4.9448465466954925
+dom0_cpu_s_per_gib                       59.997426056746825
+linux_accounted_busy_cores               6.758762151779483
+linux_cpu_accounting_warning             True
+gen_pps_allowance_exceeded               0
+dut_pps_allowance_exceeded               0
+gen_bw_out_allowance_exceeded            0
+dut_bw_in_allowance_exceeded             0
+udp_no_ports                             0
+WARNING: Linux CPU totals inconsistent with wall time: do not interpret as physical CPU savings
+WARNING: Per-flow load is unbalanced; inspect flow CPU and raw JSON
+WARNING: Generator CPU accounting inconsistent with wall time; this flag alone does not mean overload
+WARNING: Generator diagnostic: Generator /proc/stat accounting differs from wall time by >10%; this is not proof of CPU overload

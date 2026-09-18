@@ -1,0 +1,40 @@
+{
+  "argv": [
+    "fio",
+    "--readonly",
+    "--name=read",
+    "--filename=/mnt/ebs-test/nvme-read.bin",
+    "--rw=randread",
+    "--direct=1",
+    "--ioengine=libaio",
+    "--thread=1",
+    "--group_reporting=1",
+    "--time_based=1",
+    "--runtime=15",
+    "--ramp_time=0",
+    "--allow_file_create=0",
+    "--size=4294967296",
+    "--bs=4k",
+    "--iodepth=16",
+    "--numjobs=1",
+    "--randrepeat=1",
+    "--randseed=271828",
+    "--norandommap=1",
+    "--cpus_allowed=0",
+    "--cpus_allowed_policy=shared",
+    "--output-format=json+",
+    "--output=/dev/shm/aws-tests/B02-on-a74aa092-0904-4b70-a624-b3cbd2435ed2/B02-on-normal-qdmbe19t/004-r2-4k-16-1/warmup.json",
+    "--lat_percentiles=1",
+    "--clat_percentiles=1",
+    "--percentile_list=50:90:95:99:99.9:99.99"
+  ],
+  "before": {
+    "utc": "2026-09-10T15:45:57Z",
+    "monotonic_ns": 1259607116509
+  },
+  "after": {
+    "utc": "2026-09-10T15:46:12Z",
+    "monotonic_ns": 1275038887410
+  },
+  "returncode": 0
+}

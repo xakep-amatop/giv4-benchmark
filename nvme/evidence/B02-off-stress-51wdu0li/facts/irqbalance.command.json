@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "pgrep",
+    "-a",
+    "irqbalance"
+  ],
+  "before": {
+    "utc": "2026-09-10T17:42:40Z",
+    "monotonic_ns": 2075496404300
+  },
+  "after": {
+    "utc": "2026-09-10T17:42:40Z",
+    "monotonic_ns": 2075503957892
+  },
+  "returncode": 1
+}

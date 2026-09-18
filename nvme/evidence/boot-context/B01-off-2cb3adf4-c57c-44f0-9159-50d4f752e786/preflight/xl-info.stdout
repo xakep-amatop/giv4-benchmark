@@ -1,0 +1,35 @@
+host                   : ip-172-31-17-191
+release                : 7.0.0-rc1+
+version                : #5 SMP PREEMPT Thu Mar  5 02:23:30 EET 2026
+machine                : aarch64
+nr_cpus                : 16
+max_cpu_id             : 15
+nr_nodes               : 1
+cores_per_socket       : 16
+threads_per_core       : 1
+cpu_mhz                : 1050.000
+hw_caps                : 00000000:00000000:00000000:00000000:00000000:00000000:00000000:00000000
+virt_caps              : hvm hap vpmu gnttab-v1
+arm_sve_vector_length  : 0
+total_memory           : 131058
+free_memory            : 63723
+sharing_freed_memory   : 0
+sharing_used_memory    : 0
+outstanding_claims     : 0
+free_cpus              : 0
+xen_major              : 4
+xen_minor              : 23
+xen_extra              : -unstable
+xen_version            : 4.23-unstable
+xen_caps               : xen-3.0-aarch64 xen-3.0-armv7l 
+xen_scheduler          : credit2
+xen_pagesize           : 4096
+platform_params        : virt_start=0x0
+xen_changeset          : Fri Aug 21 16:25:58 2026 +0200 git:aec76182a6
+xen_commandline        :  acpi=force iommu=no dom0_mem=64G sched=credit2 maxcpus=16 dom0_max_vcpus=2 loglvl=warning guest_loglvl=none/warning sched_ratelimit_us=1000 gicv4_direct_lpi=0
+cc_compiler            : aarch64-linux-gnu-gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+cc_compile_by          : mykola_kvach
+cc_compile_domain      : 
+cc_compile_date        : Thu Sep 10 09:50:30 EEST 2026
+build_id               : 6be58ef2e08c790ee539cdd950df3a0831b04065
+xend_config_format     : 4

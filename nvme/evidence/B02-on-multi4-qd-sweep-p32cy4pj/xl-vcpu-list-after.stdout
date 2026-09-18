@@ -1,0 +1,3 @@
+Name                                ID  VCPU   CPU State   Time(s) Affinity (Hard / Soft)
+Domain-0                             0     0    0   r--      11.9  0 / all
+Domain-0                             0     1    1   -b-     624.8  1 / all

@@ -1,0 +1,36 @@
+{
+  "data_irqs": {
+    "39": {
+      "label": "ITS-PCI-MSIX-0001:1d:00.0 1 Edge nvme4q1",
+      "by_cpu": {
+        "0": 0,
+        "1": 0
+      },
+      "affinity_before": {
+        "smp_affinity_list": "0",
+        "effective_affinity_list": "0"
+      },
+      "affinity_after": {
+        "smp_affinity_list": "0",
+        "effective_affinity_list": "0"
+      }
+    },
+    "40": {
+      "label": "ITS-PCI-MSIX-0001:1d:00.0 2 Edge nvme4q2",
+      "by_cpu": {
+        "0": 0,
+        "1": 1459474
+      },
+      "affinity_before": {
+        "smp_affinity_list": "1",
+        "effective_affinity_list": "1"
+      },
+      "affinity_after": {
+        "smp_affinity_list": "1",
+        "effective_affinity_list": "1"
+      }
+    }
+  },
+  "total_irqs": 1459474,
+  "errors": []
+}

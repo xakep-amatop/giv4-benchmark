@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "selected_nvme_runs": 12,
+  "nvme_measured_trials": 96,
+  "nvme_complete_run_files": 4896,
+  "nvme_shared_boot_files": 286,
+  "xen_network_trials": 72,
+  "native_reference_trials": 18,
+  "network_original_files": 5684,
+  "supporting_fvp_controls": 3,
+  "supporting_fvp_files": 288,
+  "provenance_files_checked": 5514,
+  "docx_tables_checked": 30,
+  "embedded_figures": 7,
+  "contents_entries": 14,
+  "pdf_pages": 15,
+  "scope": "full collected files for selected runs; unselected smoke and older network runs excluded"
+}

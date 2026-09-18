@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "findmnt",
+    "-J"
+  ],
+  "before": {
+    "utc": "2026-09-12T10:08:46Z",
+    "monotonic_ns": 274055559969
+  },
+  "after": {
+    "utc": "2026-09-12T10:08:46Z",
+    "monotonic_ns": 274059124111
+  },
+  "returncode": 0
+}

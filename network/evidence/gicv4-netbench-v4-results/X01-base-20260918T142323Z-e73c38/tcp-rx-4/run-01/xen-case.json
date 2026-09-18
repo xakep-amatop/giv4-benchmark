@@ -1,0 +1,8 @@
+{
+  "profile": "tcp-rx-4",
+  "streams": 4,
+  "aggregate_rate": "unpaced",
+  "per_flow_rate": null,
+  "case_repeat": 1,
+  "run_number": 1
+}

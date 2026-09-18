@@ -1,0 +1,41 @@
+$ /media/mykola_kvach/data/gicv4/arm_fvp_vlpi/run.sh run
+Image Name:   Xen FVP boot script
+Created:      Fri Jun 19 20:30:55 2026
+Image Type:   AArch64 Linux Script (uncompressed)
+Data Size:    73 Bytes = 0.07 KiB = 0.00 MiB
+Load Address: 00000000
+Entry Point:  00000000
+Contents:
+   Image 0: 65 Bytes = 0.06 KiB = 0.00 MiB
+
+Info: FVP_Base_RevC_2xAEMvA: terminal_0: Listening for serial connection on port 5000
+
+Info: FVP_Base_RevC_2xAEMvA: terminal_1: Listening for serial connection on port 5001
+
+Info: FVP_Base_RevC_2xAEMvA: terminal_2: Listening for serial connection on port 5002
+
+Info: FVP_Base_RevC_2xAEMvA: terminal_3: Listening for serial connection on port 5003
+
+Info: FVP_Base_RevC_2xAEMvA: FVP_Base_RevC_2xAEMvA.bp.flashloader0: FlashLoader: Loaded 783 kB from file '/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/tf-a/fvp/debug/fip.bin'
+
+Info: FVP_Base_RevC_2xAEMvA: FVP_Base_RevC_2xAEMvA.bp.secureflashloader: FlashLoader: Loaded 37 kB from file '/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/tf-a/fvp/debug/bl1.bin'
+
+Info: FVP_Base_RevC_2xAEMvA: bp.sp810_sysctrl: Read Register Oxfe0 = 10
+
+Info: FVP_Base_RevC_2xAEMvA: bp.sp810_sysctrl: Read Register Oxfe4 = 18
+
+Info: FVP_Base_RevC_2xAEMvA: bp.sp810_sysctrl: Read Register Oxfe8 = 4
+
+Info: FVP_Base_RevC_2xAEMvA: bp.sp810_sysctrl: Read Register Oxfec = 0
+
+Info: FVP_Base_RevC_2xAEMvA: bp.sp810_sysctrl: Read Register Oxff0 = d
+
+Info: FVP_Base_RevC_2xAEMvA: bp.sp810_sysctrl: Read Register Oxff4 = f0
+
+Info: FVP_Base_RevC_2xAEMvA: bp.sp810_sysctrl: Read Register Oxff8 = 5
+
+Info: FVP_Base_RevC_2xAEMvA: bp.sp810_sysctrl: Read Register Oxffc = b1
+
+Info: /OSCI/SystemC: Simulation stopped by user.
+
+# exit 0

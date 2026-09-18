@@ -1,0 +1,213 @@
+{
+  "args": {
+    "mode": "on",
+    "label": "X01-on",
+    "config": "/home/admin/gicv4-xen-udp48/netbench.conf",
+    "contract": "/home/admin/gicv4-xen-udp48/xen-udp48-contract.json",
+    "record": false,
+    "totals": [
+      "800M",
+      "896M",
+      "1000M"
+    ],
+    "duration": 30,
+    "repeats": 3,
+    "cooldown": 5,
+    "udp_only": false,
+    "check_only": false
+  },
+  "trials": [
+    {
+      "profile": "udp64-rx-4",
+      "streams": 4,
+      "aggregate_rate": "800M",
+      "per_flow_rate": "200M",
+      "case_repeat": 1,
+      "run_number": 1
+    },
+    {
+      "profile": "udp64-rx-8",
+      "streams": 8,
+      "aggregate_rate": "800M",
+      "per_flow_rate": "100M",
+      "case_repeat": 1,
+      "run_number": 1
+    },
+    {
+      "profile": "udp64-rx-8",
+      "streams": 8,
+      "aggregate_rate": "800M",
+      "per_flow_rate": "100M",
+      "case_repeat": 2,
+      "run_number": 2
+    },
+    {
+      "profile": "udp64-rx-4",
+      "streams": 4,
+      "aggregate_rate": "800M",
+      "per_flow_rate": "200M",
+      "case_repeat": 2,
+      "run_number": 2
+    },
+    {
+      "profile": "udp64-rx-4",
+      "streams": 4,
+      "aggregate_rate": "800M",
+      "per_flow_rate": "200M",
+      "case_repeat": 3,
+      "run_number": 3
+    },
+    {
+      "profile": "udp64-rx-8",
+      "streams": 8,
+      "aggregate_rate": "800M",
+      "per_flow_rate": "100M",
+      "case_repeat": 3,
+      "run_number": 3
+    },
+    {
+      "profile": "udp64-rx-4",
+      "streams": 4,
+      "aggregate_rate": "896M",
+      "per_flow_rate": "224M",
+      "case_repeat": 1,
+      "run_number": 4
+    },
+    {
+      "profile": "udp64-rx-8",
+      "streams": 8,
+      "aggregate_rate": "896M",
+      "per_flow_rate": "112M",
+      "case_repeat": 1,
+      "run_number": 4
+    },
+    {
+      "profile": "udp64-rx-8",
+      "streams": 8,
+      "aggregate_rate": "896M",
+      "per_flow_rate": "112M",
+      "case_repeat": 2,
+      "run_number": 5
+    },
+    {
+      "profile": "udp64-rx-4",
+      "streams": 4,
+      "aggregate_rate": "896M",
+      "per_flow_rate": "224M",
+      "case_repeat": 2,
+      "run_number": 5
+    },
+    {
+      "profile": "udp64-rx-4",
+      "streams": 4,
+      "aggregate_rate": "896M",
+      "per_flow_rate": "224M",
+      "case_repeat": 3,
+      "run_number": 6
+    },
+    {
+      "profile": "udp64-rx-8",
+      "streams": 8,
+      "aggregate_rate": "896M",
+      "per_flow_rate": "112M",
+      "case_repeat": 3,
+      "run_number": 6
+    },
+    {
+      "profile": "udp64-rx-4",
+      "streams": 4,
+      "aggregate_rate": "1000M",
+      "per_flow_rate": "250M",
+      "case_repeat": 1,
+      "run_number": 7
+    },
+    {
+      "profile": "udp64-rx-8",
+      "streams": 8,
+      "aggregate_rate": "1000M",
+      "per_flow_rate": "125M",
+      "case_repeat": 1,
+      "run_number": 7
+    },
+    {
+      "profile": "udp64-rx-8",
+      "streams": 8,
+      "aggregate_rate": "1000M",
+      "per_flow_rate": "125M",
+      "case_repeat": 2,
+      "run_number": 8
+    },
+    {
+      "profile": "udp64-rx-4",
+      "streams": 4,
+      "aggregate_rate": "1000M",
+      "per_flow_rate": "250M",
+      "case_repeat": 2,
+      "run_number": 8
+    },
+    {
+      "profile": "udp64-rx-4",
+      "streams": 4,
+      "aggregate_rate": "1000M",
+      "per_flow_rate": "250M",
+      "case_repeat": 3,
+      "run_number": 9
+    },
+    {
+      "profile": "udp64-rx-8",
+      "streams": 8,
+      "aggregate_rate": "1000M",
+      "per_flow_rate": "125M",
+      "case_repeat": 3,
+      "run_number": 9
+    },
+    {
+      "profile": "tcp-rx-1",
+      "streams": 1,
+      "aggregate_rate": "unpaced",
+      "per_flow_rate": null,
+      "case_repeat": 1,
+      "run_number": 1
+    },
+    {
+      "profile": "tcp-rx-1",
+      "streams": 1,
+      "aggregate_rate": "unpaced",
+      "per_flow_rate": null,
+      "case_repeat": 2,
+      "run_number": 2
+    },
+    {
+      "profile": "tcp-rx-1",
+      "streams": 1,
+      "aggregate_rate": "unpaced",
+      "per_flow_rate": null,
+      "case_repeat": 3,
+      "run_number": 3
+    },
+    {
+      "profile": "tcp-rx-4",
+      "streams": 4,
+      "aggregate_rate": "unpaced",
+      "per_flow_rate": null,
+      "case_repeat": 1,
+      "run_number": 1
+    },
+    {
+      "profile": "tcp-rx-4",
+      "streams": 4,
+      "aggregate_rate": "unpaced",
+      "per_flow_rate": null,
+      "case_repeat": 2,
+      "run_number": 2
+    },
+    {
+      "profile": "tcp-rx-4",
+      "streams": 4,
+      "aggregate_rate": "unpaced",
+      "per_flow_rate": null,
+      "case_repeat": 3,
+      "run_number": 3
+    }
+  ]
+}

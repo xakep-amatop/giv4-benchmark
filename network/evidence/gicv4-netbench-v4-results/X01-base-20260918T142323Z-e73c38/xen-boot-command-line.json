@@ -1,0 +1,4 @@
+{
+  "command_line": "acpi=force iommu=no dom0_mem=64G sched=credit2 maxcpus=16 dom0_max_vcpus=16 vwfi=trap sched_ratelimit_us=1000 gic_bench_counters=0",
+  "mode": "unknown"
+}

@@ -1,0 +1,40 @@
+{
+  "variant": "base",
+  "source_commit": "856904bb004eec8fb06fecf3ade59e75ed4c2e48",
+  "source_overlay_sha256": "c28efc7838c79d3248c76758f54cc13c003a848b82fb5dc3980090a673e03460",
+  "source_manifest_sha256": "dabe3fdf3b053a2ece9581e4bd9d56c044d044625bb485c874d98d9b4e066dc3",
+  "build_id": "a23d807fbb76d697f1c678bb3ba9f676358e350b",
+  "optimization": "-O2",
+  "debug": false,
+  "debug_locks": true,
+  "perf_counters": true,
+  "perf_arrays": true,
+  "extra_counter_boot_option": "gic_bench_counters",
+  "extra_counters_default": false,
+  "compiler": "aarch64-linux-gnu-gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+  "cross_compile": "aarch64-linux-gnu-",
+  "jobs": 4,
+  "build_cpu_affinity": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "source_date_epoch": "1789516800",
+  "sha256": {
+    "compiler.txt": "c6ebeda8885c56fe638c85a8b1a6858939f2656c2d938266d3ed27c54a8d8c9b",
+    "gic-v3.compile-command.txt": "e3a4d76877b6e96a2fdd176811b030be264677396af96143ff8190f60874d75a",
+    "xen": "2047512964bf78518f3ea82f184aff676a317f8962810a6a83a64324a219bdc3",
+    "xen-syms": "34e744a2ae210bbc0745455e1943b0c92082f12f298d8cd869f16d9a7d30a698",
+    "xen.config": "af0681e3ef82205a55c55036396d80b6094ee3e6743c4caea7d9a72a820d62f9",
+    "xen.efi": "2047512964bf78518f3ea82f184aff676a317f8962810a6a83a64324a219bdc3"
+  }
+}

@@ -1,0 +1,30 @@
+counter,delta
+#GUEST-IRQS,3742
+#PPIs,45198
+#SPIs,3750
+#interrupts,48948
+Hypervisor timer interrupts,29936
+Virtual timer interrupts,15262
+csched2: burn_credits_t2c,25558
+csched2: credit_reset,4808
+csched2: runtime_max_timer,3794
+csched2: runtime_min_timer,15242
+hypercalls,17
+sched: context switches,25204
+sched: runs through scheduler,25422
+sched: specific scheduler,25422
+sched: tickled_busy_cpu,124
+sched: tickled_no_cpu,25078
+sched: timer,21312
+sched: unit_check,50844
+sched: unit_wake_runnable,3946
+sched: unit_wake_running,2
+sched: vcpu_yield,38
+trap: 64-bit hvc,34
+trap: guest data abort,2
+trap: sysreg access,4486
+trap: wfe,38
+trap: wfi,3950
+vgic: SGI send to list,4486
+vgic: sysreg write,4486
+vtimer: virt expired, injected,8852

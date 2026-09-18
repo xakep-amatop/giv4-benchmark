@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "dmesg"
+  ],
+  "before": {
+    "utc": "2026-09-12T09:45:53Z",
+    "monotonic_ns": 2996161764329
+  },
+  "after": {
+    "utc": "2026-09-12T09:45:53Z",
+    "monotonic_ns": 2996169284440
+  },
+  "returncode": 0
+}

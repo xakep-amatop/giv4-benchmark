@@ -1,0 +1,192 @@
+[
+  {
+    "group": "nvme",
+    "run": "B01-off-multi4-qd-sweep-2_r2l_h_",
+    "mode": "off",
+    "scenario": "multi4",
+    "measured_trials": 12,
+    "boot_id": "2cb3adf4-c57c-44f0-9159-50d4f752e786",
+    "path": "nvme/evidence/B01-off-multi4-qd-sweep-2_r2l_h_",
+    "role": "NVMe results, including short contention discussion"
+  },
+  {
+    "group": "nvme",
+    "run": "B01-off-normal-d5018k02",
+    "mode": "off",
+    "scenario": "initial_normal",
+    "measured_trials": 9,
+    "boot_id": "9e64b683-5289-46b8-b259-9291f8262138",
+    "path": "nvme/evidence/B01-off-normal-d5018k02",
+    "role": "NVMe results, including short contention discussion"
+  },
+  {
+    "group": "nvme",
+    "run": "B01-off-stress-farq5ohc",
+    "mode": "off",
+    "scenario": "initial_stress",
+    "measured_trials": 3,
+    "boot_id": "9e64b683-5289-46b8-b259-9291f8262138",
+    "path": "nvme/evidence/B01-off-stress-farq5ohc",
+    "role": "NVMe results, including short contention discussion"
+  },
+  {
+    "group": "nvme",
+    "run": "B01-on-normal-8w8xp2g9",
+    "mode": "on",
+    "scenario": "initial_normal",
+    "measured_trials": 9,
+    "boot_id": "3d949bda-70ae-4f0a-b698-acdfef74d6ab",
+    "path": "nvme/evidence/B01-on-normal-8w8xp2g9",
+    "role": "NVMe results, including short contention discussion"
+  },
+  {
+    "group": "nvme",
+    "run": "B01-on-stress-nbs_39o5",
+    "mode": "on",
+    "scenario": "initial_stress",
+    "measured_trials": 3,
+    "boot_id": "3d949bda-70ae-4f0a-b698-acdfef74d6ab",
+    "path": "nvme/evidence/B01-on-stress-nbs_39o5",
+    "role": "NVMe results, including short contention discussion"
+  },
+  {
+    "group": "nvme",
+    "run": "B02-off-normal-6zjil63u",
+    "mode": "off",
+    "scenario": "initial_normal",
+    "measured_trials": 9,
+    "boot_id": "d4ae8c24-59de-47ce-9ae0-db01d83b15fd",
+    "path": "nvme/evidence/B02-off-normal-6zjil63u",
+    "role": "NVMe results, including short contention discussion"
+  },
+  {
+    "group": "nvme",
+    "run": "B02-off-stress-51wdu0li",
+    "mode": "off",
+    "scenario": "initial_stress",
+    "measured_trials": 3,
+    "boot_id": "d4ae8c24-59de-47ce-9ae0-db01d83b15fd",
+    "path": "nvme/evidence/B02-off-stress-51wdu0li",
+    "role": "NVMe results, including short contention discussion"
+  },
+  {
+    "group": "nvme",
+    "run": "B02-on-multi4-qd-sweep-p32cy4pj",
+    "mode": "on",
+    "scenario": "multi4",
+    "measured_trials": 12,
+    "boot_id": "4e579f42-922a-4cb5-aa27-70867e2c38bf",
+    "path": "nvme/evidence/B02-on-multi4-qd-sweep-p32cy4pj",
+    "role": "NVMe results, including short contention discussion"
+  },
+  {
+    "group": "nvme",
+    "run": "B02-on-normal-qdmbe19t",
+    "mode": "on",
+    "scenario": "initial_normal",
+    "measured_trials": 9,
+    "boot_id": "a74aa092-0904-4b70-a624-b3cbd2435ed2",
+    "path": "nvme/evidence/B02-on-normal-qdmbe19t",
+    "role": "NVMe results, including short contention discussion"
+  },
+  {
+    "group": "nvme",
+    "run": "B02-on-stress-hfujla2b",
+    "mode": "on",
+    "scenario": "initial_stress",
+    "measured_trials": 3,
+    "boot_id": "a74aa092-0904-4b70-a624-b3cbd2435ed2",
+    "path": "nvme/evidence/B02-on-stress-hfujla2b",
+    "role": "NVMe results, including short contention discussion"
+  },
+  {
+    "group": "nvme",
+    "run": "B03-off-qd-sweep-05pntall",
+    "mode": "off",
+    "scenario": "single_qd",
+    "measured_trials": 12,
+    "boot_id": "1c004aaa-34b4-457d-a459-14726d41954a",
+    "path": "nvme/evidence/B03-off-qd-sweep-05pntall",
+    "role": "NVMe results, including short contention discussion"
+  },
+  {
+    "group": "nvme",
+    "run": "B03-on-qd-sweep-iqmu88ip",
+    "mode": "on",
+    "scenario": "single_qd",
+    "measured_trials": 12,
+    "boot_id": "0991cc1e-be17-46a7-95b9-994e5508d7c0",
+    "path": "nvme/evidence/B03-on-qd-sweep-iqmu88ip",
+    "role": "NVMe results, including short contention discussion"
+  },
+  {
+    "group": "network",
+    "run": "N01-native-udp48-20260918T133800Z-095819",
+    "mode": "native",
+    "scenario": "UDP reference",
+    "measured_trials": 18,
+    "boot_id": "95c023d6-616f-4d01-a629-490c01c1fb6c",
+    "path": "network/evidence/gicv4-netbench-v4-results/N01-native-udp48-20260918T133800Z-095819",
+    "role": "native context"
+  },
+  {
+    "group": "network",
+    "run": "X01-base-20260918T142323Z-e73c38",
+    "mode": "base",
+    "scenario": "UDP4/UDP8 and TCP1/TCP4",
+    "measured_trials": 24,
+    "boot_id": "7a2c0c7e-3187-4ad3-b49a-8e87503709d8",
+    "path": "network/evidence/gicv4-netbench-v4-results/X01-base-20260918T142323Z-e73c38",
+    "role": "matched network comparison; TCP qualified separately"
+  },
+  {
+    "group": "network",
+    "run": "X01-off-20260918T144938Z-03e47b",
+    "mode": "off",
+    "scenario": "UDP4/UDP8 and TCP1/TCP4",
+    "measured_trials": 24,
+    "boot_id": "84c75dfd-39c3-43a8-a51b-0bdb7a0da469",
+    "path": "network/evidence/gicv4-netbench-v4-results/X01-off-20260918T144938Z-03e47b",
+    "role": "matched network comparison; TCP qualified separately"
+  },
+  {
+    "group": "network",
+    "run": "X01-on-20260918T151252Z-2690bc",
+    "mode": "on",
+    "scenario": "UDP4/UDP8 and TCP1/TCP4",
+    "measured_trials": 24,
+    "boot_id": "1954cbf2-c31b-49e8-b115-f0ea30068271",
+    "path": "network/evidence/gicv4-netbench-v4-results/X01-on-20260918T151252Z-2690bc",
+    "role": "matched network comparison; TCP qualified separately"
+  },
+  {
+    "group": "fvp",
+    "run": "20260619T173013Z_M-C2-DEF-WQ1",
+    "mode": "mainline/GICv3",
+    "scenario": "results-master-stable-fast",
+    "measured_trials": 1,
+    "boot_id": "",
+    "path": "supporting-diagnostics/fvp/results-master-stable-fast/20260619T173013Z_M-C2-DEF-WQ1",
+    "role": "scheduler/topology control; not pooled with AWS"
+  },
+  {
+    "group": "fvp",
+    "run": "20260619T204351Z_M-C2-DEF-WQ1",
+    "mode": "mainline/GICv3",
+    "scenario": "results-xen-retest-noirqpin",
+    "measured_trials": 1,
+    "boot_id": "",
+    "path": "supporting-diagnostics/fvp/results-xen-retest-noirqpin/20260619T204351Z_M-C2-DEF-WQ1",
+    "role": "scheduler/topology control; not pooled with AWS"
+  },
+  {
+    "group": "fvp",
+    "run": "20260619T203855Z_M-C2-DEF-WQ1",
+    "mode": "mainline/GICv3",
+    "scenario": "results-xen-retest-irq-affinity",
+    "measured_trials": 1,
+    "boot_id": "",
+    "path": "supporting-diagnostics/fvp/results-xen-retest-irq-affinity/20260619T203855Z_M-C2-DEF-WQ1",
+    "role": "scheduler/topology control; not pooled with AWS"
+  }
+]

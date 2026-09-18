@@ -1,0 +1,27 @@
+(XEN) Checking for initrd in /chosen
+(XEN) RAM: 0000000000500000 - 0000000015e0ffff
+(XEN) RAM: 0000000015e20000 - 0000000015e26fff
+(XEN) RAM: 0000000015e2c000 - 000000001b42ffff
+(XEN) RAM: 000000001b810000 - 000000001bbdffff
+(XEN) RAM: 000000001bff0000 - 000000007fffffff
+(XEN) RAM: 0000000100000000 - 0000001fffffffff
+(XEN) RAM: 0000008100000000 - 000000817fffffff
+(XEN) 
+(XEN) MODULE[0]: 0000000015521000 - 00000000156affff Xen         
+(XEN) MODULE[1]: 0000000015e22000 - 0000000015e24fff Device Tree 
+(XEN) MODULE[2]: 0000000013756000 - 00000000155209ff Kernel      
+(XEN) 
+(XEN) CMDLINE[0000000013756000]:chosen root=PARTUUID=6860156a-17bb-492c-bd24-6420a30cd2cd rw rootfstype=ext4 rootwait console=hvc0 loglevel=3 ignore_loglevel clk_ignore_unused no_console_suspend initcall_blacklist=armv8_pmu_driver_init,serial8250_pci_init 8250_core.nr_uarts=0 8250.nr_uarts=0 iommu.passthrough=1
+(XEN) 
+(XEN) Command line:  acpi=force iommu=no dom0_mem=64G sched=credit2 maxcpus=16 dom0_max_vcpus=2 loglvl=warning guest_loglvl=none/warning sched_ratelimit_us=1000 gicv4_direct_lpi=0
+Xen 4.23-unstable
+(XEN) d0v0: vGICD: unhandled word write 0x000000ffffffff to ICACTIVER0E
+(XEN) d0v0: vGICD: unhandled word write 0x000000ffffffff to ICACTIVER4E
+(XEN) d0v0: vGICD: unhandled word write 0x000000ffffffff to ICACTIVER8E
+(XEN) d0v0: vGICD: unhandled word write 0x000000ffffffff to ICACTIVER12E
+(XEN) d0v0: vGICD: unhandled word write 0x000000ffffffff to ICACTIVER4
+(XEN) d0v0: vGICD: unhandled word write 0x000000ffffffff to ICACTIVER8
+(XEN) d0v0: vGICD: unhandled word write 0x000000ffffffff to ICACTIVER12
+(XEN) d0v0: vGICD: unhandled word write 0x000000ffffffff to ICACTIVER16
+(XEN) d0v0: vGICD: unhandled word write 0x000000ffffffff to ICACTIVER20
+(XEN) d0v0: vGICD: unhandled word write 0x000000ffffffff to ICACTIVER24

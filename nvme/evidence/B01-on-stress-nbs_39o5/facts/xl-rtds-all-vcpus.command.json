@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "xl",
+    "sched-rtds",
+    "-v",
+    "all"
+  ],
+  "before": {
+    "utc": "2026-09-10T15:10:35Z",
+    "monotonic_ns": 5692526103943
+  },
+  "after": {
+    "utc": "2026-09-10T15:10:35Z",
+    "monotonic_ns": 5692529552648
+  },
+  "returncode": 0
+}

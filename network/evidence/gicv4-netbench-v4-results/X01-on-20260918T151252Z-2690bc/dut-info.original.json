@@ -1,0 +1,1081 @@
+{
+  "version": "4.1.0",
+  "interface": "enP1s33",
+  "utc": 1789744372.7223034,
+  "available_cpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "boot_id": "1954cbf2-c31b-49e8-b115-f0ea30068271",
+  "commands": {
+    "iperf-version": {
+      "argv": [
+        "iperf3",
+        "--version"
+      ],
+      "rc": 0,
+      "stdout": "iperf 3.18 (cJSON 1.7.15)\nLinux ip-172-31-17-191 6.12.107+deb13-cloud-arm64 #1 SMP Debian 6.12.107-1 (2026-08-29) aarch64\nOptional features available: CPU affinity setting, IPv6 flow label, SCTP, TCP congestion algorithm setting, sendfile / zerocopy, socket pacing, authentication, bind to device, support IPv4 don't fragment, POSIX threads\n",
+      "stderr": "",
+      "begin": 91.970100721,
+      "end": 91.971599011,
+      "timed_out": false
+    },
+    "iperf-help": {
+      "argv": [
+        "iperf3",
+        "--help"
+      ],
+      "rc": 0,
+      "stdout": "Usage: iperf3 [-s|-c host] [options]\n       iperf3 [-h|--help] [-v|--version]\n\nServer or Client:\n  -p, --port      #         server port to listen on/connect to\n  -f, --format   [kmgtKMGT] format to report: Kbits, Mbits, Gbits, Tbits\n  -i, --interval  #         seconds between periodic throughput reports\n  -I, --pidfile file        write PID file\n  -F, --file name           xmit/recv the specified file\n  -A, --affinity n[,m]      set CPU affinity core number to n (the core the process will use)\n                             (optional Client only m - the Server's core number for this test)\n  -B, --bind <host>[%<dev>] bind to the interface associated with the address <host>\n                            (optional <dev> equivalent to `--bind-dev <dev>`)\n  --bind-dev <dev>          bind to the network interface with SO_BINDTODEVICE\n  -V, --verbose             more detailed output\n  -J, --json                output in JSON format\n  --json-stream             output in line-delimited JSON format\n  --logfile f               send output to a log file\n  --forceflush              force flushing output at every interval\n  --timestamps<=format>     emit a timestamp at the start of each output line\n                            (optional \"=\" and format string as per strftime(3))\n  --rcv-timeout #           idle timeout for receiving data (default 120000 ms)\n  --snd-timeout #           timeout for unacknowledged TCP data\n                            (in ms, default is system settings)\n  -d, --debug[=#]           emit debugging output\n                            (optional optional \"=\" and debug level: 1-4. Default is 4 - all messages)\n  -v, --version             show version information and quit\n  -h, --help                show this message and quit\nServer specific:\n  -s, --server              run in server mode\n  -D, --daemon              run the server as a daemon\n  -1, --one-off             handle one client connection then exit\n  --server-bitrate-limit #[KMG][/#]   server's total bit rate limit (default 0 = no limit)\n                            (optional slash and number of secs interval for averaging\n                            total data rate.  Default is 5 seconds)\n  --idle-timeout #          restart idle server after # seconds in case it\n                            got stuck (default - no timeout)\n  --rsa-private-key-path    path to the RSA private key used to decrypt\n                            authentication credentials\n  --authorized-users-path   path to the configuration file containing user\n                            credentials\n  --time-skew-threshold     time skew threshold (in seconds) between the server\n                            and client during the authentication process\n  --use-pkcs1-padding       use pkcs1 padding at your own risk\nClient specific:\n  -c, --client <host>[%<dev>] run in client mode, connecting to <host>\n                              (option <dev> equivalent to `--bind-dev <dev>`)\n  --sctp                    use SCTP rather than TCP\n  -X, --xbind <name>        bind SCTP association to links\n  --nstreams      #         number of SCTP streams\n  -u, --udp                 use UDP rather than TCP\n  --connect-timeout #       timeout for control connection setup (ms)\n  -b, --bitrate #[KMG][/#]  target bitrate in bits/sec (0 for unlimited)\n                            (default 1 Mbit/sec for UDP, unlimited for TCP)\n                            (optional slash and packet count for burst mode)\n  --pacing-timer #[KMG]     set the Server timing for pacing, in microseconds (default 1000)\n                            (deprecated - for servers using older versions ackward compatibility)\n  --fq-rate #[KMG]          enable fair-queuing based socket pacing in\n                            bits/sec (Linux only)\n  -t, --time      #         time in seconds to transmit for (default 10 secs)\n  -n, --bytes     #[KMG]    number of bytes to transmit (instead of -t)\n  -k, --blockcount #[KMG]   number of blocks (packets) to transmit (instead of -t or -n)\n  -l, --length    #[KMG]    length of buffer to read or write\n                            (default 128 KB for TCP, dynamic or 1460 for UDP)\n  --cport         <port>    bind to a specific client port (TCP and UDP, default: ephemeral port)\n  -P, --parallel  #         number of parallel client streams to run\n  -R, --reverse             run in reverse mode (server sends, client receives)\n  --bidir                   run in bidirectional mode.\n                            Client and server send and receive data.\n  -w, --window    #[KMG]    set send/receive socket buffer sizes\n                            (indirectly sets TCP window size)\n  -C, --congestion <algo>   set TCP congestion control algorithm (Linux and FreeBSD only)\n  -M, --set-mss   #         set TCP/SCTP maximum segment size (MTU - 40 bytes)\n  -N, --no-delay            set TCP/SCTP no delay, disabling Nagle's Algorithm\n  -4, --version4            only use IPv4\n  -6, --version6            only use IPv6\n  -S, --tos N               set the IP type of service, 0-255.\n                            The usual prefixes for octal and hex can be used,\n                            i.e. 52, 064 and 0x34 all specify the same value.\n  --dscp N or --dscp val    set the IP dscp value, either 0-63 or symbolic.\n                            Numeric values can be specified in decimal,\n                            octal and hex (see --tos above).\n  -L, --flowlabel N         set the IPv6 flow label (only supported on Linux)\n  -Z, --zerocopy            use a 'zero copy' method of sending data\n  -O, --omit N              perform pre-test for N seconds and omit the pre-test statistics\n  -T, --title str           prefix every output line with this string\n  --extra-data str          data string to include in client and server JSON\n  --get-server-output       get results from server\n  --udp-counters-64bit      use 64-bit counters in UDP test packets\n  --repeating-payload       use repeating pattern in payload, instead of\n                            randomized payload (like in iperf2)\n  --dont-fragment           set IPv4 Don't Fragment flag\n  --username                username for authentication\n  --rsa-public-key-path     path to the RSA public key used to encrypt\n                            authentication credentials\n\n[KMG] indicates options that support a K/M/G suffix for kilo-, mega-, or giga-\n\niperf3 homepage at: https://software.es.net/iperf/\nReport bugs to:     https://github.com/esnet/iperf\n",
+      "stderr": "",
+      "begin": 91.971601492,
+      "end": 91.973126267,
+      "timed_out": false
+    },
+    "kernel": {
+      "argv": [
+        "uname",
+        "-a"
+      ],
+      "rc": 0,
+      "stdout": "Linux ip-172-31-17-191 6.12.107+deb13-cloud-arm64 #1 SMP Debian 6.12.107-1 (2026-08-29) aarch64 GNU/Linux\n",
+      "stderr": "",
+      "begin": 91.973128091,
+      "end": 91.974663751,
+      "timed_out": false
+    },
+    "cpus": {
+      "argv": [
+        "lscpu"
+      ],
+      "rc": 0,
+      "stdout": "Architecture:                            aarch64\nCPU op-mode(s):                          32-bit, 64-bit\nByte Order:                              Little Endian\nCPU(s):                                  16\nOn-line CPU(s) list:                     0-15\nVendor ID:                               ARM\nModel name:                              Neoverse-V1\nModel:                                   1\nThread(s) per core:                      1\nCore(s) per socket:                      16\nSocket(s):                               1\nStepping:                                r1p1\nBogoMIPS:                                2100.00\nFlags:                                   fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 asimdfhm dit uscat ilrcpc flagm dcpodp i8mm bf16 dgh rng\nHypervisor vendor:                       Xen\nVirtualization type:                     none\nL1d cache:                               1 MiB (16 instances)\nL1i cache:                               1 MiB (16 instances)\nL2 cache:                                16 MiB (16 instances)\nL3 cache:                                32 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-15\nVulnerability Gather data sampling:      Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; CSV2, BHB\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected\n",
+      "stderr": "",
+      "begin": 91.974665562,
+      "end": 91.982631463,
+      "timed_out": false
+    },
+    "addr": {
+      "argv": [
+        "ip",
+        "-j",
+        "-4",
+        "addr",
+        "show",
+        "dev",
+        "enP1s33"
+      ],
+      "rc": 0,
+      "stdout": "[{\"ifindex\":2,\"ifname\":\"enP1s33\",\"flags\":[\"BROADCAST\",\"MULTICAST\",\"UP\",\"LOWER_UP\"],\"mtu\":9001,\"qdisc\":\"mq\",\"operstate\":\"UP\",\"group\":\"default\",\"txqlen\":1000,\"altnames\":[\"enP1p36s0\",\"enx06a8969eaa21\"],\"addr_info\":[{\"family\":\"inet\",\"local\":\"172.31.17.191\",\"prefixlen\":20,\"metric\":100,\"broadcast\":\"172.31.31.255\",\"scope\":\"global\",\"dynamic\":true,\"label\":\"enP1s33\",\"valid_life_time\":3511,\"preferred_life_time\":3511}]}]\n",
+      "stderr": "",
+      "begin": 91.982633431,
+      "end": 91.983795661,
+      "timed_out": false
+    },
+    "route": {
+      "argv": [
+        "ip",
+        "-j",
+        "-4",
+        "route"
+      ],
+      "rc": 0,
+      "stdout": "[{\"dst\":\"default\",\"gateway\":\"172.31.16.1\",\"dev\":\"enP1s33\",\"protocol\":\"dhcp\",\"prefsrc\":\"172.31.17.191\",\"metric\":100,\"flags\":[]},{\"dst\":\"172.31.0.2\",\"gateway\":\"172.31.16.1\",\"dev\":\"enP1s33\",\"protocol\":\"dhcp\",\"prefsrc\":\"172.31.17.191\",\"metric\":100,\"flags\":[]},{\"dst\":\"172.31.16.0/20\",\"dev\":\"enP1s33\",\"protocol\":\"kernel\",\"scope\":\"link\",\"prefsrc\":\"172.31.17.191\",\"metric\":100,\"flags\":[]},{\"dst\":\"172.31.16.1\",\"dev\":\"enP1s33\",\"protocol\":\"dhcp\",\"scope\":\"link\",\"prefsrc\":\"172.31.17.191\",\"metric\":100,\"flags\":[]}]\n",
+      "stderr": "",
+      "begin": 91.983797202,
+      "end": 91.984900335,
+      "timed_out": false
+    },
+    "driver": {
+      "argv": [
+        "ethtool",
+        "-i",
+        "enP1s33"
+      ],
+      "rc": 0,
+      "stdout": "driver: ena\nversion: 6.12.107+deb13-cloud-arm64\nfirmware-version: \nexpansion-rom-version: \nbus-info: 0001:24:00.0\nsupports-statistics: yes\nsupports-test: no\nsupports-eeprom-access: no\nsupports-register-dump: no\nsupports-priv-flags: no\n",
+      "stderr": "",
+      "begin": 91.984903251,
+      "end": 91.985601881,
+      "timed_out": false
+    },
+    "channels": {
+      "argv": [
+        "ethtool",
+        "-l",
+        "enP1s33"
+      ],
+      "rc": 0,
+      "stdout": "Channel parameters for enP1s33:\nPre-set maximums:\nRX:\t\tn/a\nTX:\t\tn/a\nOther:\t\tn/a\nCombined:\t16\nCurrent hardware settings:\nRX:\t\tn/a\nTX:\t\tn/a\nOther:\t\tn/a\nCombined:\t16\n",
+      "stderr": "",
+      "begin": 91.985604417,
+      "end": 91.986329189,
+      "timed_out": false
+    },
+    "rings": {
+      "argv": [
+        "ethtool",
+        "-g",
+        "enP1s33"
+      ],
+      "rc": 0,
+      "stdout": "Ring parameters for enP1s33:\nPre-set maximums:\nRX:\t\t\t8192\nRX Mini:\t\tn/a\nRX Jumbo:\t\tn/a\nTX:\t\t\t1024\nTX push buff len:\t224\nCurrent hardware settings:\nRX:\t\t\t1024\nRX Mini:\t\tn/a\nRX Jumbo:\t\tn/a\nTX:\t\t\t1024\nRX Buf Len:\t\tn/a\nCQE Size:\t\tn/a\nTX Push:\t\ton\nRX Push:\t\toff\nTX push buff len:\t96\nTCP data split:\t\tn/a\n",
+      "stderr": "",
+      "begin": 91.986331187,
+      "end": 91.98703322,
+      "timed_out": false
+    },
+    "statistics": {
+      "argv": [
+        "ethtool",
+        "-S",
+        "enP1s33"
+      ],
+      "rc": 0,
+      "stdout": "NIC statistics:\n     tx_timeout: 0\n     suspend: 0\n     resume: 0\n     wd_expired: 0\n     interface_up: 1\n     interface_down: 0\n     admin_q_pause: 0\n     reset_fail: 0\n     bw_in_allowance_exceeded: 0\n     bw_out_allowance_exceeded: 0\n     pps_allowance_exceeded: 0\n     conntrack_allowance_exceeded: 0\n     linklocal_allowance_exceeded: 0\n     conntrack_allowance_available: 4593377\n     ena_srd_mode: 0\n     ena_srd_tx_pkts: 0\n     ena_srd_eligible_tx_pkts: 0\n     ena_srd_rx_pkts: 0\n     ena_srd_resource_utilization: 0\n     queue_0_tx_cnt: 3\n     queue_0_tx_bytes: 228\n     queue_0_tx_queue_stop: 0\n     queue_0_tx_queue_wakeup: 0\n     queue_0_tx_dma_mapping_err: 0\n     queue_0_tx_linearize: 0\n     queue_0_tx_linearize_failed: 0\n     queue_0_tx_napi_comp: 10\n     queue_0_tx_tx_poll: 10\n     queue_0_tx_doorbells: 3\n     queue_0_tx_prepare_ctx_err: 0\n     queue_0_tx_bad_req_id: 0\n     queue_0_tx_llq_buffer_copy: 0\n     queue_0_tx_missed_tx: 0\n     queue_0_tx_unmask_interrupt: 10\n     queue_0_rx_cnt: 6\n     queue_0_rx_bytes: 1312\n     queue_0_rx_rx_copybreak_pkt: 4\n     queue_0_rx_csum_good: 3\n     queue_0_rx_refil_partial: 0\n     queue_0_rx_csum_bad: 0\n     queue_0_rx_page_alloc_fail: 0\n     queue_0_rx_skb_alloc_fail: 0\n     queue_0_rx_dma_mapping_err: 0\n     queue_0_rx_bad_desc_num: 0\n     queue_0_rx_bad_req_id: 0\n     queue_0_rx_empty_rx_ring: 0\n     queue_0_rx_csum_unchecked: 0\n     queue_0_rx_xdp_aborted: 0\n     queue_0_rx_xdp_drop: 0\n     queue_0_rx_xdp_pass: 0\n     queue_0_rx_xdp_tx: 0\n     queue_0_rx_xdp_invalid: 0\n     queue_0_rx_xdp_redirect: 0\n     queue_1_tx_cnt: 0\n     queue_1_tx_bytes: 0\n     queue_1_tx_queue_stop: 0\n     queue_1_tx_queue_wakeup: 0\n     queue_1_tx_dma_mapping_err: 0\n     queue_1_tx_linearize: 0\n     queue_1_tx_linearize_failed: 0\n     queue_1_tx_napi_comp: 1\n     queue_1_tx_tx_poll: 1\n     queue_1_tx_doorbells: 0\n     queue_1_tx_prepare_ctx_err: 0\n     queue_1_tx_bad_req_id: 0\n     queue_1_tx_llq_buffer_copy: 0\n     queue_1_tx_missed_tx: 0\n     queue_1_tx_unmask_interrupt: 1\n     queue_1_rx_cnt: 0\n     queue_1_rx_bytes: 0\n     queue_1_rx_rx_copybreak_pkt: 0\n     queue_1_rx_csum_good: 0\n     queue_1_rx_refil_partial: 0\n     queue_1_rx_csum_bad: 0\n     queue_1_rx_page_alloc_fail: 0\n     queue_1_rx_skb_alloc_fail: 0\n     queue_1_rx_dma_mapping_err: 0\n     queue_1_rx_bad_desc_num: 0\n     queue_1_rx_bad_req_id: 0\n     queue_1_rx_empty_rx_ring: 0\n     queue_1_rx_csum_unchecked: 0\n     queue_1_rx_xdp_aborted: 0\n     queue_1_rx_xdp_drop: 0\n     queue_1_rx_xdp_pass: 0\n     queue_1_rx_xdp_tx: 0\n     queue_1_rx_xdp_invalid: 0\n     queue_1_rx_xdp_redirect: 0\n     queue_2_tx_cnt: 1\n     queue_2_tx_bytes: 90\n     queue_2_tx_queue_stop: 0\n     queue_2_tx_queue_wakeup: 0\n     queue_2_tx_dma_mapping_err: 0\n     queue_2_tx_linearize: 0\n     queue_2_tx_linearize_failed: 0\n     queue_2_tx_napi_comp: 2\n     queue_2_tx_tx_poll: 2\n     queue_2_tx_doorbells: 1\n     queue_2_tx_prepare_ctx_err: 0\n     queue_2_tx_bad_req_id: 0\n     queue_2_tx_llq_buffer_copy: 0\n     queue_2_tx_missed_tx: 0\n     queue_2_tx_unmask_interrupt: 2\n     queue_2_rx_cnt: 0\n     queue_2_rx_bytes: 0\n     queue_2_rx_rx_copybreak_pkt: 0\n     queue_2_rx_csum_good: 0\n     queue_2_rx_refil_partial: 0\n     queue_2_rx_csum_bad: 0\n     queue_2_rx_page_alloc_fail: 0\n     queue_2_rx_skb_alloc_fail: 0\n     queue_2_rx_dma_mapping_err: 0\n     queue_2_rx_bad_desc_num: 0\n     queue_2_rx_bad_req_id: 0\n     queue_2_rx_empty_rx_ring: 0\n     queue_2_rx_csum_unchecked: 0\n     queue_2_rx_xdp_aborted: 0\n     queue_2_rx_xdp_drop: 0\n     queue_2_rx_xdp_pass: 0\n     queue_2_rx_xdp_tx: 0\n     queue_2_rx_xdp_invalid: 0\n     queue_2_rx_xdp_redirect: 0\n     queue_3_tx_cnt: 21\n     queue_3_tx_bytes: 21671\n     queue_3_tx_queue_stop: 0\n     queue_3_tx_queue_wakeup: 0\n     queue_3_tx_dma_mapping_err: 0\n     queue_3_tx_linearize: 0\n     queue_3_tx_linearize_failed: 0\n     queue_3_tx_napi_comp: 21\n     queue_3_tx_tx_poll: 21\n     queue_3_tx_doorbells: 21\n     queue_3_tx_prepare_ctx_err: 0\n     queue_3_tx_bad_req_id: 0\n     queue_3_tx_llq_buffer_copy: 15\n     queue_3_tx_missed_tx: 0\n     queue_3_tx_unmask_interrupt: 21\n     queue_3_rx_cnt: 0\n     queue_3_rx_bytes: 0\n     queue_3_rx_rx_copybreak_pkt: 0\n     queue_3_rx_csum_good: 0\n     queue_3_rx_refil_partial: 0\n     queue_3_rx_csum_bad: 0\n     queue_3_rx_page_alloc_fail: 0\n     queue_3_rx_skb_alloc_fail: 0\n     queue_3_rx_dma_mapping_err: 0\n     queue_3_rx_bad_desc_num: 0\n     queue_3_rx_bad_req_id: 0\n     queue_3_rx_empty_rx_ring: 0\n     queue_3_rx_csum_unchecked: 0\n     queue_3_rx_xdp_aborted: 0\n     queue_3_rx_xdp_drop: 0\n     queue_3_rx_xdp_pass: 0\n     queue_3_rx_xdp_tx: 0\n     queue_3_rx_xdp_invalid: 0\n     queue_3_rx_xdp_redirect: 0\n     queue_4_tx_cnt: 4\n     queue_4_tx_bytes: 808\n     queue_4_tx_queue_stop: 0\n     queue_4_tx_queue_wakeup: 0\n     queue_4_tx_dma_mapping_err: 0\n     queue_4_tx_linearize: 0\n     queue_4_tx_linearize_failed: 0\n     queue_4_tx_napi_comp: 30\n     queue_4_tx_tx_poll: 30\n     queue_4_tx_doorbells: 4\n     queue_4_tx_prepare_ctx_err: 0\n     queue_4_tx_bad_req_id: 0\n     queue_4_tx_llq_buffer_copy: 0\n     queue_4_tx_missed_tx: 0\n     queue_4_tx_unmask_interrupt: 30\n     queue_4_rx_cnt: 28\n     queue_4_rx_bytes: 68425\n     queue_4_rx_rx_copybreak_pkt: 16\n     queue_4_rx_csum_good: 27\n     queue_4_rx_refil_partial: 0\n     queue_4_rx_csum_bad: 0\n     queue_4_rx_page_alloc_fail: 0\n     queue_4_rx_skb_alloc_fail: 0\n     queue_4_rx_dma_mapping_err: 0\n     queue_4_rx_bad_desc_num: 0\n     queue_4_rx_bad_req_id: 0\n     queue_4_rx_empty_rx_ring: 0\n     queue_4_rx_csum_unchecked: 0\n     queue_4_rx_xdp_aborted: 0\n     queue_4_rx_xdp_drop: 0\n     queue_4_rx_xdp_pass: 0\n     queue_4_rx_xdp_tx: 0\n     queue_4_rx_xdp_invalid: 0\n     queue_4_rx_xdp_redirect: 0\n     queue_5_tx_cnt: 0\n     queue_5_tx_bytes: 0\n     queue_5_tx_queue_stop: 0\n     queue_5_tx_queue_wakeup: 0\n     queue_5_tx_dma_mapping_err: 0\n     queue_5_tx_linearize: 0\n     queue_5_tx_linearize_failed: 0\n     queue_5_tx_napi_comp: 1\n     queue_5_tx_tx_poll: 1\n     queue_5_tx_doorbells: 0\n     queue_5_tx_prepare_ctx_err: 0\n     queue_5_tx_bad_req_id: 0\n     queue_5_tx_llq_buffer_copy: 0\n     queue_5_tx_missed_tx: 0\n     queue_5_tx_unmask_interrupt: 1\n     queue_5_rx_cnt: 0\n     queue_5_rx_bytes: 0\n     queue_5_rx_rx_copybreak_pkt: 0\n     queue_5_rx_csum_good: 0\n     queue_5_rx_refil_partial: 0\n     queue_5_rx_csum_bad: 0\n     queue_5_rx_page_alloc_fail: 0\n     queue_5_rx_skb_alloc_fail: 0\n     queue_5_rx_dma_mapping_err: 0\n     queue_5_rx_bad_desc_num: 0\n     queue_5_rx_bad_req_id: 0\n     queue_5_rx_empty_rx_ring: 0\n     queue_5_rx_csum_unchecked: 0\n     queue_5_rx_xdp_aborted: 0\n     queue_5_rx_xdp_drop: 0\n     queue_5_rx_xdp_pass: 0\n     queue_5_rx_xdp_tx: 0\n     queue_5_rx_xdp_invalid: 0\n     queue_5_rx_xdp_redirect: 0\n     queue_6_tx_cnt: 5\n     queue_6_tx_bytes: 510\n     queue_6_tx_queue_stop: 0\n     queue_6_tx_queue_wakeup: 0\n     queue_6_tx_dma_mapping_err: 0\n     queue_6_tx_linearize: 0\n     queue_6_tx_linearize_failed: 0\n     queue_6_tx_napi_comp: 6\n     queue_6_tx_tx_poll: 6\n     queue_6_tx_doorbells: 5\n     queue_6_tx_prepare_ctx_err: 0\n     queue_6_tx_bad_req_id: 0\n     queue_6_tx_llq_buffer_copy: 0\n     queue_6_tx_missed_tx: 0\n     queue_6_tx_unmask_interrupt: 6\n     queue_6_rx_cnt: 0\n     queue_6_rx_bytes: 0\n     queue_6_rx_rx_copybreak_pkt: 0\n     queue_6_rx_csum_good: 0\n     queue_6_rx_refil_partial: 0\n     queue_6_rx_csum_bad: 0\n     queue_6_rx_page_alloc_fail: 0\n     queue_6_rx_skb_alloc_fail: 0\n     queue_6_rx_dma_mapping_err: 0\n     queue_6_rx_bad_desc_num: 0\n     queue_6_rx_bad_req_id: 0\n     queue_6_rx_empty_rx_ring: 0\n     queue_6_rx_csum_unchecked: 0\n     queue_6_rx_xdp_aborted: 0\n     queue_6_rx_xdp_drop: 0\n     queue_6_rx_xdp_pass: 0\n     queue_6_rx_xdp_tx: 0\n     queue_6_rx_xdp_invalid: 0\n     queue_6_rx_xdp_redirect: 0\n     queue_7_tx_cnt: 1040\n     queue_7_tx_bytes: 110737\n     queue_7_tx_queue_stop: 0\n     queue_7_tx_queue_wakeup: 0\n     queue_7_tx_dma_mapping_err: 0\n     queue_7_tx_linearize: 0\n     queue_7_tx_linearize_failed: 0\n     queue_7_tx_napi_comp: 1062\n     queue_7_tx_tx_poll: 1062\n     queue_7_tx_doorbells: 1040\n     queue_7_tx_prepare_ctx_err: 0\n     queue_7_tx_bad_req_id: 0\n     queue_7_tx_llq_buffer_copy: 1033\n     queue_7_tx_missed_tx: 0\n     queue_7_tx_unmask_interrupt: 1062\n     queue_7_rx_cnt: 22\n     queue_7_rx_bytes: 5429\n     queue_7_rx_rx_copybreak_pkt: 18\n     queue_7_rx_csum_good: 21\n     queue_7_rx_refil_partial: 0\n     queue_7_rx_csum_bad: 0\n     queue_7_rx_page_alloc_fail: 0\n     queue_7_rx_skb_alloc_fail: 0\n     queue_7_rx_dma_mapping_err: 0\n     queue_7_rx_bad_desc_num: 0\n     queue_7_rx_bad_req_id: 0\n     queue_7_rx_empty_rx_ring: 0\n     queue_7_rx_csum_unchecked: 0\n     queue_7_rx_xdp_aborted: 0\n     queue_7_rx_xdp_drop: 0\n     queue_7_rx_xdp_pass: 0\n     queue_7_rx_xdp_tx: 0\n     queue_7_rx_xdp_invalid: 0\n     queue_7_rx_xdp_redirect: 0\n     queue_8_tx_cnt: 5\n     queue_8_tx_bytes: 350\n     queue_8_tx_queue_stop: 0\n     queue_8_tx_queue_wakeup: 0\n     queue_8_tx_dma_mapping_err: 0\n     queue_8_tx_linearize: 0\n     queue_8_tx_linearize_failed: 0\n     queue_8_tx_napi_comp: 6\n     queue_8_tx_tx_poll: 6\n     queue_8_tx_doorbells: 5\n     queue_8_tx_prepare_ctx_err: 0\n     queue_8_tx_bad_req_id: 0\n     queue_8_tx_llq_buffer_copy: 0\n     queue_8_tx_missed_tx: 0\n     queue_8_tx_unmask_interrupt: 6\n     queue_8_rx_cnt: 0\n     queue_8_rx_bytes: 0\n     queue_8_rx_rx_copybreak_pkt: 0\n     queue_8_rx_csum_good: 0\n     queue_8_rx_refil_partial: 0\n     queue_8_rx_csum_bad: 0\n     queue_8_rx_page_alloc_fail: 0\n     queue_8_rx_skb_alloc_fail: 0\n     queue_8_rx_dma_mapping_err: 0\n     queue_8_rx_bad_desc_num: 0\n     queue_8_rx_bad_req_id: 0\n     queue_8_rx_empty_rx_ring: 0\n     queue_8_rx_csum_unchecked: 0\n     queue_8_rx_xdp_aborted: 0\n     queue_8_rx_xdp_drop: 0\n     queue_8_rx_xdp_pass: 0\n     queue_8_rx_xdp_tx: 0\n     queue_8_rx_xdp_invalid: 0\n     queue_8_rx_xdp_redirect: 0\n     queue_9_tx_cnt: 1\n     queue_9_tx_bytes: 90\n     queue_9_tx_queue_stop: 0\n     queue_9_tx_queue_wakeup: 0\n     queue_9_tx_dma_mapping_err: 0\n     queue_9_tx_linearize: 0\n     queue_9_tx_linearize_failed: 0\n     queue_9_tx_napi_comp: 2\n     queue_9_tx_tx_poll: 2\n     queue_9_tx_doorbells: 1\n     queue_9_tx_prepare_ctx_err: 0\n     queue_9_tx_bad_req_id: 0\n     queue_9_tx_llq_buffer_copy: 0\n     queue_9_tx_missed_tx: 0\n     queue_9_tx_unmask_interrupt: 2\n     queue_9_rx_cnt: 0\n     queue_9_rx_bytes: 0\n     queue_9_rx_rx_copybreak_pkt: 0\n     queue_9_rx_csum_good: 0\n     queue_9_rx_refil_partial: 0\n     queue_9_rx_csum_bad: 0\n     queue_9_rx_page_alloc_fail: 0\n     queue_9_rx_skb_alloc_fail: 0\n     queue_9_rx_dma_mapping_err: 0\n     queue_9_rx_bad_desc_num: 0\n     queue_9_rx_bad_req_id: 0\n     queue_9_rx_empty_rx_ring: 0\n     queue_9_rx_csum_unchecked: 0\n     queue_9_rx_xdp_aborted: 0\n     queue_9_rx_xdp_drop: 0\n     queue_9_rx_xdp_pass: 0\n     queue_9_rx_xdp_tx: 0\n     queue_9_rx_xdp_invalid: 0\n     queue_9_rx_xdp_redirect: 0\n     queue_10_tx_cnt: 0\n     queue_10_tx_bytes: 0\n     queue_10_tx_queue_stop: 0\n     queue_10_tx_queue_wakeup: 0\n     queue_10_tx_dma_mapping_err: 0\n     queue_10_tx_linearize: 0\n     queue_10_tx_linearize_failed: 0\n     queue_10_tx_napi_comp: 1\n     queue_10_tx_tx_poll: 1\n     queue_10_tx_doorbells: 0\n     queue_10_tx_prepare_ctx_err: 0\n     queue_10_tx_bad_req_id: 0\n     queue_10_tx_llq_buffer_copy: 0\n     queue_10_tx_missed_tx: 0\n     queue_10_tx_unmask_interrupt: 1\n     queue_10_rx_cnt: 0\n     queue_10_rx_bytes: 0\n     queue_10_rx_rx_copybreak_pkt: 0\n     queue_10_rx_csum_good: 0\n     queue_10_rx_refil_partial: 0\n     queue_10_rx_csum_bad: 0\n     queue_10_rx_page_alloc_fail: 0\n     queue_10_rx_skb_alloc_fail: 0\n     queue_10_rx_dma_mapping_err: 0\n     queue_10_rx_bad_desc_num: 0\n     queue_10_rx_bad_req_id: 0\n     queue_10_rx_empty_rx_ring: 0\n     queue_10_rx_csum_unchecked: 0\n     queue_10_rx_xdp_aborted: 0\n     queue_10_rx_xdp_drop: 0\n     queue_10_rx_xdp_pass: 0\n     queue_10_rx_xdp_tx: 0\n     queue_10_rx_xdp_invalid: 0\n     queue_10_rx_xdp_redirect: 0\n     queue_11_tx_cnt: 3\n     queue_11_tx_bytes: 126\n     queue_11_tx_queue_stop: 0\n     queue_11_tx_queue_wakeup: 0\n     queue_11_tx_dma_mapping_err: 0\n     queue_11_tx_linearize: 0\n     queue_11_tx_linearize_failed: 0\n     queue_11_tx_napi_comp: 1052\n     queue_11_tx_tx_poll: 1052\n     queue_11_tx_doorbells: 3\n     queue_11_tx_prepare_ctx_err: 0\n     queue_11_tx_bad_req_id: 0\n     queue_11_tx_llq_buffer_copy: 0\n     queue_11_tx_missed_tx: 0\n     queue_11_tx_unmask_interrupt: 1052\n     queue_11_rx_cnt: 1049\n     queue_11_rx_bytes: 96247\n     queue_11_rx_rx_copybreak_pkt: 1045\n     queue_11_rx_csum_good: 1048\n     queue_11_rx_refil_partial: 0\n     queue_11_rx_csum_bad: 0\n     queue_11_rx_page_alloc_fail: 0\n     queue_11_rx_skb_alloc_fail: 0\n     queue_11_rx_dma_mapping_err: 0\n     queue_11_rx_bad_desc_num: 0\n     queue_11_rx_bad_req_id: 0\n     queue_11_rx_empty_rx_ring: 0\n     queue_11_rx_csum_unchecked: 0\n     queue_11_rx_xdp_aborted: 0\n     queue_11_rx_xdp_drop: 0\n     queue_11_rx_xdp_pass: 0\n     queue_11_rx_xdp_tx: 0\n     queue_11_rx_xdp_invalid: 0\n     queue_11_rx_xdp_redirect: 0\n     queue_12_tx_cnt: 0\n     queue_12_tx_bytes: 0\n     queue_12_tx_queue_stop: 0\n     queue_12_tx_queue_wakeup: 0\n     queue_12_tx_dma_mapping_err: 0\n     queue_12_tx_linearize: 0\n     queue_12_tx_linearize_failed: 0\n     queue_12_tx_napi_comp: 1\n     queue_12_tx_tx_poll: 1\n     queue_12_tx_doorbells: 0\n     queue_12_tx_prepare_ctx_err: 0\n     queue_12_tx_bad_req_id: 0\n     queue_12_tx_llq_buffer_copy: 0\n     queue_12_tx_missed_tx: 0\n     queue_12_tx_unmask_interrupt: 1\n     queue_12_rx_cnt: 0\n     queue_12_rx_bytes: 0\n     queue_12_rx_rx_copybreak_pkt: 0\n     queue_12_rx_csum_good: 0\n     queue_12_rx_refil_partial: 0\n     queue_12_rx_csum_bad: 0\n     queue_12_rx_page_alloc_fail: 0\n     queue_12_rx_skb_alloc_fail: 0\n     queue_12_rx_dma_mapping_err: 0\n     queue_12_rx_bad_desc_num: 0\n     queue_12_rx_bad_req_id: 0\n     queue_12_rx_empty_rx_ring: 0\n     queue_12_rx_csum_unchecked: 0\n     queue_12_rx_xdp_aborted: 0\n     queue_12_rx_xdp_drop: 0\n     queue_12_rx_xdp_pass: 0\n     queue_12_rx_xdp_tx: 0\n     queue_12_rx_xdp_invalid: 0\n     queue_12_rx_xdp_redirect: 0\n     queue_13_tx_cnt: 24\n     queue_13_tx_bytes: 6189\n     queue_13_tx_queue_stop: 0\n     queue_13_tx_queue_wakeup: 0\n     queue_13_tx_dma_mapping_err: 0\n     queue_13_tx_linearize: 0\n     queue_13_tx_linearize_failed: 0\n     queue_13_tx_napi_comp: 25\n     queue_13_tx_tx_poll: 25\n     queue_13_tx_doorbells: 24\n     queue_13_tx_prepare_ctx_err: 0\n     queue_13_tx_bad_req_id: 0\n     queue_13_tx_llq_buffer_copy: 12\n     queue_13_tx_missed_tx: 0\n     queue_13_tx_unmask_interrupt: 25\n     queue_13_rx_cnt: 0\n     queue_13_rx_bytes: 0\n     queue_13_rx_rx_copybreak_pkt: 0\n     queue_13_rx_csum_good: 0\n     queue_13_rx_refil_partial: 0\n     queue_13_rx_csum_bad: 0\n     queue_13_rx_page_alloc_fail: 0\n     queue_13_rx_skb_alloc_fail: 0\n     queue_13_rx_dma_mapping_err: 0\n     queue_13_rx_bad_desc_num: 0\n     queue_13_rx_bad_req_id: 0\n     queue_13_rx_empty_rx_ring: 0\n     queue_13_rx_csum_unchecked: 0\n     queue_13_rx_xdp_aborted: 0\n     queue_13_rx_xdp_drop: 0\n     queue_13_rx_xdp_pass: 0\n     queue_13_rx_xdp_tx: 0\n     queue_13_rx_xdp_invalid: 0\n     queue_13_rx_xdp_redirect: 0\n     queue_14_tx_cnt: 0\n     queue_14_tx_bytes: 0\n     queue_14_tx_queue_stop: 0\n     queue_14_tx_queue_wakeup: 0\n     queue_14_tx_dma_mapping_err: 0\n     queue_14_tx_linearize: 0\n     queue_14_tx_linearize_failed: 0\n     queue_14_tx_napi_comp: 1\n     queue_14_tx_tx_poll: 1\n     queue_14_tx_doorbells: 0\n     queue_14_tx_prepare_ctx_err: 0\n     queue_14_tx_bad_req_id: 0\n     queue_14_tx_llq_buffer_copy: 0\n     queue_14_tx_missed_tx: 0\n     queue_14_tx_unmask_interrupt: 1\n     queue_14_rx_cnt: 0\n     queue_14_rx_bytes: 0\n     queue_14_rx_rx_copybreak_pkt: 0\n     queue_14_rx_csum_good: 0\n     queue_14_rx_refil_partial: 0\n     queue_14_rx_csum_bad: 0\n     queue_14_rx_page_alloc_fail: 0\n     queue_14_rx_skb_alloc_fail: 0\n     queue_14_rx_dma_mapping_err: 0\n     queue_14_rx_bad_desc_num: 0\n     queue_14_rx_bad_req_id: 0\n     queue_14_rx_empty_rx_ring: 0\n     queue_14_rx_csum_unchecked: 0\n     queue_14_rx_xdp_aborted: 0\n     queue_14_rx_xdp_drop: 0\n     queue_14_rx_xdp_pass: 0\n     queue_14_rx_xdp_tx: 0\n     queue_14_rx_xdp_invalid: 0\n     queue_14_rx_xdp_redirect: 0\n     queue_15_tx_cnt: 3\n     queue_15_tx_bytes: 288\n     queue_15_tx_queue_stop: 0\n     queue_15_tx_queue_wakeup: 0\n     queue_15_tx_dma_mapping_err: 0\n     queue_15_tx_linearize: 0\n     queue_15_tx_linearize_failed: 0\n     queue_15_tx_napi_comp: 4\n     queue_15_tx_tx_poll: 4\n     queue_15_tx_doorbells: 3\n     queue_15_tx_prepare_ctx_err: 0\n     queue_15_tx_bad_req_id: 0\n     queue_15_tx_llq_buffer_copy: 0\n     queue_15_tx_missed_tx: 0\n     queue_15_tx_unmask_interrupt: 4\n     queue_15_rx_cnt: 0\n     queue_15_rx_bytes: 0\n     queue_15_rx_rx_copybreak_pkt: 0\n     queue_15_rx_csum_good: 0\n     queue_15_rx_refil_partial: 0\n     queue_15_rx_csum_bad: 0\n     queue_15_rx_page_alloc_fail: 0\n     queue_15_rx_skb_alloc_fail: 0\n     queue_15_rx_dma_mapping_err: 0\n     queue_15_rx_bad_desc_num: 0\n     queue_15_rx_bad_req_id: 0\n     queue_15_rx_empty_rx_ring: 0\n     queue_15_rx_csum_unchecked: 0\n     queue_15_rx_xdp_aborted: 0\n     queue_15_rx_xdp_drop: 0\n     queue_15_rx_xdp_pass: 0\n     queue_15_rx_xdp_tx: 0\n     queue_15_rx_xdp_invalid: 0\n     queue_15_rx_xdp_redirect: 0\n     ena_admin_q_aborted_cmd: 0\n     ena_admin_q_submitted_cmd: 87\n     ena_admin_q_completed_cmd: 87\n     ena_admin_q_out_of_space: 0\n     ena_admin_q_no_completion: 0\n",
+      "stderr": "",
+      "begin": 91.987035034,
+      "end": 91.988186695,
+      "timed_out": false
+    },
+    "coalescing": {
+      "argv": [
+        "ethtool",
+        "-c",
+        "enP1s33"
+      ],
+      "rc": 0,
+      "stdout": "Coalesce parameters for enP1s33:\nAdaptive RX: on  TX: n/a\nstats-block-usecs:\tn/a\nsample-interval:\tn/a\npkt-rate-low:\t\tn/a\npkt-rate-high:\t\tn/a\n\nrx-usecs:\t20\nrx-frames:\tn/a\nrx-usecs-irq:\tn/a\nrx-frames-irq:\tn/a\n\ntx-usecs:\t64\ntx-frames:\tn/a\ntx-usecs-irq:\tn/a\ntx-frames-irq:\tn/a\n\nrx-usecs-low:\tn/a\nrx-frame-low:\tn/a\ntx-usecs-low:\tn/a\ntx-frame-low:\tn/a\n\nrx-usecs-high:\tn/a\nrx-frame-high:\tn/a\ntx-usecs-high:\tn/a\ntx-frame-high:\tn/a\n\nCQE mode RX: n/a  TX: n/a\n\ntx-aggr-max-bytes:\tn/a\ntx-aggr-max-frames:\tn/a\ntx-aggr-time-usecs:\tn/a\n\n",
+      "stderr": "",
+      "begin": 91.988188694,
+      "end": 91.988916892,
+      "timed_out": false
+    },
+    "offloads": {
+      "argv": [
+        "ethtool",
+        "-k",
+        "enP1s33"
+      ],
+      "rc": 0,
+      "stdout": "Features for enP1s33:\nrx-checksumming: on\ntx-checksumming: on\n\ttx-checksum-ipv4: on\n\ttx-checksum-ip-generic: off [fixed]\n\ttx-checksum-ipv6: off [fixed]\n\ttx-checksum-fcoe-crc: off [fixed]\n\ttx-checksum-sctp: off [fixed]\nscatter-gather: on\n\ttx-scatter-gather: on\n\ttx-scatter-gather-fraglist: off [fixed]\ntcp-segmentation-offload: off\n\ttx-tcp-segmentation: off [fixed]\n\ttx-tcp-ecn-segmentation: off [fixed]\n\ttx-tcp-mangleid-segmentation: off [fixed]\n\ttx-tcp6-segmentation: off [fixed]\ngeneric-segmentation-offload: on\ngeneric-receive-offload: on\nlarge-receive-offload: off [fixed]\nrx-vlan-offload: off [fixed]\ntx-vlan-offload: off [fixed]\nntuple-filters: off [fixed]\nreceive-hashing: on\nhighdma: on\nrx-vlan-filter: off [fixed]\nvlan-challenged: off [fixed]\ntx-gso-robust: off [fixed]\ntx-fcoe-segmentation: off [fixed]\ntx-gre-segmentation: off [fixed]\ntx-gre-csum-segmentation: off [fixed]\ntx-ipxip4-segmentation: off [fixed]\ntx-ipxip6-segmentation: off [fixed]\ntx-udp_tnl-segmentation: off [fixed]\ntx-udp_tnl-csum-segmentation: off [fixed]\ntx-gso-partial: off [fixed]\ntx-tunnel-remcsum-segmentation: off [fixed]\ntx-sctp-segmentation: off [fixed]\ntx-esp-segmentation: off [fixed]\ntx-udp-segmentation: off [fixed]\ntx-gso-list: off [fixed]\ntx-nocache-copy: off\nloopback: off [fixed]\nrx-fcs: off [fixed]\nrx-all: off [fixed]\ntx-vlan-stag-hw-insert: off [fixed]\nrx-vlan-stag-hw-parse: off [fixed]\nrx-vlan-stag-filter: off [fixed]\nl2-fwd-offload: off [fixed]\nhw-tc-offload: off [fixed]\nesp-hw-offload: off [fixed]\nesp-tx-csum-hw-offload: off [fixed]\nrx-udp_tunnel-port-offload: off [fixed]\ntls-hw-tx-offload: off [fixed]\ntls-hw-rx-offload: off [fixed]\nrx-gro-hw: off [fixed]\ntls-hw-record: off [fixed]\nrx-gro-list: off\nmacsec-hw-offload: off [fixed]\nrx-udp-gro-forwarding: off\nhsr-tag-ins-offload: off [fixed]\nhsr-tag-rm-offload: off [fixed]\nhsr-fwd-offload: off [fixed]\nhsr-dup-offload: off [fixed]\n",
+      "stderr": "",
+      "begin": 91.988919084,
+      "end": 91.989676068,
+      "timed_out": false
+    },
+    "rss": {
+      "argv": [
+        "ethtool",
+        "-x",
+        "enP1s33"
+      ],
+      "rc": 0,
+      "stdout": "\nRX flow hash indirection table for enP1s33 with 16 RX ring(s):\n    0:      0     1     2     3     4     5     6     7\n    8:      8     9    10    11    12    13    14    15\n   16:      0     1     2     3     4     5     6     7\n   24:      8     9    10    11    12    13    14    15\n   32:      0     1     2     3     4     5     6     7\n   40:      8     9    10    11    12    13    14    15\n   48:      0     1     2     3     4     5     6     7\n   56:      8     9    10    11    12    13    14    15\n   64:      0     1     2     3     4     5     6     7\n   72:      8     9    10    11    12    13    14    15\n   80:      0     1     2     3     4     5     6     7\n   88:      8     9    10    11    12    13    14    15\n   96:      0     1     2     3     4     5     6     7\n  104:      8     9    10    11    12    13    14    15\n  112:      0     1     2     3     4     5     6     7\n  120:      8     9    10    11    12    13    14    15\nRSS hash key:\ndc:f3:72:99:63:a1:c7:7e:0c:ac:69:d3:81:a5:38:16:99:05:38:79:ba:8a:8f:8e:da:e5:5a:70:ac:60:eb:2f:50:77:90:4a:96:ef:49:7f\nRSS hash function:\n    toeplitz: on\n    xor: off\n    crc32: off\nRSS input transformation:\n    symmetric-xor: off\n",
+      "stderr": "",
+      "begin": 91.989677925,
+      "end": 91.991387156,
+      "timed_out": false
+    },
+    "rss-tcp4": {
+      "argv": [
+        "ethtool",
+        "-n",
+        "enP1s33",
+        "rx-flow-hash",
+        "tcp4"
+      ],
+      "rc": 1,
+      "stdout": "",
+      "stderr": "Cannot get RX network flow hashing options: Operation not supported\n",
+      "begin": 91.991388894,
+      "end": 91.992109166,
+      "timed_out": false
+    },
+    "rss-udp4": {
+      "argv": [
+        "ethtool",
+        "-n",
+        "enP1s33",
+        "rx-flow-hash",
+        "udp4"
+      ],
+      "rc": 1,
+      "stdout": "",
+      "stderr": "Cannot get RX network flow hashing options: Operation not supported\n",
+      "begin": 91.992111073,
+      "end": 91.992783595,
+      "timed_out": false
+    },
+    "qdisc": {
+      "argv": [
+        "tc",
+        "-s",
+        "-j",
+        "qdisc",
+        "show",
+        "dev",
+        "enP1s33"
+      ],
+      "rc": 0,
+      "stdout": "[{\"kind\":\"mq\",\"handle\":\"0:\",\"root\":true,\"options\":{},\"bytes\":141087,\"packets\":1110,\"drops\":0,\"overlimits\":0,\"requeues\":0,\"backlog\":0,\"qlen\":0},{\"kind\":\"fq_codel\",\"handle\":\"0:\",\"parent\":\":10\",\"options\":{\"limit\":10240,\"flows\":1024,\"quantum\":1514,\"target\":4999,\"interval\":99999,\"memory_limit\":33554432,\"ecn\":true,\"drop_batch\":64},\"bytes\":288,\"packets\":3,\"drops\":0,\"overlimits\":0,\"requeues\":0,\"backlog\":0,\"qlen\":0,\"maxpacket\":0,\"drop_overlimit\":0,\"new_flow_count\":0,\"ecn_mark\":0,\"new_flows_len\":0,\"old_flows_len\":0},{\"kind\":\"fq_codel\",\"handle\":\"0:\",\"parent\":\":f\",\"options\":{\"limit\":10240,\"flows\":1024,\"quantum\":1514,\"target\":4999,\"interval\":99999,\"memory_limit\":33554432,\"ecn\":true,\"drop_batch\":64},\"bytes\":0,\"packets\":0,\"drops\":0,\"overlimits\":0,\"requeues\":0,\"backlog\":0,\"qlen\":0,\"maxpacket\":0,\"drop_overlimit\":0,\"new_flow_count\":0,\"ecn_mark\":0,\"new_flows_len\":0,\"old_flows_len\":0},{\"kind\":\"fq_codel\",\"handle\":\"0:\",\"parent\":\":e\",\"options\":{\"limit\":10240,\"flows\":1024,\"quantum\":1514,\"target\":4999,\"interval\":99999,\"memory_limit\":33554432,\"ecn\":true,\"drop_batch\":64},\"bytes\":6189,\"packets\":24,\"drops\":0,\"overlimits\":0,\"requeues\":0,\"backlog\":0,\"qlen\":0,\"maxpacket\":0,\"drop_overlimit\":0,\"new_flow_count\":0,\"ecn_mark\":0,\"new_flows_len\":0,\"old_flows_len\":0},{\"kind\":\"fq_codel\",\"handle\":\"0:\",\"parent\":\":d\",\"options\":{\"limit\":10240,\"flows\":1024,\"quantum\":1514,\"target\":4999,\"interval\":99999,\"memory_limit\":33554432,\"ecn\":true,\"drop_batch\":64},\"bytes\":0,\"packets\":0,\"drops\":0,\"overlimits\":0,\"requeues\":0,\"backlog\":0,\"qlen\":0,\"maxpacket\":0,\"drop_overlimit\":0,\"new_flow_count\":0,\"ecn_mark\":0,\"new_flows_len\":0,\"old_flows_len\":0},{\"kind\":\"fq_codel\",\"handle\":\"0:\",\"parent\":\":c\",\"options\":{\"limit\":10240,\"flows\":1024,\"quantum\":1514,\"target\":4999,\"interval\":99999,\"memory_limit\":33554432,\"ecn\":true,\"drop_batch\":64},\"bytes\":126,\"packets\":3,\"drops\":0,\"overlimits\":0,\"requeues\":0,\"backlog\":0,\"qlen\":0,\"maxpacket\":0,\"drop_overlimit\":0,\"new_flow_count\":0,\"ecn_mark\":0,\"new_flows_len\":0,\"old_flows_len\":0},{\"kind\":\"fq_codel\",\"handle\":\"0:\",\"parent\":\":b\",\"options\":{\"limit\":10240,\"flows\":1024,\"quantum\":1514,\"target\":4999,\"interval\":99999,\"memory_limit\":33554432,\"ecn\":true,\"drop_batch\":64},\"bytes\":0,\"packets\":0,\"drops\":0,\"overlimits\":0,\"requeues\":0,\"backlog\":0,\"qlen\":0,\"maxpacket\":0,\"drop_overlimit\":0,\"new_flow_count\":0,\"ecn_mark\":0,\"new_flows_len\":0,\"old_flows_len\":0},{\"kind\":\"fq_codel\",\"handle\":\"0:\",\"parent\":\":a\",\"options\":{\"limit\":10240,\"flows\":1024,\"quantum\":1514,\"target\":4999,\"interval\":99999,\"memory_limit\":33554432,\"ecn\":true,\"drop_batch\":64},\"bytes\":90,\"packets\":1,\"drops\":0,\"overlimits\":0,\"requeues\":0,\"backlog\":0,\"qlen\":0,\"maxpacket\":0,\"drop_overlimit\":0,\"new_flow_count\":0,\"ecn_mark\":0,\"new_flows_len\":0,\"old_flows_len\":0},{\"kind\":\"fq_codel\",\"handle\":\"0:\",\"parent\":\":9\",\"options\":{\"limit\":10240,\"flows\":1024,\"quantum\":1514,\"target\":4999,\"interval\":99999,\"memory_limit\":33554432,\"ecn\":true,\"drop_batch\":64},\"bytes\":350,\"packets\":5,\"drops\":0,\"overlimits\":0,\"requeues\":0,\"backlog\":0,\"qlen\":0,\"maxpacket\":0,\"drop_overlimit\":0,\"new_flow_count\":0,\"ecn_mark\":0,\"new_flows_len\":0,\"old_flows_len\":0},{\"kind\":\"fq_codel\",\"handle\":\"0:\",\"parent\":\":8\",\"options\":{\"limit\":10240,\"flows\":1024,\"quantum\":1514,\"target\":4999,\"interval\":99999,\"memory_limit\":33554432,\"ecn\":true,\"drop_batch\":64},\"bytes\":110737,\"packets\":1040,\"drops\":0,\"overlimits\":0,\"requeues\":0,\"backlog\":0,\"qlen\":0,\"maxpacket\":0,\"drop_overlimit\":0,\"new_flow_count\":0,\"ecn_mark\":0,\"new_flows_len\":0,\"old_flows_len\":0},{\"kind\":\"fq_codel\",\"handle\":\"0:\",\"parent\":\":7\",\"options\":{\"limit\":10240,\"flows\":1024,\"quantum\":1514,\"target\":4999,\"interval\":99999,\"memory_limit\":33554432,\"ecn\":true,\"drop_batch\":64},\"bytes\":510,\"packets\":5,\"drops\":0,\"overlimits\":0,\"requeues\":0,\"backlog\":0,\"qlen\":0,\"maxpacket\":0,\"drop_overlimit\":0,\"new_flow_count\":0,\"ecn_mark\":0,\"new_flows_len\":0,\"old_flows_len\":0},{\"kind\":\"fq_codel\",\"handle\":\"0:\",\"parent\":\":6\",\"options\":{\"limit\":10240,\"flows\":1024,\"quantum\":1514,\"target\":4999,\"interval\":99999,\"memory_limit\":33554432,\"ecn\":true,\"drop_batch\":64},\"bytes\":0,\"packets\":0,\"drops\":0,\"overlimits\":0,\"requeues\":0,\"backlog\":0,\"qlen\":0,\"maxpacket\":0,\"drop_overlimit\":0,\"new_flow_count\":0,\"ecn_mark\":0,\"new_flows_len\":0,\"old_flows_len\":0},{\"kind\":\"fq_codel\",\"handle\":\"0:\",\"parent\":\":5\",\"options\":{\"limit\":10240,\"flows\":1024,\"quantum\":1514,\"target\":4999,\"interval\":99999,\"memory_limit\":33554432,\"ecn\":true,\"drop_batch\":64},\"bytes\":808,\"packets\":4,\"drops\":0,\"overlimits\":0,\"requeues\":0,\"backlog\":0,\"qlen\":0,\"maxpacket\":0,\"drop_overlimit\":0,\"new_flow_count\":0,\"ecn_mark\":0,\"new_flows_len\":0,\"old_flows_len\":0},{\"kind\":\"fq_codel\",\"handle\":\"0:\",\"parent\":\":4\",\"options\":{\"limit\":10240,\"flows\":1024,\"quantum\":1514,\"target\":4999,\"interval\":99999,\"memory_limit\":33554432,\"ecn\":true,\"drop_batch\":64},\"bytes\":21671,\"packets\":21,\"drops\":0,\"overlimits\":0,\"requeues\":0,\"backlog\":0,\"qlen\":0,\"maxpacket\":0,\"drop_overlimit\":0,\"new_flow_count\":0,\"ecn_mark\":0,\"new_flows_len\":0,\"old_flows_len\":0},{\"kind\":\"fq_codel\",\"handle\":\"0:\",\"parent\":\":3\",\"options\":{\"limit\":10240,\"flows\":1024,\"quantum\":1514,\"target\":4999,\"interval\":99999,\"memory_limit\":33554432,\"ecn\":true,\"drop_batch\":64},\"bytes\":90,\"packets\":1,\"drops\":0,\"overlimits\":0,\"requeues\":0,\"backlog\":0,\"qlen\":0,\"maxpacket\":0,\"drop_overlimit\":0,\"new_flow_count\":0,\"ecn_mark\":0,\"new_flows_len\":0,\"old_flows_len\":0},{\"kind\":\"fq_codel\",\"handle\":\"0:\",\"parent\":\":2\",\"options\":{\"limit\":10240,\"flows\":1024,\"quantum\":1514,\"target\":4999,\"interval\":99999,\"memory_limit\":33554432,\"ecn\":true,\"drop_batch\":64},\"bytes\":0,\"packets\":0,\"drops\":0,\"overlimits\":0,\"requeues\":0,\"backlog\":0,\"qlen\":0,\"maxpacket\":0,\"drop_overlimit\":0,\"new_flow_count\":0,\"ecn_mark\":0,\"new_flows_len\":0,\"old_flows_len\":0},{\"kind\":\"fq_codel\",\"handle\":\"0:\",\"parent\":\":1\",\"options\":{\"limit\":10240,\"flows\":1024,\"quantum\":1514,\"target\":4999,\"interval\":99999,\"memory_limit\":33554432,\"ecn\":true,\"drop_batch\":64},\"bytes\":228,\"packets\":3,\"drops\":0,\"overlimits\":0,\"requeues\":0,\"backlog\":0,\"qlen\":0,\"maxpacket\":0,\"drop_overlimit\":0,\"new_flow_count\":0,\"ecn_mark\":0,\"new_flows_len\":0,\"old_flows_len\":0}]\n",
+      "stderr": "",
+      "begin": 91.992785039,
+      "end": 92.001068738,
+      "timed_out": false
+    },
+    "sysctl": {
+      "argv": [
+        "sysctl",
+        "net.core.rmem_max",
+        "net.core.wmem_max",
+        "net.core.rmem_default",
+        "net.core.wmem_default",
+        "net.ipv4.tcp_rmem",
+        "net.ipv4.tcp_wmem",
+        "net.ipv4.tcp_congestion_control",
+        "net.ipv4.tcp_timestamps",
+        "net.ipv4.tcp_tw_reuse",
+        "net.ipv4.ip_local_port_range"
+      ],
+      "rc": 0,
+      "stdout": "net.core.rmem_max = 212992\nnet.core.wmem_max = 212992\nnet.core.rmem_default = 212992\nnet.core.wmem_default = 212992\nnet.ipv4.tcp_rmem = 4096\t131072\t6291456\nnet.ipv4.tcp_wmem = 4096\t16384\t4194304\nnet.ipv4.tcp_congestion_control = cubic\nnet.ipv4.tcp_timestamps = 1\nnet.ipv4.tcp_tw_reuse = 2\nnet.ipv4.ip_local_port_range = 32768\t60999\n",
+      "stderr": "",
+      "begin": 92.001070474,
+      "end": 92.00427415,
+      "timed_out": false
+    },
+    "route-peer": {
+      "argv": [
+        "ip",
+        "-j",
+        "route",
+        "get",
+        "172.31.18.51"
+      ],
+      "rc": 0,
+      "stdout": "[{\"dst\":\"172.31.18.51\",\"dev\":\"enP1s33\",\"prefsrc\":\"172.31.17.191\",\"flags\":[],\"uid\":0,\"cache\":[]}]\n",
+      "stderr": "",
+      "begin": 92.004286692,
+      "end": 92.005355321,
+      "timed_out": false
+    }
+  },
+  "queue_placement": {
+    "queues": {
+      "rx-0": {
+        "rps_cpus": {
+          "begin": 92.005690289,
+          "end": 92.005742109,
+          "text": "0000\n"
+        },
+        "rps_flow_cnt": {
+          "begin": 92.005746186,
+          "end": 92.005777643,
+          "text": "0\n"
+        }
+      },
+      "rx-1": {
+        "rps_cpus": {
+          "begin": 92.005789152,
+          "end": 92.005817478,
+          "text": "0000\n"
+        },
+        "rps_flow_cnt": {
+          "begin": 92.005819999,
+          "end": 92.005843345,
+          "text": "0\n"
+        }
+      },
+      "rx-10": {
+        "rps_cpus": {
+          "begin": 92.005851705,
+          "end": 92.005876277,
+          "text": "0000\n"
+        },
+        "rps_flow_cnt": {
+          "begin": 92.005878455,
+          "end": 92.005904698,
+          "text": "0\n"
+        }
+      },
+      "rx-11": {
+        "rps_cpus": {
+          "begin": 92.005912118,
+          "end": 92.00593579,
+          "text": "0000\n"
+        },
+        "rps_flow_cnt": {
+          "begin": 92.005937686,
+          "end": 92.005959212,
+          "text": "0\n"
+        }
+      },
+      "rx-12": {
+        "rps_cpus": {
+          "begin": 92.005966086,
+          "end": 92.005988525,
+          "text": "0000\n"
+        },
+        "rps_flow_cnt": {
+          "begin": 92.005990419,
+          "end": 92.006011556,
+          "text": "0\n"
+        }
+      },
+      "rx-13": {
+        "rps_cpus": {
+          "begin": 92.006017924,
+          "end": 92.006040498,
+          "text": "0000\n"
+        },
+        "rps_flow_cnt": {
+          "begin": 92.006042271,
+          "end": 92.006063289,
+          "text": "0\n"
+        }
+      },
+      "rx-14": {
+        "rps_cpus": {
+          "begin": 92.006069753,
+          "end": 92.006092042,
+          "text": "0000\n"
+        },
+        "rps_flow_cnt": {
+          "begin": 92.006093956,
+          "end": 92.006115458,
+          "text": "0\n"
+        }
+      },
+      "rx-15": {
+        "rps_cpus": {
+          "begin": 92.006122139,
+          "end": 92.006153715,
+          "text": "0000\n"
+        },
+        "rps_flow_cnt": {
+          "begin": 92.006155713,
+          "end": 92.006179615,
+          "text": "0\n"
+        }
+      },
+      "rx-2": {
+        "rps_cpus": {
+          "begin": 92.006186636,
+          "end": 92.006209937,
+          "text": "0000\n"
+        },
+        "rps_flow_cnt": {
+          "begin": 92.006211863,
+          "end": 92.006233333,
+          "text": "0\n"
+        }
+      },
+      "rx-3": {
+        "rps_cpus": {
+          "begin": 92.006239895,
+          "end": 92.006264106,
+          "text": "0000\n"
+        },
+        "rps_flow_cnt": {
+          "begin": 92.006265972,
+          "end": 92.006286975,
+          "text": "0\n"
+        }
+      },
+      "rx-4": {
+        "rps_cpus": {
+          "begin": 92.006293434,
+          "end": 92.006315763,
+          "text": "0000\n"
+        },
+        "rps_flow_cnt": {
+          "begin": 92.006317568,
+          "end": 92.006338904,
+          "text": "0\n"
+        }
+      },
+      "rx-5": {
+        "rps_cpus": {
+          "begin": 92.006347131,
+          "end": 92.006372731,
+          "text": "0000\n"
+        },
+        "rps_flow_cnt": {
+          "begin": 92.006374701,
+          "end": 92.006395664,
+          "text": "0\n"
+        }
+      },
+      "rx-6": {
+        "rps_cpus": {
+          "begin": 92.006402077,
+          "end": 92.006423704,
+          "text": "0000\n"
+        },
+        "rps_flow_cnt": {
+          "begin": 92.006425483,
+          "end": 92.006446505,
+          "text": "0\n"
+        }
+      },
+      "rx-7": {
+        "rps_cpus": {
+          "begin": 92.006453189,
+          "end": 92.006477156,
+          "text": "0000\n"
+        },
+        "rps_flow_cnt": {
+          "begin": 92.006479025,
+          "end": 92.006499711,
+          "text": "0\n"
+        }
+      },
+      "rx-8": {
+        "rps_cpus": {
+          "begin": 92.006505974,
+          "end": 92.006527595,
+          "text": "0000\n"
+        },
+        "rps_flow_cnt": {
+          "begin": 92.006529404,
+          "end": 92.006550056,
+          "text": "0\n"
+        }
+      },
+      "rx-9": {
+        "rps_cpus": {
+          "begin": 92.00655634,
+          "end": 92.006578383,
+          "text": "0000\n"
+        },
+        "rps_flow_cnt": {
+          "begin": 92.006580118,
+          "end": 92.006601235,
+          "text": "0\n"
+        }
+      },
+      "tx-0": {
+        "xps_cpus": {
+          "begin": 92.006607297,
+          "end": 92.006631932,
+          "text": "0000\n"
+        },
+        "xps_rxqs": {
+          "begin": 92.006633872,
+          "end": 92.006657692,
+          "text": "0000\n"
+        }
+      },
+      "tx-1": {
+        "xps_cpus": {
+          "begin": 92.006663699,
+          "end": 92.006686849,
+          "text": "0000\n"
+        },
+        "xps_rxqs": {
+          "begin": 92.006688617,
+          "end": 92.006709696,
+          "text": "0000\n"
+        }
+      },
+      "tx-10": {
+        "xps_cpus": {
+          "begin": 92.006716144,
+          "end": 92.006738543,
+          "text": "0000\n"
+        },
+        "xps_rxqs": {
+          "begin": 92.006740265,
+          "end": 92.006761748,
+          "text": "0000\n"
+        }
+      },
+      "tx-11": {
+        "xps_cpus": {
+          "begin": 92.006767453,
+          "end": 92.006791407,
+          "text": "0000\n"
+        },
+        "xps_rxqs": {
+          "begin": 92.006793227,
+          "end": 92.006814918,
+          "text": "0000\n"
+        }
+      },
+      "tx-12": {
+        "xps_cpus": {
+          "begin": 92.006820611,
+          "end": 92.00684219,
+          "text": "0000\n"
+        },
+        "xps_rxqs": {
+          "begin": 92.006843964,
+          "end": 92.006864525,
+          "text": "0000\n"
+        }
+      },
+      "tx-13": {
+        "xps_cpus": {
+          "begin": 92.006870236,
+          "end": 92.006892235,
+          "text": "0000\n"
+        },
+        "xps_rxqs": {
+          "begin": 92.006894076,
+          "end": 92.006920105,
+          "text": "0000\n"
+        }
+      },
+      "tx-14": {
+        "xps_cpus": {
+          "begin": 92.006926588,
+          "end": 92.006949238,
+          "text": "0000\n"
+        },
+        "xps_rxqs": {
+          "begin": 92.006951167,
+          "end": 92.006972766,
+          "text": "0000\n"
+        }
+      },
+      "tx-15": {
+        "xps_cpus": {
+          "begin": 92.006978435,
+          "end": 92.007002366,
+          "text": "0000\n"
+        },
+        "xps_rxqs": {
+          "begin": 92.007004213,
+          "end": 92.007025313,
+          "text": "0000\n"
+        }
+      },
+      "tx-2": {
+        "xps_cpus": {
+          "begin": 92.007031067,
+          "end": 92.007055087,
+          "text": "0000\n"
+        },
+        "xps_rxqs": {
+          "begin": 92.007056963,
+          "end": 92.007077939,
+          "text": "0000\n"
+        }
+      },
+      "tx-3": {
+        "xps_cpus": {
+          "begin": 92.007083478,
+          "end": 92.00710559,
+          "text": "0000\n"
+        },
+        "xps_rxqs": {
+          "begin": 92.007107393,
+          "end": 92.007128253,
+          "text": "0000\n"
+        }
+      },
+      "tx-4": {
+        "xps_cpus": {
+          "begin": 92.007133984,
+          "end": 92.007156014,
+          "text": "0000\n"
+        },
+        "xps_rxqs": {
+          "begin": 92.007157848,
+          "end": 92.007179231,
+          "text": "0000\n"
+        }
+      },
+      "tx-5": {
+        "xps_cpus": {
+          "begin": 92.00718474,
+          "end": 92.00720842,
+          "text": "0000\n"
+        },
+        "xps_rxqs": {
+          "begin": 92.007210374,
+          "end": 92.00723305,
+          "text": "0000\n"
+        }
+      },
+      "tx-6": {
+        "xps_cpus": {
+          "begin": 92.007239569,
+          "end": 92.007262352,
+          "text": "0000\n"
+        },
+        "xps_rxqs": {
+          "begin": 92.007264231,
+          "end": 92.007285568,
+          "text": "0000\n"
+        }
+      },
+      "tx-7": {
+        "xps_cpus": {
+          "begin": 92.007291345,
+          "end": 92.007313648,
+          "text": "0000\n"
+        },
+        "xps_rxqs": {
+          "begin": 92.007315483,
+          "end": 92.007336366,
+          "text": "0000\n"
+        }
+      },
+      "tx-8": {
+        "xps_cpus": {
+          "begin": 92.007341918,
+          "end": 92.007363961,
+          "text": "0000\n"
+        },
+        "xps_rxqs": {
+          "begin": 92.007365847,
+          "end": 92.007386672,
+          "text": "0000\n"
+        }
+      },
+      "tx-9": {
+        "xps_cpus": {
+          "begin": 92.00739227,
+          "end": 92.00741381,
+          "text": "0000\n"
+        },
+        "xps_rxqs": {
+          "begin": 92.007415725,
+          "end": 92.007436306,
+          "text": "0000\n"
+        }
+      }
+    },
+    "irq_affinity": {
+      "81": {
+        "sources": [
+          "device/msi_irqs"
+        ],
+        "interrupt_line": "171          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0   0 Edge      ena-mgmnt@pci:0001:24:00.0",
+        "files": {
+          "smp_affinity_list": {
+            "begin": 92.008353933,
+            "end": 92.008402812,
+            "text": "0\n"
+          },
+          "effective_affinity_list": {
+            "begin": 92.008406282,
+            "end": 92.008430726,
+            "text": "0\n"
+          },
+          "affinity_hint": {
+            "begin": 92.008432979,
+            "end": 92.008453297,
+            "text": "0001\n"
+          }
+        }
+      },
+      "82": {
+        "sources": [
+          "device/msi_irqs",
+          "interface label in /proc/interrupts"
+        ],
+        "interrupt_line": "9          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0   1 Edge      enP1s33-Tx-Rx-0",
+        "files": {
+          "smp_affinity_list": {
+            "begin": 92.008456851,
+            "end": 92.008481594,
+            "text": "0\n"
+          },
+          "effective_affinity_list": {
+            "begin": 92.008483722,
+            "end": 92.008503341,
+            "text": "0\n"
+          },
+          "affinity_hint": {
+            "begin": 92.008505196,
+            "end": 92.008523497,
+            "text": "0001\n"
+          }
+        }
+      },
+      "83": {
+        "sources": [
+          "device/msi_irqs",
+          "interface label in /proc/interrupts"
+        ],
+        "interrupt_line": "0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0   2 Edge      enP1s33-Tx-Rx-1",
+        "files": {
+          "smp_affinity_list": {
+            "begin": 92.008526015,
+            "end": 92.008547137,
+            "text": "1\n"
+          },
+          "effective_affinity_list": {
+            "begin": 92.008548991,
+            "end": 92.008567589,
+            "text": "1\n"
+          },
+          "affinity_hint": {
+            "begin": 92.008569361,
+            "end": 92.00858746,
+            "text": "0002\n"
+          }
+        }
+      },
+      "84": {
+        "sources": [
+          "device/msi_irqs",
+          "interface label in /proc/interrupts"
+        ],
+        "interrupt_line": "0          0          1          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0   3 Edge      enP1s33-Tx-Rx-2",
+        "files": {
+          "smp_affinity_list": {
+            "begin": 92.008589829,
+            "end": 92.008609266,
+            "text": "2\n"
+          },
+          "effective_affinity_list": {
+            "begin": 92.008611104,
+            "end": 92.008629162,
+            "text": "2\n"
+          },
+          "affinity_hint": {
+            "begin": 92.00863095,
+            "end": 92.008648756,
+            "text": "0004\n"
+          }
+        }
+      },
+      "85": {
+        "sources": [
+          "device/msi_irqs",
+          "interface label in /proc/interrupts"
+        ],
+        "interrupt_line": "0          0          0         20          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0   4 Edge      enP1s33-Tx-Rx-3",
+        "files": {
+          "smp_affinity_list": {
+            "begin": 92.008650949,
+            "end": 92.008670762,
+            "text": "3\n"
+          },
+          "effective_affinity_list": {
+            "begin": 92.008672595,
+            "end": 92.008690255,
+            "text": "3\n"
+          },
+          "affinity_hint": {
+            "begin": 92.008691986,
+            "end": 92.008709589,
+            "text": "0008\n"
+          }
+        }
+      },
+      "86": {
+        "sources": [
+          "device/msi_irqs",
+          "interface label in /proc/interrupts"
+        ],
+        "interrupt_line": "0          0          0          0         29          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0   5 Edge      enP1s33-Tx-Rx-4",
+        "files": {
+          "smp_affinity_list": {
+            "begin": 92.008711712,
+            "end": 92.00873399,
+            "text": "4\n"
+          },
+          "effective_affinity_list": {
+            "begin": 92.008735889,
+            "end": 92.008754438,
+            "text": "4\n"
+          },
+          "affinity_hint": {
+            "begin": 92.008756254,
+            "end": 92.008774234,
+            "text": "0010\n"
+          }
+        }
+      },
+      "87": {
+        "sources": [
+          "device/msi_irqs",
+          "interface label in /proc/interrupts"
+        ],
+        "interrupt_line": "0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0   6 Edge      enP1s33-Tx-Rx-5",
+        "files": {
+          "smp_affinity_list": {
+            "begin": 92.008776571,
+            "end": 92.008796023,
+            "text": "5\n"
+          },
+          "effective_affinity_list": {
+            "begin": 92.008797826,
+            "end": 92.008817555,
+            "text": "5\n"
+          },
+          "affinity_hint": {
+            "begin": 92.008819399,
+            "end": 92.008837597,
+            "text": "0020\n"
+          }
+        }
+      },
+      "88": {
+        "sources": [
+          "device/msi_irqs",
+          "interface label in /proc/interrupts"
+        ],
+        "interrupt_line": "0          0          0          0          0          0          5          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0   7 Edge      enP1s33-Tx-Rx-6",
+        "files": {
+          "smp_affinity_list": {
+            "begin": 92.008839758,
+            "end": 92.008859329,
+            "text": "6\n"
+          },
+          "effective_affinity_list": {
+            "begin": 92.008861112,
+            "end": 92.008879093,
+            "text": "6\n"
+          },
+          "affinity_hint": {
+            "begin": 92.008880845,
+            "end": 92.00889875,
+            "text": "0040\n"
+          }
+        }
+      },
+      "89": {
+        "sources": [
+          "device/msi_irqs",
+          "interface label in /proc/interrupts"
+        ],
+        "interrupt_line": "0          0          0          0          0          0          0       1062          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0   8 Edge      enP1s33-Tx-Rx-7",
+        "files": {
+          "smp_affinity_list": {
+            "begin": 92.008900851,
+            "end": 92.008920675,
+            "text": "7\n"
+          },
+          "effective_affinity_list": {
+            "begin": 92.008922512,
+            "end": 92.008940525,
+            "text": "7\n"
+          },
+          "affinity_hint": {
+            "begin": 92.008942284,
+            "end": 92.008960292,
+            "text": "0080\n"
+          }
+        }
+      },
+      "90": {
+        "sources": [
+          "device/msi_irqs",
+          "interface label in /proc/interrupts"
+        ],
+        "interrupt_line": "0          0          0          0          0          0          0          0          5          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0   9 Edge      enP1s33-Tx-Rx-8",
+        "files": {
+          "smp_affinity_list": {
+            "begin": 92.008962424,
+            "end": 92.008981644,
+            "text": "8\n"
+          },
+          "effective_affinity_list": {
+            "begin": 92.008983529,
+            "end": 92.009001673,
+            "text": "8\n"
+          },
+          "affinity_hint": {
+            "begin": 92.009003433,
+            "end": 92.009021727,
+            "text": "0100\n"
+          }
+        }
+      },
+      "91": {
+        "sources": [
+          "device/msi_irqs",
+          "interface label in /proc/interrupts"
+        ],
+        "interrupt_line": "0          0          0          0          0          0          0          0          0          1          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0  10 Edge      enP1s33-Tx-Rx-9",
+        "files": {
+          "smp_affinity_list": {
+            "begin": 92.009023878,
+            "end": 92.009043056,
+            "text": "9\n"
+          },
+          "effective_affinity_list": {
+            "begin": 92.009044886,
+            "end": 92.009062951,
+            "text": "9\n"
+          },
+          "affinity_hint": {
+            "begin": 92.009064726,
+            "end": 92.009082655,
+            "text": "0200\n"
+          }
+        }
+      },
+      "92": {
+        "sources": [
+          "device/msi_irqs",
+          "interface label in /proc/interrupts"
+        ],
+        "interrupt_line": "0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0  11 Edge      enP1s33-Tx-Rx-10",
+        "files": {
+          "smp_affinity_list": {
+            "begin": 92.00908498,
+            "end": 92.00910427,
+            "text": "10\n"
+          },
+          "effective_affinity_list": {
+            "begin": 92.009106127,
+            "end": 92.009124207,
+            "text": "10\n"
+          },
+          "affinity_hint": {
+            "begin": 92.009126022,
+            "end": 92.009147639,
+            "text": "0400\n"
+          }
+        }
+      },
+      "93": {
+        "sources": [
+          "device/msi_irqs",
+          "interface label in /proc/interrupts"
+        ],
+        "interrupt_line": "0          0          0          0          0          0          0          0          0          0          0       1052          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0  12 Edge      enP1s33-Tx-Rx-11",
+        "files": {
+          "smp_affinity_list": {
+            "begin": 92.009149734,
+            "end": 92.009169928,
+            "text": "11\n"
+          },
+          "effective_affinity_list": {
+            "begin": 92.009171712,
+            "end": 92.00918989,
+            "text": "11\n"
+          },
+          "affinity_hint": {
+            "begin": 92.009191741,
+            "end": 92.009212832,
+            "text": "0800\n"
+          }
+        }
+      },
+      "94": {
+        "sources": [
+          "device/msi_irqs",
+          "interface label in /proc/interrupts"
+        ],
+        "interrupt_line": "0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0  13 Edge      enP1s33-Tx-Rx-12",
+        "files": {
+          "smp_affinity_list": {
+            "begin": 92.009215028,
+            "end": 92.009235036,
+            "text": "12\n"
+          },
+          "effective_affinity_list": {
+            "begin": 92.009236907,
+            "end": 92.009255586,
+            "text": "12\n"
+          },
+          "affinity_hint": {
+            "begin": 92.009257439,
+            "end": 92.009276784,
+            "text": "1000\n"
+          }
+        }
+      },
+      "95": {
+        "sources": [
+          "device/msi_irqs",
+          "interface label in /proc/interrupts"
+        ],
+        "interrupt_line": "0          0          0          0          0          0          0          0          0          0          0          0          0         24          0          0  ITS-PCI-MSIX-0001:24:00.0  14 Edge      enP1s33-Tx-Rx-13",
+        "files": {
+          "smp_affinity_list": {
+            "begin": 92.009278986,
+            "end": 92.009298731,
+            "text": "13\n"
+          },
+          "effective_affinity_list": {
+            "begin": 92.009300759,
+            "end": 92.009319325,
+            "text": "13\n"
+          },
+          "affinity_hint": {
+            "begin": 92.009321148,
+            "end": 92.009339253,
+            "text": "2000\n"
+          }
+        }
+      },
+      "96": {
+        "sources": [
+          "device/msi_irqs",
+          "interface label in /proc/interrupts"
+        ],
+        "interrupt_line": "0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0  15 Edge      enP1s33-Tx-Rx-14",
+        "files": {
+          "smp_affinity_list": {
+            "begin": 92.00934132,
+            "end": 92.009362789,
+            "text": "14\n"
+          },
+          "effective_affinity_list": {
+            "begin": 92.009364709,
+            "end": 92.009382818,
+            "text": "14\n"
+          },
+          "affinity_hint": {
+            "begin": 92.009384587,
+            "end": 92.009402415,
+            "text": "4000\n"
+          }
+        }
+      },
+      "97": {
+        "sources": [
+          "device/msi_irqs",
+          "interface label in /proc/interrupts"
+        ],
+        "interrupt_line": "0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          3  ITS-PCI-MSIX-0001:24:00.0  16 Edge      enP1s33-Tx-Rx-15",
+        "files": {
+          "smp_affinity_list": {
+            "begin": 92.009404556,
+            "end": 92.009424172,
+            "text": "15\n"
+          },
+          "effective_affinity_list": {
+            "begin": 92.009425985,
+            "end": 92.009444118,
+            "text": "15\n"
+          },
+          "affinity_hint": {
+            "begin": 92.009445956,
+            "end": 92.00946476,
+            "text": "8000\n"
+          }
+        }
+      }
+    },
+    "errors": [],
+    "interrupts": {
+      "begin": 92.007439274,
+      "end": 92.007660627,
+      "text": "           CPU0       CPU1       CPU2       CPU3       CPU4       CPU5       CPU6       CPU7       CPU8       CPU9       CPU10      CPU11      CPU12      CPU13      CPU14      CPU15      \n  0:          0         79          0          0          0          0          0          0          0          0          0          0          0          0          0          0   xen-dyn     Edge    -event     xenbus\n 10:       1237        733        794        964        812        789       1275        871       1241        867       1122       2046       1495       1031        761       1079     GICv3  27 Level     arch_timer\n 12:         15         84         34         31          1          1          1          1          1          1          1          1          1          1          1          1     GICv3  16 Level     events\n 13:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0     GICv3 782 Edge      arm-smmu-v3-evtq\n 15:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0     GICv3 785 Edge      arm-smmu-v3-gerror\n 17:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0     GICv3 340 Level     ARMHC650:00\n 18:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0     GICv3 348 Level     ARMHC650:00\n 19:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0     GICv3 884 Level     ARMHC650:00\n 20:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0     GICv3 892 Level     ARMHC650:00\n 23:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0 ARMH0061:00   0 Edge      ACPI:Event\n 24:         13          0         33          0          0          0          0          0          0          0          0          0          0          0          0          0   xen-dyn     Edge    -virq      hvc_console\n 25:         14          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:04:00.0   0 Edge      nvme0q0\n 26:          0         12          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:17:00.0   0 Edge      nvme1q0\n 27:       1820          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:04:00.0   1 Edge      nvme0q1\n 28:          0          0          0          0          0          0          0          0       1683          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:04:00.0   2 Edge      nvme0q2\n 29:          0          0        110          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:17:00.0   1 Edge      nvme1q1\n 30:          0          0          0          0          0          0          0          0          0        129          0          0          0          0          0          0  ITS-PCI-MSIX-0001:17:00.0   2 Edge      nvme1q2\n 31:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0     GICv3 4177 Level     PCIe PME\n 32:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:00.0   0 Edge      pciehp\n 33:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:00.1   0 Edge      pciehp\n 34:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:00.2   0 Edge      pciehp\n 35:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:00.3   0 Edge      pciehp\n 36:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:00.4   0 Edge      pciehp\n 37:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:00.5   0 Edge      pciehp\n 38:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:00.6   0 Edge      pciehp\n 39:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:00.7   0 Edge      pciehp\n 40:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:01.0   0 Edge      pciehp\n 41:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:01.1   0 Edge      pciehp\n 42:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:01.2   0 Edge      pciehp\n 43:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:01.3   0 Edge      pciehp\n 44:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:01.4   0 Edge      pciehp\n 45:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:01.5   0 Edge      pciehp\n 46:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:01.6   0 Edge      pciehp\n 47:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:01.7   0 Edge      pciehp\n 48:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:02.0   0 Edge      pciehp\n 49:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:02.1   0 Edge      pciehp\n 50:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:02.2   0 Edge      pciehp\n 51:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:02.3   0 Edge      pciehp\n 52:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:02.4   0 Edge      pciehp\n 53:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:02.5   0 Edge      pciehp\n 54:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:02.6   0 Edge      pciehp\n 55:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:02.7   0 Edge      pciehp\n 56:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:03.0   0 Edge      pciehp\n 57:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:03.1   0 Edge      pciehp\n 58:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:03.2   0 Edge      pciehp\n 59:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:03.3   0 Edge      pciehp\n 60:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:03.4   0 Edge      pciehp\n 61:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:03.5   0 Edge      pciehp\n 62:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:03.6   0 Edge      pciehp\n 63:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:03.7   0 Edge      pciehp\n 64:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:04.0   0 Edge      pciehp\n 65:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:04.1   0 Edge      pciehp\n 66:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:04.2   0 Edge      pciehp\n 67:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:04.3   0 Edge      pciehp\n 68:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:04.4   0 Edge      pciehp\n 69:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:04.5   0 Edge      pciehp\n 70:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:04.6   0 Edge      pciehp\n 71:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:04.7   0 Edge      pciehp\n 72:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:05.0   0 Edge      pciehp\n 73:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:05.1   0 Edge      pciehp\n 74:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:05.2   0 Edge      pciehp\n 75:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:05.3   0 Edge      pciehp\n 76:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:05.4   0 Edge      pciehp\n 77:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:05.5   0 Edge      pciehp\n 78:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:05.6   0 Edge      pciehp\n 79:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSI-0001:02:05.7   0 Edge      pciehp\n 81:        171          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0   0 Edge      ena-mgmnt@pci:0001:24:00.0\n 82:          9          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0   1 Edge      enP1s33-Tx-Rx-0\n 83:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0   2 Edge      enP1s33-Tx-Rx-1\n 84:          0          0          1          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0   3 Edge      enP1s33-Tx-Rx-2\n 85:          0          0          0         20          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0   4 Edge      enP1s33-Tx-Rx-3\n 86:          0          0          0          0         29          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0   5 Edge      enP1s33-Tx-Rx-4\n 87:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0   6 Edge      enP1s33-Tx-Rx-5\n 88:          0          0          0          0          0          0          5          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0   7 Edge      enP1s33-Tx-Rx-6\n 89:          0          0          0          0          0          0          0       1062          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0   8 Edge      enP1s33-Tx-Rx-7\n 90:          0          0          0          0          0          0          0          0          5          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0   9 Edge      enP1s33-Tx-Rx-8\n 91:          0          0          0          0          0          0          0          0          0          1          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0  10 Edge      enP1s33-Tx-Rx-9\n 92:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0  11 Edge      enP1s33-Tx-Rx-10\n 93:          0          0          0          0          0          0          0          0          0          0          0       1052          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0  12 Edge      enP1s33-Tx-Rx-11\n 94:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0  13 Edge      enP1s33-Tx-Rx-12\n 95:          0          0          0          0          0          0          0          0          0          0          0          0          0         24          0          0  ITS-PCI-MSIX-0001:24:00.0  14 Edge      enP1s33-Tx-Rx-13\n 96:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  ITS-PCI-MSIX-0001:24:00.0  15 Edge      enP1s33-Tx-Rx-14\n 97:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          3  ITS-PCI-MSIX-0001:24:00.0  16 Edge      enP1s33-Tx-Rx-15\n 98:          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0  xen-dyn-lateeoi     Edge    -event     evtchn:xenstored\n 99:          1          0          0         30          0          0          0          0          0          0          0          0          0          0          0          0  xen-dyn-lateeoi     Edge    -event     evtchn:xenstored\nIPI0:        71         84         94         53         61         91         87         62        142         83         71        131         73         62        134         68       Rescheduling interrupts\nIPI1:      2092       1616       1897       1818       1752       1826       2031       1660       1617       1641       1918       1537       1820       1832       1572       1744       Function call interrupts\nIPI2:         0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0       CPU stop interrupts\nIPI3:         0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0       CPU stop NMIs\nIPI4:         0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0       Timer broadcast interrupts\nIPI5:         0          0          0          0          0          0          0          0          0          0          0          0          0          1          0          0       IRQ work interrupts\nIPI6:         0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0       CPU backtrace interrupts\nIPI7:         0          0          0          0          0          0          0          0          0          0          0          0          0          0          0          0       KGDB roundup interrupts\nErr:          0\n"
+    }
+  }
+}

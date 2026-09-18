@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "uname",
+    "-a"
+  ],
+  "before": {
+    "utc": "2026-09-10T17:13:09Z",
+    "monotonic_ns": 305137849069
+  },
+  "after": {
+    "utc": "2026-09-10T17:13:09Z",
+    "monotonic_ns": 305139304482
+  },
+  "returncode": 0
+}

@@ -1,0 +1,30 @@
+=== FLOW RESULTS ===
+flow 0 q15 cpu0/0 4.965 Gbit/s receiver
+=== GENERATOR: per-flow offered-load check ===
+generator_load_status: UNRATED
+flow 0 generator CPU8 sender=4.965748 Gbit/s target_ratio=unavailable iperf_process_CPU=4.18%
+Generator ENA TX packets by queue (includes control traffic): q0=2080682, q1=6, q2=2, q3=13, q7=1
+Sender CPU pinning does not guarantee a separate ENA TX queue per flow.
+=== SUMMARY (application goodput; CPU/IRQ explicitly use snapshot envelopes) ===
+generator_load_status                    UNRATED
+target_sender_gbps                       unavailable
+sender_gbps                              4.965748283574682
+sender_min_rate_ratio                    unavailable
+gen_iperf_max_cpu_pct                    4.1811569006356155
+generator_cpu_accounting_warning         False
+receiver_gbps                            4.964739361832796
+receiver_bytes                           18618515456
+tcp_retransmits                          0
+ena_rx_pps_envelope                      69291.69266053365
+ena_data_irq_per_s_envelope              106673.5205098247
+packets_per_data_irq                     0.6495678253656713
+dom0_avg_cpus_envelope                   0.6360946790617803
+dom0_cpu_s_per_gib                       1.1015093489524745
+linux_accounted_busy_cores               0.8232243534864113
+linux_cpu_accounting_warning             True
+gen_pps_allowance_exceeded               0
+dut_pps_allowance_exceeded               0
+gen_bw_out_allowance_exceeded            0
+dut_bw_in_allowance_exceeded             0
+udp_no_ports                             0
+WARNING: Linux CPU totals inconsistent with wall time: do not interpret as physical CPU savings

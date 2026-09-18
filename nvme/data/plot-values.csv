@@ -1,0 +1,105 @@
+figure,metric,category,mode,value
+nvme-queue-depth,Single volume: IOPS (thousands),16,OFF,27.826206521
+nvme-queue-depth,Single volume: IOPS (thousands),32,OFF,55.105316081999995
+nvme-queue-depth,Single volume: IOPS (thousands),48,OFF,80.11505491599999
+nvme-queue-depth,Single volume: IOPS (thousands),64,OFF,80.115154916
+nvme-queue-depth,Single volume: IOPS (thousands),16,ON,27.928417064
+nvme-queue-depth,Single volume: IOPS (thousands),32,ON,55.310220499
+nvme-queue-depth,Single volume: IOPS (thousands),48,ON,80.115071583
+nvme-queue-depth,Single volume: IOPS (thousands),64,ON,80.115138249
+nvme-queue-depth,Four volumes: IOPS (thousands),16,OFF,27.70360474
+nvme-queue-depth,Four volumes: IOPS (thousands),32,OFF,54.69062618
+nvme-queue-depth,Four volumes: IOPS (thousands),48,OFF,80.110654349
+nvme-queue-depth,Four volumes: IOPS (thousands),64,OFF,80.109458153
+nvme-queue-depth,Four volumes: IOPS (thousands),16,ON,27.803284244
+nvme-queue-depth,Four volumes: IOPS (thousands),32,ON,54.922450476
+nvme-queue-depth,Four volumes: IOPS (thousands),48,ON,80.109786515
+nvme-queue-depth,Four volumes: IOPS (thousands),64,ON,80.109469264
+nvme-iops-change,IOPS change: ON relative to OFF (%) median,1 vol / 16,OFF,0
+nvme-iops-change,IOPS change: ON relative to OFF (%) min,1 vol / 16,OFF,0
+nvme-iops-change,IOPS change: ON relative to OFF (%) max,1 vol / 16,OFF,0
+nvme-iops-change,IOPS change: ON relative to OFF (%) median,1 vol / 16,ON,0.36731756059835696
+nvme-iops-change,IOPS change: ON relative to OFF (%) min,1 vol / 16,ON,0.3461748768644135
+nvme-iops-change,IOPS change: ON relative to OFF (%) max,1 vol / 16,ON,0.37295776587442653
+nvme-iops-change,IOPS change: ON relative to OFF (%) median,1 vol / 32,OFF,0
+nvme-iops-change,IOPS change: ON relative to OFF (%) min,1 vol / 32,OFF,0
+nvme-iops-change,IOPS change: ON relative to OFF (%) max,1 vol / 32,OFF,0
+nvme-iops-change,IOPS change: ON relative to OFF (%) median,1 vol / 32,ON,0.3718414693331784
+nvme-iops-change,IOPS change: ON relative to OFF (%) min,1 vol / 32,ON,0.3591552442449686
+nvme-iops-change,IOPS change: ON relative to OFF (%) max,1 vol / 32,ON,0.3841435492366818
+nvme-iops-change,IOPS change: ON relative to OFF (%) median,4 vol / 16,OFF,0
+nvme-iops-change,IOPS change: ON relative to OFF (%) min,4 vol / 16,OFF,0
+nvme-iops-change,IOPS change: ON relative to OFF (%) max,4 vol / 16,OFF,0
+nvme-iops-change,IOPS change: ON relative to OFF (%) median,4 vol / 16,ON,0.359806981566102
+nvme-iops-change,IOPS change: ON relative to OFF (%) min,4 vol / 16,ON,0.3538789521249752
+nvme-iops-change,IOPS change: ON relative to OFF (%) max,4 vol / 16,ON,0.3864730420668927
+nvme-iops-change,IOPS change: ON relative to OFF (%) median,4 vol / 32,OFF,0
+nvme-iops-change,IOPS change: ON relative to OFF (%) min,4 vol / 32,OFF,0
+nvme-iops-change,IOPS change: ON relative to OFF (%) max,4 vol / 32,OFF,0
+nvme-iops-change,IOPS change: ON relative to OFF (%) median,4 vol / 32,ON,0.4238830530793436
+nvme-iops-change,IOPS change: ON relative to OFF (%) min,4 vol / 32,ON,0.42069693199542346
+nvme-iops-change,IOPS change: ON relative to OFF (%) max,4 vol / 32,ON,0.44776651884141927
+nvme-stress-zoom,Contention: IOPS median,B01,OFF,101.343318
+nvme-stress-zoom,Contention: IOPS min,B01,OFF,100.964984
+nvme-stress-zoom,Contention: IOPS max,B01,OFF,101.416588
+nvme-stress-zoom,Contention: IOPS median,B01,ON,100.782773
+nvme-stress-zoom,Contention: IOPS min,B01,ON,100.751637
+nvme-stress-zoom,Contention: IOPS max,B01,ON,101.407167
+nvme-stress-zoom,Contention: IOPS median,B02,OFF,100.262211
+nvme-stress-zoom,Contention: IOPS min,B02,OFF,100.246658
+nvme-stress-zoom,Contention: IOPS max,B02,OFF,100.346098
+nvme-stress-zoom,Contention: IOPS median,B02,ON,100.208328
+nvme-stress-zoom,Contention: IOPS min,B02,ON,99.865557
+nvme-stress-zoom,Contention: IOPS max,B02,ON,100.232776
+nvme-stress-zoom,Mean completion latency (ms) median,B01,OFF,9.863086980156
+nvme-stress-zoom,Mean completion latency (ms) min,B01,OFF,9.856343813759999
+nvme-stress-zoom,Mean completion latency (ms) max,B01,OFF,9.900288690382
+nvme-stress-zoom,Mean completion latency (ms) median,B01,ON,9.91854766573
+nvme-stress-zoom,Mean completion latency (ms) min,B01,ON,9.857121243399
+nvme-stress-zoom,Mean completion latency (ms) max,B01,ON,9.922152454676
+nvme-stress-zoom,Mean completion latency (ms) median,B02,OFF,9.970091906527
+nvme-stress-zoom,Mean completion latency (ms) min,B02,OFF,9.961341350717001
+nvme-stress-zoom,Mean completion latency (ms) max,B02,OFF,9.970906915931998
+nvme-stress-zoom,Mean completion latency (ms) median,B02,ON,9.975319157833
+nvme-stress-zoom,Mean completion latency (ms) min,B02,ON,9.972076566955
+nvme-stress-zoom,Mean completion latency (ms) max,B02,ON,10.009382819815
+nvme-vcpu-time,Worker vCPU time over full sweep (s),Single,OFF,527.3000000000001
+nvme-vcpu-time,Worker vCPU time over full sweep (s),Four volumes,OFF,663.6999999999999
+nvme-vcpu-time,Worker vCPU time over full sweep (s),Single,ON,505.1
+nvme-vcpu-time,Worker vCPU time over full sweep (s),Four volumes,ON,623.6999999999999
+nvme-vcpu-time,All Dom0 vCPU time over full sweep (s),Single,OFF,539.2
+nvme-vcpu-time,All Dom0 vCPU time over full sweep (s),Four volumes,OFF,673.6999999999999
+nvme-vcpu-time,All Dom0 vCPU time over full sweep (s),Single,ON,517.2
+nvme-vcpu-time,All Dom0 vCPU time over full sweep (s),Four volumes,ON,633.8
+nvme-ipi,Single volume: IPI per completed I/O,16,OFF,0.38212236343610706
+nvme-ipi,Single volume: IPI per completed I/O,32,OFF,0.20990033481862655
+nvme-ipi,Single volume: IPI per completed I/O,48,OFF,0.1469454985173481
+nvme-ipi,Single volume: IPI per completed I/O,64,OFF,0.14822437802713662
+nvme-ipi,Single volume: IPI per completed I/O,16,ON,0.006152202155379308
+nvme-ipi,Single volume: IPI per completed I/O,32,ON,0.0033297860212467088
+nvme-ipi,Single volume: IPI per completed I/O,48,ON,0.002596874860227886
+nvme-ipi,Single volume: IPI per completed I/O,64,ON,0.0026978371743447715
+nvme-ipi,Four volumes: IPI per completed I/O,16,OFF,0.5035217135402932
+nvme-ipi,Four volumes: IPI per completed I/O,32,OFF,0.402655974876759
+nvme-ipi,Four volumes: IPI per completed I/O,48,OFF,0.35334438080103875
+nvme-ipi,Four volumes: IPI per completed I/O,64,OFF,0.38999771372271885
+nvme-ipi,Four volumes: IPI per completed I/O,16,ON,0.0012497235765666441
+nvme-ipi,Four volumes: IPI per completed I/O,32,ON,0.0008798025293892882
+nvme-ipi,Four volumes: IPI per completed I/O,48,ON,0.0007490569697282377
+nvme-ipi,Four volumes: IPI per completed I/O,64,ON,0.0011681716428726067
+nvme-lpi-entries,Single volume: LPI entries (millions),16,OFF,1.885251
+nvme-lpi-entries,Single volume: LPI entries (millions),32,OFF,2.052695
+nvme-lpi-entries,Single volume: LPI entries (millions),48,OFF,2.090676
+nvme-lpi-entries,Single volume: LPI entries (millions),64,OFF,2.103546
+nvme-lpi-entries,Single volume: LPI entries (millions),16,ON,1.912687
+nvme-lpi-entries,Single volume: LPI entries (millions),32,ON,2.074015
+nvme-lpi-entries,Single volume: LPI entries (millions),48,ON,2.098988
+nvme-lpi-entries,Single volume: LPI entries (millions),64,ON,2.092954
+nvme-lpi-entries,Four volumes: LPI entries (millions),16,OFF,3.788219
+nvme-lpi-entries,Four volumes: LPI entries (millions),32,OFF,5.830007
+nvme-lpi-entries,Four volumes: LPI entries (millions),48,OFF,7.078512
+nvme-lpi-entries,Four volumes: LPI entries (millions),64,OFF,7.60268
+nvme-lpi-entries,Four volumes: LPI entries (millions),16,ON,1.903536
+nvme-lpi-entries,Four volumes: LPI entries (millions),32,ON,2.059603
+nvme-lpi-entries,Four volumes: LPI entries (millions),48,ON,2.074459
+nvme-lpi-entries,Four volumes: LPI entries (millions),64,ON,2.089067

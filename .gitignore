@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.~lock.*#
+~$*.docx
+.DS_Store
+/mailing-list.txt

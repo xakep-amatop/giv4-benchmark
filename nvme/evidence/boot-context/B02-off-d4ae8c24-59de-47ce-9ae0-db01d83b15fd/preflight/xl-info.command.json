@@ -1,0 +1,9 @@
+{
+  "argv": [
+    "xl",
+    "info"
+  ],
+  "returncode": 0,
+  "error": null,
+  "elapsed_ns": 3407946
+}

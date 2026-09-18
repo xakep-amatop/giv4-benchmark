@@ -1,0 +1,8 @@
+{
+  "profile": "udp64-rx-8",
+  "streams": 8,
+  "aggregate_rate": "800M",
+  "per_flow_rate": "100M",
+  "case_repeat": 1,
+  "run_number": 1
+}

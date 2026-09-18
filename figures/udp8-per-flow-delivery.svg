@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="515.2755905511812" height="205" preserveAspectRatio="xMinYMin meet" viewBox="0 0 515 205" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="515.2755905511812" height="205"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-205)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="3" y="193" style="font-family: Bold; font-size: 9px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,386) scale(1,-1)">UDP8 at 800 Mbit/s: median received payload per flow, Mbit/s</text>
+			<circle cx="12" cy="178" r="2.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(60%,45%,23%); fill-rule: evenodd;"/>
+			<text x="19" y="175" style="font-family: Body; font-size: 8px;fill: rgb(60%,45%,23%); stroke:none;" transform="translate(0,350) scale(1,-1)">BASE</text>
+			<circle cx="100" cy="178" r="2.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(25%,41%,57%); fill-rule: evenodd;"/>
+			<text x="107" y="175" style="font-family: Body; font-size: 8px;fill: rgb(25%,41%,57%); stroke:none;" transform="translate(0,350) scale(1,-1)">OFF</text>
+			<circle cx="188" cy="178" r="2.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,51%,45%); fill-rule: evenodd;"/>
+			<text x="195" y="175" style="font-family: Body; font-size: 8px;fill: rgb(0%,51%,45%); stroke:none;" transform="translate(0,350) scale(1,-1)">ON</text>
+			<path d="M 35,36 L 507.275591,36 Z" style="stroke: rgb(86%,89%,91%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="26.54638671875" y="34.0" style="font-family: Body; font-size: 7px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,68) scale(1,-1)">0</text>
+			<path d="M 35,64.863636 L 507.275591,64.863636 Z" style="stroke: rgb(86%,89%,91%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="22.0927734375" y="62.86363636363636" style="font-family: Body; font-size: 7px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,125) scale(1,-1)">25</text>
+			<path d="M 35,93.727273 L 507.275591,93.727273 Z" style="stroke: rgb(86%,89%,91%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="22.0927734375" y="91.72727272727272" style="font-family: Body; font-size: 7px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,183) scale(1,-1)">50</text>
+			<path d="M 35,122.590909 L 507.275591,122.590909 Z" style="stroke: rgb(86%,89%,91%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="22.0927734375" y="120.59090909090908" style="font-family: Body; font-size: 7px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,241) scale(1,-1)">75</text>
+			<path d="M 35,151.454545 L 507.275591,151.454545 Z" style="stroke: rgb(86%,89%,91%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="17.63916015625" y="149.45454545454544" style="font-family: Body; font-size: 7px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,298) scale(1,-1)">100</text>
+			<rect x="52.01722440944883" y="36" width="7.0" height="5.610847587689442" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(60%,45%,23%); fill-rule: evenodd;"/>
+			<rect x="61.01722440944883" y="36" width="7.0" height="10.032652620499633" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(25%,41%,57%); fill-rule: evenodd;"/>
+			<rect x="70.01722440944883" y="36" width="7.0" height="115.4507918797753" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,51%,45%); fill-rule: evenodd;"/>
+			<text x="61.97230253444883" y="21" style="font-family: Body; font-size: 8px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,42) scale(1,-1)">0</text>
+			<rect x="111.05167322834646" y="36" width="7.0" height="115.45433917595011" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(60%,45%,23%); fill-rule: evenodd;"/>
+			<rect x="120.05167322834646" y="36" width="7.0" height="115.45234462535959" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(25%,41%,57%); fill-rule: evenodd;"/>
+			<rect x="129.05167322834646" y="36" width="7.0" height="115.45069290236154" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,51%,45%); fill-rule: evenodd;"/>
+			<text x="121.00675135334646" y="21" style="font-family: Body; font-size: 8px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,42) scale(1,-1)">1</text>
+			<rect x="170.08612204724412" y="36" width="7.0" height="115.45433332641414" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(60%,45%,23%); fill-rule: evenodd;"/>
+			<rect x="179.08612204724412" y="36" width="7.0" height="115.45262725188374" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(25%,41%,57%); fill-rule: evenodd;"/>
+			<rect x="188.08612204724412" y="36" width="7.0" height="115.45076629797609" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,51%,45%); fill-rule: evenodd;"/>
+			<text x="180.04120017224412" y="21" style="font-family: Body; font-size: 8px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,42) scale(1,-1)">2</text>
+			<rect x="229.12057086614175" y="36" width="7.0" height="115.45439059365225" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(60%,45%,23%); fill-rule: evenodd;"/>
+			<rect x="238.12057086614175" y="36" width="7.0" height="115.45244273634563" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(25%,41%,57%); fill-rule: evenodd;"/>
+			<rect x="247.12057086614175" y="36" width="7.0" height="115.45085432723582" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,51%,45%); fill-rule: evenodd;"/>
+			<text x="239.07564899114175" y="21" style="font-family: Body; font-size: 8px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,42) scale(1,-1)">3</text>
+			<rect x="288.1550196850394" y="36" width="7.0" height="115.45465074868378" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(60%,45%,23%); fill-rule: evenodd;"/>
+			<rect x="297.1550196850394" y="36" width="7.0" height="115.45255986410083" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(25%,41%,57%); fill-rule: evenodd;"/>
+			<rect x="306.1550196850394" y="36" width="7.0" height="115.45067698145718" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,51%,45%); fill-rule: evenodd;"/>
+			<text x="298.1100978100394" y="21" style="font-family: Body; font-size: 8px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,42) scale(1,-1)">4</text>
+			<rect x="347.18946850393706" y="36" width="7.0" height="115.45460441325275" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(60%,45%,23%); fill-rule: evenodd;"/>
+			<rect x="356.18946850393706" y="36" width="7.0" height="115.45267065935059" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(25%,41%,57%); fill-rule: evenodd;"/>
+			<rect x="365.18946850393706" y="36" width="7.0" height="115.45096804135693" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,51%,45%); fill-rule: evenodd;"/>
+			<text x="357.14454662893706" y="21" style="font-family: Body; font-size: 8px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,42) scale(1,-1)">5</text>
+			<rect x="406.22391732283467" y="36" width="7.0" height="115.45459594668017" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(60%,45%,23%); fill-rule: evenodd;"/>
+			<rect x="415.22391732283467" y="36" width="7.0" height="115.45233939049137" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(25%,41%,57%); fill-rule: evenodd;"/>
+			<rect x="424.22391732283467" y="36" width="7.0" height="115.4509081550649" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,51%,45%); fill-rule: evenodd;"/>
+			<text x="416.17899544783467" y="21" style="font-family: Body; font-size: 8px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,42) scale(1,-1)">6</text>
+			<rect x="465.2583661417323" y="36" width="7.0" height="115.45472202333048" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(60%,45%,23%); fill-rule: evenodd;"/>
+			<rect x="474.2583661417323" y="36" width="7.0" height="115.45240435012641" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(25%,41%,57%); fill-rule: evenodd;"/>
+			<rect x="483.2583661417323" y="36" width="7.0" height="115.45067739438986" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,51%,45%); fill-rule: evenodd;"/>
+			<text x="475.2134442667323" y="21" style="font-family: Body; font-size: 8px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,42) scale(1,-1)">7</text>
+			<text x="151.34482652559058" y="6" style="font-family: Body; font-size: 7px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,12) scale(1,-1)">Flow ID = receiver CPU = IRQ CPU; each sender requests 100 Mbit/s</text>
+		</g>
+	</g>
+</svg>

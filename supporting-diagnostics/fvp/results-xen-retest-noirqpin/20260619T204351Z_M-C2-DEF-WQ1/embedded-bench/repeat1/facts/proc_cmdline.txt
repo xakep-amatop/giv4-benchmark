@@ -1,0 +1,1 @@
+earlycon=pl011,0x1c090000 console=hvc0 root=/dev/ram0 rw rdinit=/init init=/init clk_ignore_unused iommu.passthrough=1 loglevel=4

@@ -1,0 +1,9 @@
+{
+  "argv": [
+    "uname",
+    "-a"
+  ],
+  "returncode": 0,
+  "error": null,
+  "elapsed_ns": 1431712
+}

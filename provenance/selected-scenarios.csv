@@ -1,0 +1,20 @@
+group,run,mode,scenario,measured_trials,boot_id,path,role
+nvme,B01-off-multi4-qd-sweep-2_r2l_h_,off,multi4,12,2cb3adf4-c57c-44f0-9159-50d4f752e786,nvme/evidence/B01-off-multi4-qd-sweep-2_r2l_h_,"NVMe results, including short contention discussion"
+nvme,B01-off-normal-d5018k02,off,initial_normal,9,9e64b683-5289-46b8-b259-9291f8262138,nvme/evidence/B01-off-normal-d5018k02,"NVMe results, including short contention discussion"
+nvme,B01-off-stress-farq5ohc,off,initial_stress,3,9e64b683-5289-46b8-b259-9291f8262138,nvme/evidence/B01-off-stress-farq5ohc,"NVMe results, including short contention discussion"
+nvme,B01-on-normal-8w8xp2g9,on,initial_normal,9,3d949bda-70ae-4f0a-b698-acdfef74d6ab,nvme/evidence/B01-on-normal-8w8xp2g9,"NVMe results, including short contention discussion"
+nvme,B01-on-stress-nbs_39o5,on,initial_stress,3,3d949bda-70ae-4f0a-b698-acdfef74d6ab,nvme/evidence/B01-on-stress-nbs_39o5,"NVMe results, including short contention discussion"
+nvme,B02-off-normal-6zjil63u,off,initial_normal,9,d4ae8c24-59de-47ce-9ae0-db01d83b15fd,nvme/evidence/B02-off-normal-6zjil63u,"NVMe results, including short contention discussion"
+nvme,B02-off-stress-51wdu0li,off,initial_stress,3,d4ae8c24-59de-47ce-9ae0-db01d83b15fd,nvme/evidence/B02-off-stress-51wdu0li,"NVMe results, including short contention discussion"
+nvme,B02-on-multi4-qd-sweep-p32cy4pj,on,multi4,12,4e579f42-922a-4cb5-aa27-70867e2c38bf,nvme/evidence/B02-on-multi4-qd-sweep-p32cy4pj,"NVMe results, including short contention discussion"
+nvme,B02-on-normal-qdmbe19t,on,initial_normal,9,a74aa092-0904-4b70-a624-b3cbd2435ed2,nvme/evidence/B02-on-normal-qdmbe19t,"NVMe results, including short contention discussion"
+nvme,B02-on-stress-hfujla2b,on,initial_stress,3,a74aa092-0904-4b70-a624-b3cbd2435ed2,nvme/evidence/B02-on-stress-hfujla2b,"NVMe results, including short contention discussion"
+nvme,B03-off-qd-sweep-05pntall,off,single_qd,12,1c004aaa-34b4-457d-a459-14726d41954a,nvme/evidence/B03-off-qd-sweep-05pntall,"NVMe results, including short contention discussion"
+nvme,B03-on-qd-sweep-iqmu88ip,on,single_qd,12,0991cc1e-be17-46a7-95b9-994e5508d7c0,nvme/evidence/B03-on-qd-sweep-iqmu88ip,"NVMe results, including short contention discussion"
+network,N01-native-udp48-20260918T133800Z-095819,native,UDP reference,18,95c023d6-616f-4d01-a629-490c01c1fb6c,network/evidence/gicv4-netbench-v4-results/N01-native-udp48-20260918T133800Z-095819,native context
+network,X01-base-20260918T142323Z-e73c38,base,UDP4/UDP8 and TCP1/TCP4,24,7a2c0c7e-3187-4ad3-b49a-8e87503709d8,network/evidence/gicv4-netbench-v4-results/X01-base-20260918T142323Z-e73c38,matched network comparison; TCP qualified separately
+network,X01-off-20260918T144938Z-03e47b,off,UDP4/UDP8 and TCP1/TCP4,24,84c75dfd-39c3-43a8-a51b-0bdb7a0da469,network/evidence/gicv4-netbench-v4-results/X01-off-20260918T144938Z-03e47b,matched network comparison; TCP qualified separately
+network,X01-on-20260918T151252Z-2690bc,on,UDP4/UDP8 and TCP1/TCP4,24,1954cbf2-c31b-49e8-b115-f0ea30068271,network/evidence/gicv4-netbench-v4-results/X01-on-20260918T151252Z-2690bc,matched network comparison; TCP qualified separately
+fvp,20260619T173013Z_M-C2-DEF-WQ1,mainline/GICv3,results-master-stable-fast,1,,supporting-diagnostics/fvp/results-master-stable-fast/20260619T173013Z_M-C2-DEF-WQ1,scheduler/topology control; not pooled with AWS
+fvp,20260619T204351Z_M-C2-DEF-WQ1,mainline/GICv3,results-xen-retest-noirqpin,1,,supporting-diagnostics/fvp/results-xen-retest-noirqpin/20260619T204351Z_M-C2-DEF-WQ1,scheduler/topology control; not pooled with AWS
+fvp,20260619T203855Z_M-C2-DEF-WQ1,mainline/GICv3,results-xen-retest-irq-affinity,1,,supporting-diagnostics/fvp/results-xen-retest-irq-affinity/20260619T203855Z_M-C2-DEF-WQ1,scheduler/topology control; not pooled with AWS

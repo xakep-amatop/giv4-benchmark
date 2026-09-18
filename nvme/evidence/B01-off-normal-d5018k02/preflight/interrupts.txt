@@ -1,0 +1,77 @@
+CPU0       CPU1       CPU2       CPU3       CPU4       CPU5       CPU6       CPU7       
+  0:          0        136          0          0          0          0          0          0  xen-dyn     Edge    -event     xenbus
+ 10:      15366       2902       1726       1834       6272       2106       3664       1842    GICv3  27 Level     arch_timer
+ 12:        626        137          1         26          1          1          1          1    GICv3  16 Level     events
+ 13:          0          0          0          0          0          0          0          0    GICv3 782 Edge      arm-smmu-v3-evtq
+ 15:          0          0          0          0          0          0          0          0    GICv3 785 Edge      arm-smmu-v3-gerror
+ 23:          0          0          0          0          0          0          0          0 ARMH0061:00   0 Edge      ACPI:Event
+ 24:        624          0          0          0          0          0          0          0  xen-dyn     Edge    -virq      hvc_console
+ 25:         14          0          0          0          0          0          0          0 ITS-PCI-MSIX-0001:04:00.0   0 Edge      nvme0q0
+ 26:          0         14          0          0          0          0          0          0 ITS-PCI-MSIX-0001:16:00.0   0 Edge      nvme1q0
+ 27:          0          0         12          0          0          0          0          0 ITS-PCI-MSIX-0001:17:00.0   0 Edge      nvme2q0
+ 28:         63          0          0          0          0          0          0          0 ITS-PCI-MSIX-0001:17:00.0   1 Edge      nvme2q1
+ 29:          0          0          0          0          0          0         75          0 ITS-PCI-MSIX-0001:17:00.0   2 Edge      nvme2q2
+ 30:          0      64204          0          0          0          0          0          0 ITS-PCI-MSIX-0001:16:00.0   1 Edge      nvme1q1
+ 31:          0          0          0          0          0          0          0      15921 ITS-PCI-MSIX-0001:16:00.0   2 Edge      nvme1q2
+ 32:          0          0       1357          0          0          0          0          0 ITS-PCI-MSIX-0001:04:00.0   1 Edge      nvme0q1
+ 33:          0          0          0          0       1792          0          0          0 ITS-PCI-MSIX-0001:04:00.0   2 Edge      nvme0q2
+ 34:          0          0          0          0          0          0          0          0    GICv3 4177 Level     PCIe PME, PCIe bwctrl
+ 35:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:00.0   0 Edge      pciehp, PCIe bwctrl
+ 36:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:00.1   0 Edge      pciehp, PCIe bwctrl
+ 37:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:00.2   0 Edge      pciehp, PCIe bwctrl
+ 38:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:00.3   0 Edge      pciehp, PCIe bwctrl
+ 39:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:00.4   0 Edge      pciehp, PCIe bwctrl
+ 40:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:00.5   0 Edge      pciehp, PCIe bwctrl
+ 41:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:00.6   0 Edge      pciehp, PCIe bwctrl
+ 42:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:00.7   0 Edge      pciehp, PCIe bwctrl
+ 43:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:01.0   0 Edge      pciehp, PCIe bwctrl
+ 44:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:01.1   0 Edge      pciehp, PCIe bwctrl
+ 45:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:01.2   0 Edge      pciehp, PCIe bwctrl
+ 46:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:01.3   0 Edge      pciehp, PCIe bwctrl
+ 47:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:01.4   0 Edge      pciehp, PCIe bwctrl
+ 48:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:01.5   0 Edge      pciehp, PCIe bwctrl
+ 49:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:01.6   0 Edge      pciehp, PCIe bwctrl
+ 50:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:01.7   0 Edge      pciehp, PCIe bwctrl
+ 51:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:02.0   0 Edge      pciehp, PCIe bwctrl
+ 52:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:02.1   0 Edge      pciehp, PCIe bwctrl
+ 53:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:02.2   0 Edge      pciehp, PCIe bwctrl
+ 54:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:02.3   0 Edge      pciehp, PCIe bwctrl
+ 55:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:02.4   0 Edge      pciehp, PCIe bwctrl
+ 56:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:02.5   0 Edge      pciehp, PCIe bwctrl
+ 57:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:02.6   0 Edge      pciehp, PCIe bwctrl
+ 58:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:02.7   0 Edge      pciehp, PCIe bwctrl
+ 59:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:03.0   0 Edge      pciehp, PCIe bwctrl
+ 60:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:03.1   0 Edge      pciehp, PCIe bwctrl
+ 61:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:03.2   0 Edge      pciehp, PCIe bwctrl
+ 62:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:03.3   0 Edge      pciehp, PCIe bwctrl
+ 63:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:03.4   0 Edge      pciehp, PCIe bwctrl
+ 64:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:03.5   0 Edge      pciehp, PCIe bwctrl
+ 65:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:03.6   0 Edge      pciehp, PCIe bwctrl
+ 66:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:03.7   0 Edge      pciehp, PCIe bwctrl
+ 67:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:04.0   0 Edge      pciehp, PCIe bwctrl
+ 68:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:04.1   0 Edge      pciehp, PCIe bwctrl
+ 69:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:04.2   0 Edge      pciehp, PCIe bwctrl
+ 70:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:04.3   0 Edge      pciehp, PCIe bwctrl
+ 71:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:04.4   0 Edge      pciehp, PCIe bwctrl
+ 72:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:04.5   0 Edge      pciehp, PCIe bwctrl
+ 73:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:04.6   0 Edge      pciehp, PCIe bwctrl
+ 74:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:04.7   0 Edge      pciehp, PCIe bwctrl
+ 75:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:05.0   0 Edge      pciehp, PCIe bwctrl
+ 76:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:05.1   0 Edge      pciehp, PCIe bwctrl
+ 77:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:05.2   0 Edge      pciehp, PCIe bwctrl
+ 78:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:05.3   0 Edge      pciehp, PCIe bwctrl
+ 79:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:05.4   0 Edge      pciehp, PCIe bwctrl
+ 80:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:05.5   0 Edge      pciehp, PCIe bwctrl
+ 81:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:05.6   0 Edge      pciehp, PCIe bwctrl
+ 82:          0          0          0          0          0          0          0          0 ITS-PCI-MSI-0001:02:05.7   0 Edge      pciehp, PCIe bwctrl
+ 84:          0          0          0          0          0          0          0          0 xen-dyn-lateeoi     Edge    -event     evtchn:xenstored
+ 85:          1          0          0         25          0          0          0          0 xen-dyn-lateeoi     Edge    -event     evtchn:xenstored
+IPI0:        54        103         72         61         64         68         55        112       Rescheduling interrupts
+IPI1:      3343       2097       4520       1663       1742       1656       2197       2308       Function call interrupts
+IPI2:         0          0          0          0          0          0          0          0       CPU stop interrupts
+IPI3:         0          0          0          0          0          0          0          0       CPU stop NMIs
+IPI4:         0          0          0          0          0          0          0          0       Timer broadcast interrupts
+IPI5:         0          0          0          0          0          0          0          0       IRQ work interrupts
+IPI6:         0          0          0          0          0          0          0          0       CPU backtrace interrupts
+IPI7:         0          0          0          0          0          0          0          0       KGDB roundup interrupts
+Err:          0

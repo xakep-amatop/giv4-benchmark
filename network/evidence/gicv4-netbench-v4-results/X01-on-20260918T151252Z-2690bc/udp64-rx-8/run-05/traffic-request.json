@@ -1,0 +1,95 @@
+{
+  "interface": "ens5",
+  "dut_ip": "172.31.17.191",
+  "gen_ip": "172.31.18.51",
+  "protocol": "udp",
+  "duration": 30,
+  "rate": "112M",
+  "udp_length": 64,
+  "tcp_window": "auto",
+  "udp_window": "4M",
+  "flows": [
+    {
+      "id": 0,
+      "src_port": 40000,
+      "dst_port": 9000,
+      "irq_cpu": 0,
+      "server_cpu": 0,
+      "gen_cpu": 8,
+      "queue": 15,
+      "irq": 97
+    },
+    {
+      "id": 1,
+      "src_port": 40001,
+      "dst_port": 9001,
+      "irq_cpu": 1,
+      "server_cpu": 1,
+      "gen_cpu": 9,
+      "queue": 6,
+      "irq": 88
+    },
+    {
+      "id": 2,
+      "src_port": 40002,
+      "dst_port": 9002,
+      "irq_cpu": 2,
+      "server_cpu": 2,
+      "gen_cpu": 10,
+      "queue": 11,
+      "irq": 93
+    },
+    {
+      "id": 3,
+      "src_port": 40003,
+      "dst_port": 9003,
+      "irq_cpu": 3,
+      "server_cpu": 3,
+      "gen_cpu": 11,
+      "queue": 2,
+      "irq": 84
+    },
+    {
+      "id": 4,
+      "src_port": 40004,
+      "dst_port": 9004,
+      "irq_cpu": 4,
+      "server_cpu": 4,
+      "gen_cpu": 12,
+      "queue": 5,
+      "irq": 87
+    },
+    {
+      "id": 5,
+      "src_port": 40005,
+      "dst_port": 9005,
+      "irq_cpu": 5,
+      "server_cpu": 5,
+      "gen_cpu": 13,
+      "queue": 12,
+      "irq": 94
+    },
+    {
+      "id": 6,
+      "src_port": 40006,
+      "dst_port": 9006,
+      "irq_cpu": 6,
+      "server_cpu": 6,
+      "gen_cpu": 14,
+      "queue": 1,
+      "irq": 83
+    },
+    {
+      "id": 7,
+      "src_port": 40007,
+      "dst_port": 9007,
+      "irq_cpu": 7,
+      "server_cpu": 7,
+      "gen_cpu": 15,
+      "queue": 8,
+      "irq": 90
+    }
+  ],
+  "snapshots": true,
+  "probe_rate": null
+}

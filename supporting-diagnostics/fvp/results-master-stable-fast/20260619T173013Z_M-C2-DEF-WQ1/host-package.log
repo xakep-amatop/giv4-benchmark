@@ -1,0 +1,49 @@
+$ /media/mykola_kvach/data/gicv4/arm_fvp_vlpi/run.sh package
+Image Name:   Xen FVP gicv3
+Created:      Fri Jun 19 20:30:50 2026
+Image Type:   AArch64 Linux Kernel Image (uncompressed)
+Data Size:    1310768 Bytes = 1280.05 KiB = 1.25 MiB
+Load Address: 80400000
+Entry Point:  80400000
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:128.6-32: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/sysctl@20000:clocks: cell 0 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:128.6-32: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/sysctl@20000:clocks: cell 1 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:128.6-32: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/sysctl@20000:clocks: cell 2 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:141.6-22: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/aaci@40000:clocks: cell 0 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:153.6-27: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/mmc@50000:clocks: cell 0 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:153.6-27: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/mmc@50000:clocks: cell 1 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:161.6-27: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/kmi@60000:clocks: cell 0 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:161.6-27: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/kmi@60000:clocks: cell 1 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:169.6-27: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/kmi@70000:clocks: cell 0 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:169.6-27: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/kmi@70000:clocks: cell 1 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:177.6-27: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/serial@90000:clocks: cell 0 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:177.6-27: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/serial@90000:clocks: cell 1 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:185.6-27: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/serial@a0000:clocks: cell 0 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:185.6-27: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/serial@a0000:clocks: cell 1 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:193.6-27: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/serial@b0000:clocks: cell 0 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:193.6-27: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/serial@b0000:clocks: cell 1 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:201.6-27: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/serial@c0000:clocks: cell 0 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:201.6-27: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/serial@c0000:clocks: cell 1 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:209.6-27: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/watchdog@f0000:clocks: cell 0 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:209.6-27: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/watchdog@f0000:clocks: cell 1 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:217.6-42: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/timer@110000:clocks: cell 0 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:217.6-42: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/timer@110000:clocks: cell 2 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:217.6-42: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/timer@110000:clocks: cell 4 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:225.6-42: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/timer@120000:clocks: cell 0 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:225.6-42: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/timer@120000:clocks: cell 2 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:225.6-42: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/timer@120000:clocks: cell 4 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:239.6-22: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/rtc@170000:clocks: cell 0 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:248.6-27: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/clcd@1f0000:clocks: cell 0 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:248.6-27: Warning (clocks_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/clcd@1f0000:clocks: cell 1 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:624.3-31: Warning (msi_parent_property): /iommu@2b400000:msi-parent: cell 0 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:149.6-34: Warning (gpios_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/mmc@50000:cd-gpios: cell 0 is not a phandle reference
+/media/mykola_kvach/data/gicv4/arm_fvp_vlpi/out/boot/fvp-base-revc-gicv3.dts:150.6-34: Warning (gpios_property): /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/mmc@50000:wp-gpios: cell 0 is not a phandle reference
+Image Name:   Xen FVP boot script
+Created:      Fri Jun 19 20:30:50 2026
+Image Type:   AArch64 Linux Script (uncompressed)
+Data Size:    73 Bytes = 0.07 KiB = 0.00 MiB
+Load Address: 00000000
+Entry Point:  00000000
+Contents:
+   Image 0: 65 Bytes = 0.06 KiB = 0.00 MiB
+
+# exit 0

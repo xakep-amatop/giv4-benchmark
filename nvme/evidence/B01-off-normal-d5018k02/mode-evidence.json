@@ -1,0 +1,9 @@
+{
+  "requested": "off",
+  "hypervisor_type": "xen",
+  "xen_capabilities": "control_d",
+  "xen_cmdline_value": "0",
+  "role": "dom0",
+  "host_mode_verified": true,
+  "note": "Command-line intent is not activation proof. Check boot GIC/ITS logs, mapping success and counter deltas."
+}

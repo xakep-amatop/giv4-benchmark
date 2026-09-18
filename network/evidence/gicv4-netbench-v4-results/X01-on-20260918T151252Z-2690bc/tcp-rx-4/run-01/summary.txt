@@ -1,0 +1,37 @@
+=== FLOW RESULTS ===
+flow 0 q15 cpu0/0 4.965 Gbit/s receiver
+flow 1 q6 cpu1/1 4.965 Gbit/s receiver
+flow 2 q11 cpu2/2 4.964 Gbit/s receiver
+flow 3 q2 cpu3/3 4.965 Gbit/s receiver
+=== GENERATOR: per-flow offered-load check ===
+generator_load_status: UNRATED
+flow 0 generator CPU8 sender=4.965510 Gbit/s target_ratio=unavailable iperf_process_CPU=4.22%
+flow 1 generator CPU9 sender=4.965409 Gbit/s target_ratio=unavailable iperf_process_CPU=4.25%
+flow 2 generator CPU10 sender=4.965620 Gbit/s target_ratio=unavailable iperf_process_CPU=4.20%
+flow 3 generator CPU11 sender=4.965526 Gbit/s target_ratio=unavailable iperf_process_CPU=4.26%
+Generator ENA TX packets by queue (includes control traffic): q0=54, q1=46, q2=67, q3=44, q4=2080615, q6=2080679, q7=4161238
+Sender CPU pinning does not guarantee a separate ENA TX queue per flow.
+=== SUMMARY (application goodput; CPU/IRQ explicitly use snapshot envelopes) ===
+generator_load_status                    UNRATED
+target_sender_gbps                       unavailable
+sender_gbps                              19.86206525665224
+sender_min_rate_ratio                    unavailable
+gen_iperf_max_cpu_pct                    4.264529358966014
+generator_cpu_accounting_warning         True
+receiver_gbps                            19.858202573718362
+receiver_bytes                           74472357888
+tcp_retransmits                          0
+ena_rx_pps_envelope                      277046.20287179825
+ena_data_irq_per_s_envelope              296705.3311683818
+packets_per_data_irq                     0.9337432743870574
+dom0_avg_cpus_envelope                   2.077154265767625
+dom0_cpu_s_per_gib                       0.8996826704260467
+linux_accounted_busy_cores               1.2902375895781035
+linux_cpu_accounting_warning             False
+gen_pps_allowance_exceeded               0
+dut_pps_allowance_exceeded               0
+gen_bw_out_allowance_exceeded            0
+dut_bw_in_allowance_exceeded             0
+udp_no_ports                             0
+WARNING: Generator CPU accounting inconsistent with wall time; this flag alone does not mean overload
+WARNING: Generator diagnostic: Generator /proc/stat accounting differs from wall time by >10%; this is not proof of CPU overload

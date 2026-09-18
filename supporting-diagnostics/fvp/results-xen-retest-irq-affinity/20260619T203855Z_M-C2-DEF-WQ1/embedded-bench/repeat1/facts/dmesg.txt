@@ -1,0 +1,593 @@
+[Fri Jun 19 20:38:54 2026] Booting Linux on physical CPU 0x0000000000 [0x410fd0f0]
+[Fri Jun 19 20:38:54 2026] Linux version 7.1.0-10053-g9ecfb2f7287a (mykola_kvach@EPUAKYIW02F7) (aarch64-linux-gnu-gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #1 SMP PREEMPT Fri Jun 19 12:08:14 EEST 2026
+[Fri Jun 19 20:38:54 2026] KASLR disabled due to lack of seed
+[Fri Jun 19 20:38:54 2026] Machine model: FVP Base RevC
+[Fri Jun 19 20:38:54 2026] earlycon: pl11 at MMIO 0x000000001c090000 (options '')
+[Fri Jun 19 20:38:54 2026] printk: legacy bootconsole [pl11] enabled
+[Fri Jun 19 20:38:54 2026] Xen 4.22 support found
+[Fri Jun 19 20:38:54 2026] efi: UEFI not found.
+[Fri Jun 19 20:38:54 2026] Reserved memory: created DMA memory pool at 0x0000000018000000, size 8 MiB
+[Fri Jun 19 20:38:54 2026] OF: reserved mem: initialized node vram@18000000, compatible id shared-dma-pool
+[Fri Jun 19 20:38:54 2026] OF: reserved mem: 0x0000000018000000..0x00000000187fffff (8192 KiB) nomap non-reusable vram@18000000
+[Fri Jun 19 20:38:54 2026] NUMA: Faking a node at [mem 0x0000000018000000-0x00000008f7ffffff]
+[Fri Jun 19 20:38:54 2026] NODE_DATA(0) allocated [mem 0x8f7beccc0-0x8f7bef3bf]
+[Fri Jun 19 20:38:54 2026] cma: Reserved 32 MiB at 0x00000000f6000000
+[Fri Jun 19 20:38:54 2026] psci: probing for conduit method from DT.
+[Fri Jun 19 20:38:54 2026] psci: PSCIv1.1 detected in firmware.
+[Fri Jun 19 20:38:54 2026] psci: Using standard PSCI v0.2 function IDs
+[Fri Jun 19 20:38:54 2026] psci: Trusted OS migration not required
+[Fri Jun 19 20:38:54 2026] psci: SMC Calling Convention v1.2
+[Fri Jun 19 20:38:54 2026] Zone ranges:
+[Fri Jun 19 20:38:54 2026]   DMA      [mem 0x0000000018000000-0x00000000ffffffff]
+[Fri Jun 19 20:38:54 2026]   DMA32    empty
+[Fri Jun 19 20:38:54 2026]   Normal   [mem 0x0000000100000000-0x00000008f7ffffff]
+[Fri Jun 19 20:38:54 2026] Movable zone start for each node
+[Fri Jun 19 20:38:54 2026] Early memory node ranges
+[Fri Jun 19 20:38:54 2026]   node   0: [mem 0x0000000018000000-0x00000000187fffff]
+[Fri Jun 19 20:38:54 2026]   node   0: [mem 0x0000000088000000-0x00000000dfffffff]
+[Fri Jun 19 20:38:54 2026]   node   0: [mem 0x00000000e8000000-0x00000000f7ffffff]
+[Fri Jun 19 20:38:54 2026]   node   0: [mem 0x00000008e0000000-0x00000008f7ffffff]
+[Fri Jun 19 20:38:54 2026] Initmem setup node 0 [mem 0x0000000018000000-0x00000008f7ffffff]
+[Fri Jun 19 20:38:54 2026] On node 0, zone DMA: 30720 pages in unavailable ranges
+[Fri Jun 19 20:38:54 2026] percpu: Embedded 26 pages/cpu s67032 r8192 d31272 u106496
+[Fri Jun 19 20:38:54 2026] pcpu-alloc: s67032 r8192 d31272 u106496 alloc=26*4096
+[Fri Jun 19 20:38:54 2026] pcpu-alloc: [0] 0 [0] 1 
+[Fri Jun 19 20:38:54 2026] Detected PIPT I-cache on CPU0
+[Fri Jun 19 20:38:54 2026] CPU features: detected: GICv3 CPU interface
+[Fri Jun 19 20:38:54 2026] CPU features: detected: Spectre-v2
+[Fri Jun 19 20:38:54 2026] CPU features: detected: Spectre-v4
+[Fri Jun 19 20:38:54 2026] CPU features: detected: Spectre-BHB
+[Fri Jun 19 20:38:54 2026] CPU features: detected: Kernel page table isolation (KPTI)
+[Fri Jun 19 20:38:54 2026] alternatives: applying boot alternatives
+[Fri Jun 19 20:38:54 2026] Kernel command line: earlycon=pl011,0x1c090000 console=hvc0 root=/dev/ram0 rw rdinit=/init init=/init clk_ignore_unused iommu.passthrough=1 loglevel=4
+[Fri Jun 19 20:38:54 2026] printk: log buffer data + meta data: 131072 + 458752 = 589824 bytes
+[Fri Jun 19 20:38:54 2026] Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[Fri Jun 19 20:38:54 2026] Inode-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[Fri Jun 19 20:38:54 2026] software IO TLB: area num 2.
+[Fri Jun 19 20:38:54 2026] software IO TLB: mapped [mem 0x00000000f2000000-0x00000000f6000000] (64MB)
+[Fri Jun 19 20:38:54 2026] Fallback order for Node 0: 0 
+[Fri Jun 19 20:38:54 2026] Built 1 zonelists, mobility grouping on.  Total pages: 526336
+[Fri Jun 19 20:38:54 2026] Policy zone: Normal
+[Fri Jun 19 20:38:54 2026] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+[Fri Jun 19 20:38:54 2026] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+[Fri Jun 19 20:38:54 2026] rcu: Preemptible hierarchical RCU implementation.
+[Fri Jun 19 20:38:54 2026] rcu: 	RCU event tracing is enabled.
+[Fri Jun 19 20:38:54 2026] rcu: 	RCU restricting CPUs from NR_CPUS=512 to nr_cpu_ids=2.
+[Fri Jun 19 20:38:54 2026] 	Trampoline variant of Tasks RCU enabled.
+[Fri Jun 19 20:38:54 2026] 	Tracing variant of Tasks RCU enabled.
+[Fri Jun 19 20:38:54 2026] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[Fri Jun 19 20:38:54 2026] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=2
+[Fri Jun 19 20:38:54 2026] RCU Tasks: Setting shift to 1 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=2.
+[Fri Jun 19 20:38:54 2026] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[Fri Jun 19 20:38:54 2026] GICv3: 224 SPIs implemented
+[Fri Jun 19 20:38:54 2026] GICv3: 0 Extended SPIs implemented
+[Fri Jun 19 20:38:54 2026] Root IRQ handler: gic_handle_irq
+[Fri Jun 19 20:38:54 2026] GICv3: GICv3 features: 16 PPIs
+[Fri Jun 19 20:38:54 2026] GICv3: GICD_CTLR.DS=0, SCR_EL3.FIQ=0
+[Fri Jun 19 20:38:54 2026] GICv3: CPU0: found redistributor 0 region 0:0x000000002f100000
+[Fri Jun 19 20:38:54 2026] ITS [mem 0x2f020000-0x2f03ffff]
+[Fri Jun 19 20:38:54 2026] ITS@0x000000002f020000: allocated 131072 Devices @8e0100000 (flat, esz 8, psz 64K, shr 1)
+[Fri Jun 19 20:38:54 2026] ITS@0x000000002f020000: allocated 32768 Interrupt Collections @8e0060000 (flat, esz 2, psz 64K, shr 1)
+[Fri Jun 19 20:38:54 2026] GICv3: using LPI property table @0x00000008e0070000
+[Fri Jun 19 20:38:54 2026] GICv3: CPU0: using allocated LPI pending table @0x00000008e0080000
+[Fri Jun 19 20:38:54 2026] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[Fri Jun 19 20:38:54 2026] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[Fri Jun 19 20:38:54 2026] timer_sp804: timer clock not found: -517
+[Fri Jun 19 20:38:54 2026] timer_sp804: arm,sp804 clock not found: -2
+[Fri Jun 19 20:38:54 2026] Failed to initialize '/bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/timer@110000': -22
+[Fri Jun 19 20:38:54 2026] timer_sp804: timer clock not found: -517
+[Fri Jun 19 20:38:54 2026] timer_sp804: arm,sp804 clock not found: -2
+[Fri Jun 19 20:38:54 2026] Failed to initialize '/bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/timer@120000': -22
+[Fri Jun 19 20:38:54 2026] arch_timer: cp15 timer running at 100.00MHz (virt).
+[Fri Jun 19 20:38:54 2026] clocksource: arch_sys_counter: mask: 0x1ffffffffffffff max_cycles: 0x171024e7e0, max_idle_ns: 440795205315 ns
+[Fri Jun 19 20:38:54 2026] sched_clock: 57 bits at 100MHz, resolution 10ns, wraps every 4398046511100ns
+[Fri Jun 19 20:38:54 2026] Console: colour dummy device 80x25
+[Fri Jun 19 20:38:54 2026] printk: legacy console [hvc0] enabled
+[Fri Jun 19 20:38:54 2026] printk: legacy bootconsole [pl11] disabled
+[Fri Jun 19 20:38:54 2026] Calibrating delay loop (skipped), value calculated using timer frequency.. 200.00 BogoMIPS (lpj=400000)
+[Fri Jun 19 20:38:54 2026] pid_max: default: 32768 minimum: 301
+[Fri Jun 19 20:38:54 2026] Mount-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[Fri Jun 19 20:38:54 2026] Mountpoint-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[Fri Jun 19 20:38:54 2026] VFS: Finished mounting rootfs on nullfs
+[Fri Jun 19 20:38:54 2026] cacheinfo: Unable to detect cache hierarchy for CPU 0
+[Fri Jun 19 20:38:54 2026] xen:grant_table: Grant tables using version 1 layout
+[Fri Jun 19 20:38:54 2026] Grant table initialized
+[Fri Jun 19 20:38:54 2026] xen:events: Using FIFO-based ABI
+[Fri Jun 19 20:38:54 2026] Xen: initializing cpu0
+[Fri Jun 19 20:38:54 2026] rcu: Hierarchical SRCU implementation.
+[Fri Jun 19 20:38:54 2026] rcu: 	Max phase no-delay instances is 1000.
+[Fri Jun 19 20:38:54 2026] Timer migration: 1 hierarchy levels; 8 children per group; 1 crossnode level
+[Fri Jun 19 20:38:54 2026] EFI services will not be available.
+[Fri Jun 19 20:38:54 2026] smp: Bringing up secondary CPUs ...
+[Fri Jun 19 20:38:54 2026] Detected PIPT I-cache on CPU1
+[Fri Jun 19 20:38:54 2026] GICv3: CPU1: found redistributor 1 region 0:0x000000002f120000
+[Fri Jun 19 20:38:54 2026] GICv3: CPU1: using allocated LPI pending table @0x00000008e0090000
+[Fri Jun 19 20:38:54 2026] Xen: initializing cpu1
+[Fri Jun 19 20:38:54 2026] CPU1: Booted secondary processor 0x0000000001 [0x410fd0f0]
+[Fri Jun 19 20:38:54 2026] smp: Brought up 1 node, 2 CPUs
+[Fri Jun 19 20:38:54 2026] SMP: Total of 2 processors activated.
+[Fri Jun 19 20:38:54 2026] CPU: All CPU(s) started at EL1
+[Fri Jun 19 20:38:54 2026] CPU features: detected: 32-bit EL0 Support
+[Fri Jun 19 20:38:54 2026] CPU features: detected: 32-bit EL1 Support
+[Fri Jun 19 20:38:54 2026] CPU features: detected: PMUv3
+[Fri Jun 19 20:38:54 2026] alternatives: applying system-wide alternatives
+[Fri Jun 19 20:38:54 2026] Memory: 1807068K/2105344K available (17216K kernel code, 5230K rwdata, 14236K rodata, 12672K init, 696K bss, 262188K reserved, 32768K cma-reserved)
+[Fri Jun 19 20:38:54 2026] devtmpfs: initialized
+[Fri Jun 19 20:38:54 2026] posixtimers hash table entries: 1024 (order: 2, 16384 bytes, linear)
+[Fri Jun 19 20:38:54 2026] futex hash table entries: 512 (32768 bytes on 1 NUMA nodes, total 32 KiB, linear).
+[Fri Jun 19 20:38:54 2026] 20192 pages in range for non-PLT usage
+[Fri Jun 19 20:38:54 2026] 511712 pages in range for PLT usage
+[Fri Jun 19 20:38:54 2026] DMI: not present or invalid.
+[Fri Jun 19 20:38:54 2026] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[Fri Jun 19 20:38:55 2026] DMA: preallocated 256 KiB GFP_KERNEL pool for atomic allocations
+[Fri Jun 19 20:38:55 2026] DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[Fri Jun 19 20:38:55 2026] audit: initializing netlink subsys (disabled)
+[Fri Jun 19 20:38:55 2026] audit: type=2000 audit(0.156:1): state=initialized audit_enabled=0 res=1
+[Fri Jun 19 20:38:55 2026] thermal_sys: Registered thermal governor 'step_wise'
+[Fri Jun 19 20:38:55 2026] thermal_sys: Registered thermal governor 'power_allocator'
+[Fri Jun 19 20:38:55 2026] hw-breakpoint: found 16 breakpoint and 16 watchpoint registers.
+[Fri Jun 19 20:38:55 2026] ASID allocator initialised with 32768 entries
+[Fri Jun 19 20:38:55 2026] Serial: AMBA PL011 UART driver
+[Fri Jun 19 20:38:55 2026] 1c0a0000.serial: ttyAMA1 at MMIO 0x1c0a0000 (irq = 15, base_baud = 0) is a PL011 rev2
+[Fri Jun 19 20:38:55 2026] 1c0b0000.serial: ttyAMA2 at MMIO 0x1c0b0000 (irq = 16, base_baud = 0) is a PL011 rev2
+[Fri Jun 19 20:38:55 2026] 1c0c0000.serial: ttyAMA3 at MMIO 0x1c0c0000 (irq = 17, base_baud = 0) is a PL011 rev2
+[Fri Jun 19 20:38:55 2026] /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/clcd@1f0000: Fixed dependency cycle(s) with /panel
+[Fri Jun 19 20:38:55 2026] /panel: Fixed dependency cycle(s) with /bus@8000000/motherboard-bus@8000000/iofpga-bus@300000000/clcd@1f0000
+[Fri Jun 19 20:38:55 2026] HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+[Fri Jun 19 20:38:55 2026] HugeTLB: 0 KiB vmemmap can be freed for a 1.00 GiB page
+[Fri Jun 19 20:38:55 2026] HugeTLB: registered 32.0 MiB page size, pre-allocated 0 pages
+[Fri Jun 19 20:38:55 2026] HugeTLB: 0 KiB vmemmap can be freed for a 32.0 MiB page
+[Fri Jun 19 20:38:55 2026] HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+[Fri Jun 19 20:38:55 2026] HugeTLB: 0 KiB vmemmap can be freed for a 2.00 MiB page
+[Fri Jun 19 20:38:55 2026] HugeTLB: registered 64.0 KiB page size, pre-allocated 0 pages
+[Fri Jun 19 20:38:55 2026] HugeTLB: 0 KiB vmemmap can be freed for a 64.0 KiB page
+[Fri Jun 19 20:38:55 2026] ACPI: Interpreter disabled.
+[Fri Jun 19 20:38:55 2026] xen:balloon: Initialising balloon driver
+[Fri Jun 19 20:38:55 2026] iommu: Default domain type: Passthrough (set via kernel command line)
+[Fri Jun 19 20:38:55 2026] SCSI subsystem initialized
+[Fri Jun 19 20:38:55 2026] libata version 3.00 loaded.
+[Fri Jun 19 20:38:55 2026] usbcore: registered new interface driver usbfs
+[Fri Jun 19 20:38:55 2026] usbcore: registered new interface driver hub
+[Fri Jun 19 20:38:55 2026] usbcore: registered new device driver usb
+[Fri Jun 19 20:38:55 2026] pps_core: LinuxPPS API ver. 1 registered
+[Fri Jun 19 20:38:55 2026] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[Fri Jun 19 20:38:55 2026] PTP clock support registered
+[Fri Jun 19 20:38:55 2026] EDAC MC: Ver: 3.0.0
+[Fri Jun 19 20:38:55 2026] scmi_core: SCMI protocol bus registered
+[Fri Jun 19 20:38:55 2026] FPGA manager framework
+[Fri Jun 19 20:38:55 2026] vgaarb: loaded
+[Fri Jun 19 20:38:55 2026] clocksource: Switched to clocksource arch_sys_counter
+[Fri Jun 19 20:38:55 2026] VFS: Disk quotas dquot_6.6.0
+[Fri Jun 19 20:38:55 2026] VFS: Dquot-cache hash table entries: 512 (4096 bytes)
+[Fri Jun 19 20:38:55 2026] pnp: PnP ACPI: disabled
+[Fri Jun 19 20:38:55 2026] NET: Registered PF_INET protocol family
+[Fri Jun 19 20:38:55 2026] IP idents hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[Fri Jun 19 20:38:55 2026] tcp_listen_portaddr_hash hash table entries: 1024 (order: 2, 16384 bytes, linear)
+[Fri Jun 19 20:38:55 2026] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[Fri Jun 19 20:38:55 2026] TCP established hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[Fri Jun 19 20:38:55 2026] TCP bind hash table entries: 16384 (order: 7, 524288 bytes, linear)
+[Fri Jun 19 20:38:55 2026] TCP: Hash tables configured (established 16384 bind 16384)
+[Fri Jun 19 20:38:55 2026] UDP hash table entries: 1024 (order: 4, 65536 bytes, linear)
+[Fri Jun 19 20:38:55 2026] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[Fri Jun 19 20:38:55 2026] RPC: Registered named UNIX socket transport module.
+[Fri Jun 19 20:38:55 2026] RPC: Registered udp transport module.
+[Fri Jun 19 20:38:55 2026] RPC: Registered tcp transport module.
+[Fri Jun 19 20:38:55 2026] RPC: Registered tcp-with-tls transport module.
+[Fri Jun 19 20:38:55 2026] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[Fri Jun 19 20:38:55 2026] PCI: CLS 0 bytes, default 64
+[Fri Jun 19 20:38:55 2026] Unpacking initramfs...
+[Fri Jun 19 20:38:55 2026] kvm [1]: HYP mode not available
+[Fri Jun 19 20:38:55 2026] Initialise system trusted keyrings
+[Fri Jun 19 20:38:55 2026] workingset: timestamp_bits=42 (anon: 38) max_order=19 bucket_order=0 (anon: 0)
+[Fri Jun 19 20:38:55 2026] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[Fri Jun 19 20:38:55 2026] NFS: Registering the id_resolver key type
+[Fri Jun 19 20:38:55 2026] Key type id_resolver registered
+[Fri Jun 19 20:38:55 2026] Key type id_legacy registered
+[Fri Jun 19 20:38:55 2026] nfs4filelayout_init: NFSv4 File Layout Driver Registering...
+[Fri Jun 19 20:38:55 2026] nfs4flexfilelayout_init: NFSv4 Flexfile Layout Driver Registering...
+[Fri Jun 19 20:38:55 2026] Key type asymmetric registered
+[Fri Jun 19 20:38:55 2026] Asymmetric key parser 'x509' registered
+[Fri Jun 19 20:38:55 2026] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 243)
+[Fri Jun 19 20:38:55 2026] io scheduler mq-deadline registered
+[Fri Jun 19 20:38:55 2026] io scheduler kyber registered
+[Fri Jun 19 20:38:55 2026] io scheduler bfq registered
+[Fri Jun 19 20:38:55 2026] ledtrig-cpu: registered to indicate activity on CPUs
+[Fri Jun 19 20:38:55 2026] pci-host-generic 40000000.pci: host bridge /pci@40000000 ranges:
+[Fri Jun 19 20:38:55 2026] pci-host-generic 40000000.pci:      MEM 0x0050000000..0x005fffffff -> 0x0050000000
+[Fri Jun 19 20:38:55 2026] pci-host-generic 40000000.pci: ECAM at [mem 0x40000000-0x4fffffff] for [bus 00-ff]
+[Fri Jun 19 20:38:55 2026] pci-host-generic 40000000.pci: PCI host bridge to bus 0000:00
+[Fri Jun 19 20:38:55 2026] pci_bus 0000:00: root bus resource [bus 00-ff]
+[Fri Jun 19 20:38:55 2026] pci_bus 0000:00: root bus resource [mem 0x50000000-0x5fffffff]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:00.0: [13b5:00ba] type 00 class 0x060001 PCIe Root Complex Integrated Endpoint
+[Fri Jun 19 20:38:55 2026] pci 0000:00:00.0: BAR 0 [mem 0x00000000-0x00000fff]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:00.0: enabling Extended Tags
+[Fri Jun 19 20:38:55 2026] pci 0000:00:00.0: PME# supported from D3hot
+[Fri Jun 19 20:38:55 2026] pci 0000:00:00.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[Fri Jun 19 20:38:55 2026] pci 0000:00:01.0: [13b5:0def] type 01 class 0x060400 PCIe Root Port
+[Fri Jun 19 20:38:55 2026] pci 0000:00:01.0: BAR 0 [mem 0x00000000-0x00000fff]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:01.0: PCI bridge to [bus 00]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:01.0:   bridge window [mem 0x00000000-0x000fffff]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:01.0:   bridge window [mem 0x00000000-0x000fffff 64bit pref]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:01.0: enabling Extended Tags
+[Fri Jun 19 20:38:55 2026] pci 0000:00:01.0: PME# supported from D3hot
+[Fri Jun 19 20:38:55 2026] pci 0000:00:01.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[Fri Jun 19 20:38:55 2026] pci 0000:00:02.0: [13b5:0def] type 01 class 0x060400 PCIe Root Port
+[Fri Jun 19 20:38:55 2026] pci 0000:00:02.0: BAR 0 [mem 0x00000000-0x00000fff pref]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:02.0: PCI bridge to [bus 00]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:02.0:   bridge window [mem 0x00000000-0x000fffff]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:02.0:   bridge window [mem 0x00000000-0x000fffff 64bit pref]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:02.0: enabling Extended Tags
+[Fri Jun 19 20:38:55 2026] pci 0000:00:02.0: PME# supported from D3hot
+[Fri Jun 19 20:38:55 2026] pci 0000:00:02.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[Fri Jun 19 20:38:55 2026] pci 0000:00:03.0: [13b5:0def] type 01 class 0x060400 PCIe Root Port
+[Fri Jun 19 20:38:55 2026] pci 0000:00:03.0: BAR 0 [mem 0x00000000-0x00000fff pref]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:03.0: PCI bridge to [bus 00]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:03.0:   bridge window [mem 0x00000000-0x000fffff]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:03.0:   bridge window [mem 0x00000000-0x000fffff 64bit pref]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:03.0: enabling Extended Tags
+[Fri Jun 19 20:38:55 2026] pci 0000:00:03.0: PME# supported from D3hot
+[Fri Jun 19 20:38:55 2026] pci 0000:00:03.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[Fri Jun 19 20:38:55 2026] pci 0000:00:04.0: [13b5:0def] type 01 class 0x060400 PCIe Root Port
+[Fri Jun 19 20:38:55 2026] pci 0000:00:04.0: BAR 0 [mem 0x00000000-0x00000fff pref]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:04.0: PCI bridge to [bus 00]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:04.0:   bridge window [mem 0x00000000-0x000fffff]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:04.0:   bridge window [mem 0x00000000-0x000fffff 64bit pref]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:04.0: enabling Extended Tags
+[Fri Jun 19 20:38:55 2026] pci 0000:00:04.0: PME# supported from D3hot
+[Fri Jun 19 20:38:55 2026] pci 0000:00:04.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1e.0: [13b5:ff80] type 00 class 0xff0000 PCIe Root Complex Integrated Endpoint
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1e.0: BAR 0 [mem 0x00000000-0x0003ffff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1e.0: BAR 2 [mem 0x00000000-0x00007fff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1e.0: BAR 4 [mem 0x00000000-0x00000fff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1e.0: enabling Extended Tags
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1e.0: PME# supported from D3hot
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1e.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1e.1: [13b5:ff80] type 00 class 0xff0000 PCIe Root Complex Integrated Endpoint
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1e.1: BAR 0 [mem 0x00000000-0x0003ffff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1e.1: BAR 2 [mem 0x00000000-0x00007fff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1e.1: BAR 4 [mem 0x00000000-0x00000fff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1e.1: enabling Extended Tags
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1e.1: PME# supported from D3hot
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1e.1: Failed to add - passthrough or MSI/MSI-X might fail!
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1f.0: [0abc:aced] type 00 class 0x010601 PCIe Root Complex Integrated Endpoint
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1f.0: BAR 0 [mem 0x00000000-0x00001fff]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1f.0: BAR 1 [mem 0x00000000-0x00001fff]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1f.0: BAR 2 [mem 0x00000000-0x00000fff]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1f.0: BAR 3 [mem 0x00000000-0x00001fff]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1f.0: BAR 4 [mem 0x00000000-0x00000fff]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1f.0: BAR 5 [mem 0x00000000-0x00001fff]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1f.0: enabling Extended Tags
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1f.0: PME# supported from D3hot
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1f.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[Fri Jun 19 20:38:55 2026] pci 0000:00:01.0: bridge configuration invalid ([bus 00-00]), reconfiguring
+[Fri Jun 19 20:38:55 2026] pci 0000:00:02.0: bridge configuration invalid ([bus 00-00]), reconfiguring
+[Fri Jun 19 20:38:55 2026] pci 0000:00:03.0: bridge configuration invalid ([bus 00-00]), reconfiguring
+[Fri Jun 19 20:38:55 2026] pci 0000:00:04.0: bridge configuration invalid ([bus 00-00]), reconfiguring
+[Fri Jun 19 20:38:55 2026] pci 0000:01:00.0: [0abc:aced] type 00 class 0x010601 PCIe Endpoint
+[Fri Jun 19 20:38:55 2026] pci 0000:01:00.0: BAR 0 [mem 0x00000000-0x00001fff]
+[Fri Jun 19 20:38:55 2026] pci 0000:01:00.0: BAR 1 [mem 0x00000000-0x00001fff]
+[Fri Jun 19 20:38:55 2026] pci 0000:01:00.0: BAR 2 [mem 0x00000000-0x00000fff]
+[Fri Jun 19 20:38:55 2026] pci 0000:01:00.0: BAR 3 [mem 0x00000000-0x00001fff]
+[Fri Jun 19 20:38:55 2026] pci 0000:01:00.0: BAR 4 [mem 0x00000000-0x00000fff]
+[Fri Jun 19 20:38:55 2026] pci 0000:01:00.0: BAR 5 [mem 0x00000000-0x00001fff]
+[Fri Jun 19 20:38:55 2026] pci 0000:01:00.0: enabling Extended Tags
+[Fri Jun 19 20:38:55 2026] pci 0000:01:00.0: PME# supported from D3hot
+[Fri Jun 19 20:38:55 2026] pci 0000:01:00.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[Fri Jun 19 20:38:55 2026] pci_bus 0000:01: busn_res: [bus 01-ff] end is updated to 01
+[Fri Jun 19 20:38:55 2026] pci 0000:02:00.0: [13b5:ff80] type 00 class 0xff0000 PCIe Endpoint
+[Fri Jun 19 20:38:55 2026] pci 0000:02:00.0: BAR 0 [mem 0x00000000-0x0003ffff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:02:00.0: BAR 2 [mem 0x00000000-0x00007fff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:02:00.0: BAR 4 [mem 0x00000000-0x00000fff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:02:00.0: enabling Extended Tags
+[Fri Jun 19 20:38:55 2026] pci 0000:02:00.0: PME# supported from D3hot
+[Fri Jun 19 20:38:55 2026] pci 0000:02:00.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[Fri Jun 19 20:38:55 2026] pci 0000:02:00.4: [13b5:ff80] type 00 class 0xff0000 PCIe Endpoint
+[Fri Jun 19 20:38:55 2026] pci 0000:02:00.4: BAR 0 [mem 0x00000000-0x0003ffff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:02:00.4: BAR 2 [mem 0x00000000-0x00007fff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:02:00.4: BAR 4 [mem 0x00000000-0x00000fff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:02:00.4: enabling Extended Tags
+[Fri Jun 19 20:38:55 2026] pci 0000:02:00.4: PME# supported from D3hot
+[Fri Jun 19 20:38:55 2026] pci 0000:02:00.4: Failed to add - passthrough or MSI/MSI-X might fail!
+[Fri Jun 19 20:38:55 2026] pci_bus 0000:02: busn_res: [bus 02-ff] end is updated to 02
+[Fri Jun 19 20:38:55 2026] pci 0000:03:00.0: [13b5:0def] type 01 class 0x060400 PCIe Switch Upstream Port
+[Fri Jun 19 20:38:55 2026] pci 0000:03:00.0: BAR 0 [mem 0x00000000-0x00000fff pref]
+[Fri Jun 19 20:38:55 2026] pci 0000:03:00.0: PCI bridge to [bus 00]
+[Fri Jun 19 20:38:55 2026] pci 0000:03:00.0:   bridge window [mem 0x00000000-0x000fffff]
+[Fri Jun 19 20:38:55 2026] pci 0000:03:00.0:   bridge window [mem 0x00000000-0x000fffff 64bit pref]
+[Fri Jun 19 20:38:55 2026] pci 0000:03:00.0: enabling Extended Tags
+[Fri Jun 19 20:38:55 2026] pci 0000:03:00.0: PME# supported from D3hot
+[Fri Jun 19 20:38:55 2026] pci 0000:03:00.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[Fri Jun 19 20:38:55 2026] pci 0000:03:00.0: bridge configuration invalid ([bus 00-00]), reconfiguring
+[Fri Jun 19 20:38:55 2026] pci 0000:04:00.0: [13b5:0def] type 01 class 0x060400 PCIe Switch Downstream Port
+[Fri Jun 19 20:38:55 2026] pci 0000:04:00.0: BAR 0 [mem 0x00000000-0x00000fff pref]
+[Fri Jun 19 20:38:55 2026] pci 0000:04:00.0: PCI bridge to [bus 00]
+[Fri Jun 19 20:38:55 2026] pci 0000:04:00.0:   bridge window [mem 0x00000000-0x000fffff]
+[Fri Jun 19 20:38:55 2026] pci 0000:04:00.0:   bridge window [mem 0x00000000-0x000fffff 64bit pref]
+[Fri Jun 19 20:38:55 2026] pci 0000:04:00.0: enabling Extended Tags
+[Fri Jun 19 20:38:55 2026] pci 0000:04:00.0: PME# supported from D3hot
+[Fri Jun 19 20:38:55 2026] pci 0000:04:00.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[Fri Jun 19 20:38:55 2026] pci 0000:04:01.0: [13b5:0def] type 01 class 0x060400 PCIe Switch Downstream Port
+[Fri Jun 19 20:38:55 2026] pci 0000:04:01.0: BAR 0 [mem 0x00000000-0x00000fff pref]
+[Fri Jun 19 20:38:55 2026] pci 0000:04:01.0: PCI bridge to [bus 00]
+[Fri Jun 19 20:38:55 2026] pci 0000:04:01.0:   bridge window [mem 0x00000000-0x000fffff]
+[Fri Jun 19 20:38:55 2026] pci 0000:04:01.0:   bridge window [mem 0x00000000-0x000fffff 64bit pref]
+[Fri Jun 19 20:38:55 2026] pci 0000:04:01.0: enabling Extended Tags
+[Fri Jun 19 20:38:55 2026] pci 0000:04:01.0: PME# supported from D3hot
+[Fri Jun 19 20:38:55 2026] pci 0000:04:01.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[Fri Jun 19 20:38:55 2026] pci 0000:04:02.0: [13b5:0def] type 01 class 0x060400 PCIe Switch Downstream Port
+[Fri Jun 19 20:38:55 2026] pci 0000:04:02.0: BAR 0 [mem 0x00000000-0x00000fff pref]
+[Fri Jun 19 20:38:55 2026] pci 0000:04:02.0: PCI bridge to [bus 00]
+[Fri Jun 19 20:38:55 2026] pci 0000:04:02.0:   bridge window [mem 0x00000000-0x000fffff]
+[Fri Jun 19 20:38:55 2026] pci 0000:04:02.0:   bridge window [mem 0x00000000-0x000fffff 64bit pref]
+[Fri Jun 19 20:38:55 2026] pci 0000:04:02.0: enabling Extended Tags
+[Fri Jun 19 20:38:55 2026] pci 0000:04:02.0: PME# supported from D3hot
+[Fri Jun 19 20:38:55 2026] pci 0000:04:02.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[Fri Jun 19 20:38:55 2026] pci 0000:04:00.0: bridge configuration invalid ([bus 00-00]), reconfiguring
+[Fri Jun 19 20:38:55 2026] pci 0000:04:01.0: bridge configuration invalid ([bus 00-00]), reconfiguring
+[Fri Jun 19 20:38:55 2026] pci 0000:04:02.0: bridge configuration invalid ([bus 00-00]), reconfiguring
+[Fri Jun 19 20:38:55 2026] pci 0000:05:00.0: [0abc:aced] type 00 class 0x010601 PCIe Endpoint
+[Fri Jun 19 20:38:55 2026] pci 0000:05:00.0: BAR 0 [mem 0x00000000-0x00001fff]
+[Fri Jun 19 20:38:55 2026] pci 0000:05:00.0: BAR 1 [mem 0x00000000-0x00001fff]
+[Fri Jun 19 20:38:55 2026] pci 0000:05:00.0: BAR 2 [mem 0x00000000-0x00000fff]
+[Fri Jun 19 20:38:55 2026] pci 0000:05:00.0: BAR 3 [mem 0x00000000-0x00001fff]
+[Fri Jun 19 20:38:55 2026] pci 0000:05:00.0: BAR 4 [mem 0x00000000-0x00000fff]
+[Fri Jun 19 20:38:55 2026] pci 0000:05:00.0: BAR 5 [mem 0x00000000-0x00001fff]
+[Fri Jun 19 20:38:55 2026] pci 0000:05:00.0: enabling Extended Tags
+[Fri Jun 19 20:38:55 2026] pci 0000:05:00.0: PME# supported from D3hot
+[Fri Jun 19 20:38:55 2026] pci 0000:05:00.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[Fri Jun 19 20:38:55 2026] pci_bus 0000:05: busn_res: [bus 05-ff] end is updated to 05
+[Fri Jun 19 20:38:55 2026] pci 0000:06:00.0: [13b5:ff80] type 00 class 0xff0000 PCIe Endpoint
+[Fri Jun 19 20:38:55 2026] pci 0000:06:00.0: BAR 0 [mem 0x00000000-0x0003ffff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:06:00.0: BAR 2 [mem 0x00000000-0x00007fff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:06:00.0: BAR 4 [mem 0x00000000-0x00000fff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:06:00.0: enabling Extended Tags
+[Fri Jun 19 20:38:55 2026] pci 0000:06:00.0: PME# supported from D3hot
+[Fri Jun 19 20:38:55 2026] pci 0000:06:00.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[Fri Jun 19 20:38:55 2026] pci 0000:06:00.7: [13b5:ff80] type 00 class 0xff0000 PCIe Endpoint
+[Fri Jun 19 20:38:55 2026] pci 0000:06:00.7: BAR 0 [mem 0x00000000-0x0003ffff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:06:00.7: BAR 2 [mem 0x00000000-0x00007fff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:06:00.7: BAR 4 [mem 0x00000000-0x00000fff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:06:00.7: enabling Extended Tags
+[Fri Jun 19 20:38:55 2026] pci 0000:06:00.7: PME# supported from D3hot
+[Fri Jun 19 20:38:55 2026] pci 0000:06:00.7: Failed to add - passthrough or MSI/MSI-X might fail!
+[Fri Jun 19 20:38:55 2026] pci_bus 0000:06: busn_res: [bus 06-ff] end is updated to 06
+[Fri Jun 19 20:38:55 2026] pci 0000:07:00.0: [13b5:ff80] type 00 class 0xff0000 PCIe Endpoint
+[Fri Jun 19 20:38:55 2026] pci 0000:07:00.0: BAR 0 [mem 0x00000000-0x0003ffff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:07:00.0: BAR 2 [mem 0x00000000-0x00007fff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:07:00.0: BAR 4 [mem 0x00000000-0x00000fff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:07:00.0: enabling Extended Tags
+[Fri Jun 19 20:38:55 2026] pci 0000:07:00.0: PME# supported from D3hot
+[Fri Jun 19 20:38:55 2026] pci 0000:07:00.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[Fri Jun 19 20:38:55 2026] pci 0000:07:00.3: [13b5:ff80] type 00 class 0xff0000 PCIe Endpoint
+[Fri Jun 19 20:38:55 2026] pci 0000:07:00.3: BAR 0 [mem 0x00000000-0x0003ffff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:07:00.3: BAR 2 [mem 0x00000000-0x00007fff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:07:00.3: BAR 4 [mem 0x00000000-0x00000fff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:07:00.3: enabling Extended Tags
+[Fri Jun 19 20:38:55 2026] pci 0000:07:00.3: PME# supported from D3hot
+[Fri Jun 19 20:38:55 2026] pci 0000:07:00.3: Failed to add - passthrough or MSI/MSI-X might fail!
+[Fri Jun 19 20:38:55 2026] pci_bus 0000:07: busn_res: [bus 07-ff] end is updated to 07
+[Fri Jun 19 20:38:55 2026] pci_bus 0000:04: busn_res: [bus 04-ff] end is updated to 07
+[Fri Jun 19 20:38:55 2026] pci_bus 0000:03: busn_res: [bus 03-ff] end is updated to 07
+[Fri Jun 19 20:38:55 2026] pci 0000:08:00.0: [13b5:ff80] type 00 class 0xff0000 PCIe Endpoint
+[Fri Jun 19 20:38:55 2026] pci 0000:08:00.0: BAR 0 [mem 0x00000000-0x0003ffff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:08:00.0: BAR 2 [mem 0x00000000-0x00007fff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:08:00.0: BAR 4 [mem 0x00000000-0x00000fff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:08:00.0: enabling Extended Tags
+[Fri Jun 19 20:38:55 2026] pci 0000:08:00.0: PME# supported from D3hot
+[Fri Jun 19 20:38:55 2026] pci 0000:08:00.0: Failed to add - passthrough or MSI/MSI-X might fail!
+[Fri Jun 19 20:38:55 2026] pci 0000:08:00.1: [13b5:ff80] type 00 class 0xff0000 PCIe Endpoint
+[Fri Jun 19 20:38:55 2026] pci 0000:08:00.1: BAR 0 [mem 0x00000000-0x0003ffff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:08:00.1: BAR 2 [mem 0x00000000-0x00007fff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:08:00.1: BAR 4 [mem 0x00000000-0x00000fff 64bit]
+[Fri Jun 19 20:38:55 2026] pci 0000:08:00.1: enabling Extended Tags
+[Fri Jun 19 20:38:55 2026] pci 0000:08:00.1: PME# supported from D3hot
+[Fri Jun 19 20:38:55 2026] pci 0000:08:00.1: Failed to add - passthrough or MSI/MSI-X might fail!
+[Fri Jun 19 20:38:55 2026] pci_bus 0000:08: busn_res: [bus 08-ff] end is updated to 08
+[Fri Jun 19 20:38:55 2026] pci 0000:00:01.0: bridge window [mem 0x50000000-0x500fffff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:00:02.0: bridge window [mem 0x50100000-0x501fffff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:00:03.0: bridge window [mem 0x50200000-0x506fffff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:00:04.0: bridge window [mem 0x50700000-0x507fffff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1e.0: BAR 0 [mem 0x50800000-0x5083ffff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1e.1: BAR 0 [mem 0x50840000-0x5087ffff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1e.0: BAR 2 [mem 0x50880000-0x50887fff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1e.1: BAR 2 [mem 0x50888000-0x5088ffff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1f.0: BAR 0 [mem 0x50890000-0x50891fff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1f.0: BAR 1 [mem 0x50892000-0x50893fff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1f.0: BAR 3 [mem 0x50894000-0x50895fff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1f.0: BAR 5 [mem 0x50896000-0x50897fff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:00:01.0: BAR 0 [mem 0x50898000-0x50898fff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:00:02.0: BAR 0 [mem 0x50899000-0x50899fff pref]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:00:03.0: BAR 0 [mem 0x5089a000-0x5089afff pref]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:00:04.0: BAR 0 [mem 0x5089b000-0x5089bfff pref]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1e.0: BAR 4 [mem 0x5089c000-0x5089cfff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1e.1: BAR 4 [mem 0x5089d000-0x5089dfff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1f.0: BAR 2 [mem 0x5089e000-0x5089efff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:00:1f.0: BAR 4 [mem 0x5089f000-0x5089ffff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:01:00.0: BAR 0 [mem 0x50000000-0x50001fff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:01:00.0: BAR 1 [mem 0x50002000-0x50003fff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:01:00.0: BAR 3 [mem 0x50004000-0x50005fff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:01:00.0: BAR 5 [mem 0x50006000-0x50007fff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:01:00.0: BAR 2 [mem 0x50008000-0x50008fff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:01:00.0: BAR 4 [mem 0x50009000-0x50009fff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:00:01.0: PCI bridge to [bus 01]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:01.0:   bridge window [mem 0x50000000-0x500fffff]
+[Fri Jun 19 20:38:55 2026] pci 0000:02:00.0: BAR 0 [mem 0x50100000-0x5013ffff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:02:00.4: BAR 0 [mem 0x50140000-0x5017ffff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:02:00.0: BAR 2 [mem 0x50180000-0x50187fff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:02:00.4: BAR 2 [mem 0x50188000-0x5018ffff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:02:00.0: BAR 4 [mem 0x50190000-0x50190fff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:02:00.4: BAR 4 [mem 0x50191000-0x50191fff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:00:02.0: PCI bridge to [bus 02]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:02.0:   bridge window [mem 0x50100000-0x501fffff]
+[Fri Jun 19 20:38:55 2026] pci 0000:03:00.0: bridge window [mem 0x50200000-0x505fffff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:03:00.0: BAR 0 [mem 0x50600000-0x50600fff pref]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:04:00.0: bridge window [mem 0x50200000-0x502fffff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:04:01.0: bridge window [mem 0x50300000-0x503fffff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:04:02.0: bridge window [mem 0x50400000-0x504fffff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:04:00.0: BAR 0 [mem 0x50500000-0x50500fff pref]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:04:01.0: BAR 0 [mem 0x50501000-0x50501fff pref]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:04:02.0: BAR 0 [mem 0x50502000-0x50502fff pref]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:05:00.0: BAR 0 [mem 0x50200000-0x50201fff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:05:00.0: BAR 1 [mem 0x50202000-0x50203fff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:05:00.0: BAR 3 [mem 0x50204000-0x50205fff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:05:00.0: BAR 5 [mem 0x50206000-0x50207fff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:05:00.0: BAR 2 [mem 0x50208000-0x50208fff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:05:00.0: BAR 4 [mem 0x50209000-0x50209fff]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:04:00.0: PCI bridge to [bus 05]
+[Fri Jun 19 20:38:55 2026] pci 0000:04:00.0:   bridge window [mem 0x50200000-0x502fffff]
+[Fri Jun 19 20:38:55 2026] pci 0000:06:00.0: BAR 0 [mem 0x50300000-0x5033ffff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:06:00.7: BAR 0 [mem 0x50340000-0x5037ffff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:06:00.0: BAR 2 [mem 0x50380000-0x50387fff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:06:00.7: BAR 2 [mem 0x50388000-0x5038ffff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:06:00.0: BAR 4 [mem 0x50390000-0x50390fff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:06:00.7: BAR 4 [mem 0x50391000-0x50391fff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:04:01.0: PCI bridge to [bus 06]
+[Fri Jun 19 20:38:55 2026] pci 0000:04:01.0:   bridge window [mem 0x50300000-0x503fffff]
+[Fri Jun 19 20:38:55 2026] pci 0000:07:00.0: BAR 0 [mem 0x50400000-0x5043ffff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:07:00.3: BAR 0 [mem 0x50440000-0x5047ffff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:07:00.0: BAR 2 [mem 0x50480000-0x50487fff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:07:00.3: BAR 2 [mem 0x50488000-0x5048ffff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:07:00.0: BAR 4 [mem 0x50490000-0x50490fff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:07:00.3: BAR 4 [mem 0x50491000-0x50491fff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:04:02.0: PCI bridge to [bus 07]
+[Fri Jun 19 20:38:55 2026] pci 0000:04:02.0:   bridge window [mem 0x50400000-0x504fffff]
+[Fri Jun 19 20:38:55 2026] pci 0000:03:00.0: PCI bridge to [bus 04-07]
+[Fri Jun 19 20:38:55 2026] pci 0000:03:00.0:   bridge window [mem 0x50200000-0x505fffff]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:03.0: PCI bridge to [bus 03-07]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:03.0:   bridge window [mem 0x50200000-0x506fffff]
+[Fri Jun 19 20:38:55 2026] pci 0000:08:00.0: BAR 0 [mem 0x50700000-0x5073ffff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:08:00.1: BAR 0 [mem 0x50740000-0x5077ffff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:08:00.0: BAR 2 [mem 0x50780000-0x50787fff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:08:00.1: BAR 2 [mem 0x50788000-0x5078ffff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:08:00.0: BAR 4 [mem 0x50790000-0x50790fff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:08:00.1: BAR 4 [mem 0x50791000-0x50791fff 64bit]: assigned
+[Fri Jun 19 20:38:55 2026] pci 0000:00:04.0: PCI bridge to [bus 08]
+[Fri Jun 19 20:38:55 2026] pci 0000:00:04.0:   bridge window [mem 0x50700000-0x507fffff]
+[Fri Jun 19 20:38:55 2026] pci_bus 0000:00: resource 4 [mem 0x50000000-0x5fffffff]
+[Fri Jun 19 20:38:55 2026] pci_bus 0000:01: resource 1 [mem 0x50000000-0x500fffff]
+[Fri Jun 19 20:38:55 2026] pci_bus 0000:02: resource 1 [mem 0x50100000-0x501fffff]
+[Fri Jun 19 20:38:55 2026] pci_bus 0000:03: resource 1 [mem 0x50200000-0x506fffff]
+[Fri Jun 19 20:38:55 2026] pci_bus 0000:04: resource 1 [mem 0x50200000-0x505fffff]
+[Fri Jun 19 20:38:55 2026] pci_bus 0000:05: resource 1 [mem 0x50200000-0x502fffff]
+[Fri Jun 19 20:38:55 2026] pci_bus 0000:06: resource 1 [mem 0x50300000-0x503fffff]
+[Fri Jun 19 20:38:55 2026] pci_bus 0000:07: resource 1 [mem 0x50400000-0x504fffff]
+[Fri Jun 19 20:38:55 2026] pci_bus 0000:08: resource 1 [mem 0x50700000-0x507fffff]
+[Fri Jun 19 20:38:56 2026] xen:xen_evtchn: Event-channel device installed
+[Fri Jun 19 20:38:56 2026] Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+[Fri Jun 19 20:38:56 2026] msm_serial: driver initialized
+[Fri Jun 19 20:38:56 2026] SuperH (H)SCI(F) driver initialized
+[Fri Jun 19 20:38:56 2026] STM32 USART driver initialized
+[Fri Jun 19 20:38:56 2026] arm-smmu-v3 2b400000.iommu: oas 48-bit (features 0x00781fef)
+[Fri Jun 19 20:38:56 2026] arm-smmu-v3 2b400000.iommu: allocated 65536 entries for cmdq
+[Fri Jun 19 20:38:56 2026] arm-smmu-v3 2b400000.iommu: allocated 32768 entries for evtq
+[Fri Jun 19 20:38:56 2026] arm-smmu-v3 2b400000.iommu: 2-level strtab only covers 25/32 bits of SID
+[Fri Jun 19 20:38:56 2026] pci 0000:00:00.0: Adding to iommu group 0
+[Fri Jun 19 20:38:56 2026] pci 0000:00:01.0: Adding to iommu group 1
+[Fri Jun 19 20:38:56 2026] pci 0000:00:02.0: Adding to iommu group 2
+[Fri Jun 19 20:38:56 2026] pci 0000:00:03.0: Adding to iommu group 3
+[Fri Jun 19 20:38:56 2026] pci 0000:00:04.0: Adding to iommu group 4
+[Fri Jun 19 20:38:56 2026] pci 0000:00:1e.0: Adding to iommu group 5
+[Fri Jun 19 20:38:56 2026] pci 0000:00:1e.1: Adding to iommu group 5
+[Fri Jun 19 20:38:56 2026] pci 0000:00:1f.0: Adding to iommu group 6
+[Fri Jun 19 20:38:56 2026] pci 0000:01:00.0: Adding to iommu group 1
+[Fri Jun 19 20:38:56 2026] pci 0000:02:00.0: Adding to iommu group 2
+[Fri Jun 19 20:38:56 2026] pci 0000:02:00.4: Adding to iommu group 2
+[Fri Jun 19 20:38:56 2026] pci 0000:03:00.0: Adding to iommu group 3
+[Fri Jun 19 20:38:56 2026] pci 0000:04:00.0: Adding to iommu group 3
+[Fri Jun 19 20:38:56 2026] pci 0000:04:01.0: Adding to iommu group 3
+[Fri Jun 19 20:38:56 2026] pci 0000:04:02.0: Adding to iommu group 3
+[Fri Jun 19 20:38:56 2026] pci 0000:05:00.0: Adding to iommu group 3
+[Fri Jun 19 20:38:56 2026] pci 0000:06:00.0: Adding to iommu group 3
+[Fri Jun 19 20:38:56 2026] pci 0000:06:00.7: Adding to iommu group 3
+[Fri Jun 19 20:38:56 2026] pci 0000:07:00.0: Adding to iommu group 3
+[Fri Jun 19 20:38:56 2026] pci 0000:07:00.3: Adding to iommu group 3
+[Fri Jun 19 20:38:56 2026] pci 0000:08:00.0: Adding to iommu group 4
+[Fri Jun 19 20:38:56 2026] pci 0000:08:00.1: Adding to iommu group 4
+[Fri Jun 19 20:38:57 2026] loop: module loaded
+[Fri Jun 19 20:38:57 2026] virtio_blk virtio0: 1/0/0 default/read/poll queues
+[Fri Jun 19 20:38:57 2026] virtio_blk virtio0: [vda] 524288 512-byte logical blocks (268 MB/256 MiB)
+[Fri Jun 19 20:38:57 2026] Invalid max_queues (4), will use default max: 2.
+[Fri Jun 19 20:38:57 2026] basic-mmio-gpio: Failed to locate of_node [id: -2]
+[Fri Jun 19 20:38:57 2026] basic-mmio-gpio: Failed to locate of_node [id: -2]
+[Fri Jun 19 20:38:57 2026] basic-mmio-gpio: Failed to locate of_node [id: -2]
+[Fri Jun 19 20:38:57 2026] megasas: 07.734.00.00-rc1
+[Fri Jun 19 20:38:57 2026] ahci 0000:00:1f.0: enabling device (0000 -> 0002)
+[Fri Jun 19 20:38:57 2026] ahci 0000:00:1f.0: AHCI vers 0001.0301, 32 command slots, 6 Gbps, SATA mode
+[Fri Jun 19 20:38:57 2026] ahci 0000:00:1f.0: 1/1 ports implemented (port mask 0x1)
+[Fri Jun 19 20:38:57 2026] ahci 0000:00:1f.0: flags: 64bit ncq only 
+[Fri Jun 19 20:38:57 2026] scsi host0: ahci
+[Fri Jun 19 20:38:57 2026] ata1: SATA max UDMA/133 abar m8192@0x50896000 port 0x50896100 irq 26 lpm-pol 1
+[Fri Jun 19 20:38:57 2026] pci 0000:00:01.0: enabling device (0000 -> 0002)
+[Fri Jun 19 20:38:57 2026] ahci 0000:01:00.0: enabling device (0000 -> 0002)
+[Fri Jun 19 20:38:57 2026] ahci 0000:01:00.0: AHCI vers 0001.0301, 32 command slots, 6 Gbps, SATA mode
+[Fri Jun 19 20:38:57 2026] ahci 0000:01:00.0: 1/1 ports implemented (port mask 0x1)
+[Fri Jun 19 20:38:57 2026] ahci 0000:01:00.0: flags: 64bit ncq only 
+[Fri Jun 19 20:38:57 2026] scsi host1: ahci
+[Fri Jun 19 20:38:57 2026] ata2: SATA max UDMA/133 abar m8192@0x50006000 port 0x50006100 irq 27 lpm-pol 1
+[Fri Jun 19 20:38:57 2026] pci 0000:00:03.0: enabling device (0000 -> 0002)
+[Fri Jun 19 20:38:57 2026] pci 0000:03:00.0: enabling device (0000 -> 0002)
+[Fri Jun 19 20:38:57 2026] pci 0000:04:00.0: enabling device (0000 -> 0002)
+[Fri Jun 19 20:38:57 2026] ahci 0000:05:00.0: enabling device (0000 -> 0002)
+[Fri Jun 19 20:38:57 2026] ahci 0000:05:00.0: AHCI vers 0001.0301, 32 command slots, 6 Gbps, SATA mode
+[Fri Jun 19 20:38:57 2026] ahci 0000:05:00.0: 1/1 ports implemented (port mask 0x1)
+[Fri Jun 19 20:38:57 2026] ahci 0000:05:00.0: flags: 64bit ncq only 
+[Fri Jun 19 20:38:57 2026] scsi host2: ahci
+[Fri Jun 19 20:38:57 2026] ata3: SATA max UDMA/133 abar m8192@0x50206000 port 0x50206100 irq 28 lpm-pol 1
+[Fri Jun 19 20:38:57 2026] physmap-flash 8000000.flash: physmap platform flash device: [mem 0x08000000-0x0bffffff]
+[Fri Jun 19 20:38:57 2026] 8000000.flash: Found 2 x16 devices at 0x0 in 32-bit bank. Manufacturer ID 0x000089 Chip ID 0x000018
+[Fri Jun 19 20:38:57 2026] Intel/Sharp Extended Query Table at 0x0031
+[Fri Jun 19 20:38:57 2026] Intel/Sharp Extended Query Table at 0x0031
+[Fri Jun 19 20:38:57 2026] Using buffer write method
+[Fri Jun 19 20:38:57 2026] erase region 0: offset=0x0,size=0x40000,blocks=256
+[Fri Jun 19 20:38:57 2026] physmap-flash 8000000.flash: physmap platform flash device: [mem 0x0c000000-0x0fffffff]
+[Fri Jun 19 20:38:57 2026] 8000000.flash: Found 2 x16 devices at 0x0 in 32-bit bank. Manufacturer ID 0x000089 Chip ID 0x000018
+[Fri Jun 19 20:38:57 2026] Intel/Sharp Extended Query Table at 0x0031
+[Fri Jun 19 20:38:57 2026] Intel/Sharp Extended Query Table at 0x0031
+[Fri Jun 19 20:38:57 2026] Using buffer write method
+[Fri Jun 19 20:38:57 2026] erase region 0: offset=0x0,size=0x40000,blocks=256
+[Fri Jun 19 20:38:57 2026] Concatenating MTD devices:
+[Fri Jun 19 20:38:57 2026] (0): "8000000.flash"
+[Fri Jun 19 20:38:57 2026] (1): "8000000.flash"
+[Fri Jun 19 20:38:57 2026] into device "8000000.flash"
+[Fri Jun 19 20:38:57 2026] ata1: SATA link down (SStatus 0 SControl 300)
+[Fri Jun 19 20:38:57 2026] ata2: SATA link down (SStatus 0 SControl 300)
+[Fri Jun 19 20:38:57 2026] ata3: SATA link down (SStatus 0 SControl 300)
+[Fri Jun 19 20:39:38 2026] Freeing initrd memory: 95016K
+[Fri Jun 19 20:39:38 2026] tun: Universal TUN/TAP device driver, 1.6
+[Fri Jun 19 20:39:38 2026] xen_netfront: Initialising Xen virtual ethernet driver
+[Fri Jun 19 20:39:38 2026] VFIO - User Level meta-driver version: 0.3
+[Fri Jun 19 20:39:38 2026] usbcore: registered new interface driver usb-storage
+[Fri Jun 19 20:39:38 2026] rtc-pl031 1c170000.rtc: registered as rtc0
+[Fri Jun 19 20:39:38 2026] rtc-pl031 1c170000.rtc: setting system clock to 2026-06-19T20:39:38 UTC (1781901578)
+[Fri Jun 19 20:39:38 2026] i2c_dev: i2c /dev entries driver
+[Fri Jun 19 20:39:38 2026] sp805-wdt 1c0f0000.watchdog: registration successful
+[Fri Jun 19 20:39:38 2026] mmci-pl18x 1c050000.mmc: Got CD GPIO
+[Fri Jun 19 20:39:38 2026] mmci-pl18x 1c050000.mmc: Got WP GPIO
+[Fri Jun 19 20:39:38 2026] mmci-pl18x 1c050000.mmc: mmc0: PL180 manf 41 rev0 at 0x1c050000 irq 34,35 (pio)
+[Fri Jun 19 20:39:38 2026] SMCCC: SOC_ID: ARCH_SOC_ID not implemented, skipping ....
+[Fri Jun 19 20:39:38 2026] usbcore: registered new interface driver usbhid
+[Fri Jun 19 20:39:38 2026] usbhid: USB HID core driver
+[Fri Jun 19 20:39:38 2026] NET: Registered PF_INET6 protocol family
+[Fri Jun 19 20:39:38 2026] Segment Routing with IPv6
+[Fri Jun 19 20:39:38 2026] In-situ OAM (IOAM) with IPv6
+[Fri Jun 19 20:39:38 2026] NET: Registered PF_PACKET protocol family
+[Fri Jun 19 20:39:38 2026] Key type dns_resolver registered
+[Fri Jun 19 20:39:39 2026] input: AT Raw Set 2 keyboard as /devices/platform/bus@8000000/bus@8000000:motherboard-bus@8000000/bus@8000000:motherboard-bus@8000000:iofpga-bus@300000000/1c060000.kmi/serio0/input/input0
+[Fri Jun 19 20:39:39 2026] registered taskstats version 1
+[Fri Jun 19 20:39:39 2026] Loading compiled-in X.509 certificates
+[Fri Jun 19 20:39:39 2026] Demotion targets for Node 0: null
+[Fri Jun 19 20:39:39 2026] pcieport 0000:00:02.0: enabling device (0000 -> 0002)
+[Fri Jun 19 20:39:39 2026] pcieport 0000:00:04.0: enabling device (0000 -> 0002)
+[Fri Jun 19 20:39:39 2026] pcieport 0000:04:01.0: enabling device (0000 -> 0002)
+[Fri Jun 19 20:39:39 2026] pcieport 0000:04:02.0: enabling device (0000 -> 0002)
+[Fri Jun 19 20:39:39 2026] clk: Not disabling unused clocks
+[Fri Jun 19 20:39:39 2026] PM: genpd: Disabling unused power domains
+[Fri Jun 19 20:39:39 2026] Freeing unused kernel memory: 12672K
+[Fri Jun 19 20:39:39 2026] Run /init as init process
+[Fri Jun 19 20:39:39 2026]   with arguments:
+[Fri Jun 19 20:39:39 2026]     /init
+[Fri Jun 19 20:39:39 2026]   with environment:
+[Fri Jun 19 20:39:39 2026]     HOME=/
+[Fri Jun 19 20:39:39 2026]     TERM=linux
+[Fri Jun 19 20:39:41 2026] random: crng init done
+[Fri Jun 19 20:39:41 2026] input: PS/2 Generic Mouse as /devices/platform/bus@8000000/bus@8000000:motherboard-bus@8000000/bus@8000000:motherboard-bus@8000000:iofpga-bus@300000000/1c070000.kmi/serio1/input/input2

@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "sessions": 4,
+  "xen_trials": 72,
+  "native_trials": 18,
+  "raw_flow_pairs": 477,
+  "numeric_checks": 55086,
+  "control_readbacks": 360,
+  "raw_counter_snapshots": 144,
+  "udp_sender_intervals": 12960,
+  "udp_sender_intervals_outside_2pct": 0,
+  "qualified_xen_udp": 54,
+  "tcp_tx_drift": 15,
+  "generator_boots": 1,
+  "matched_xen_contracts": 1
+}

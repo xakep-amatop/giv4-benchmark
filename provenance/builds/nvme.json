@@ -1,0 +1,7 @@
+{
+  "source_commit": "aec76182a69a2d6661f41d884b22eb5ed1027bfc",
+  "build_id": "6be58ef2e08c790ee539cdd950df3a0831b04065",
+  "uncommitted_patch_bytes": 0,
+  "build_id_verified_against": "original benchmark xen-syms GNU build-id and all selected xl-info snapshots",
+  "source_files": "Exact git blobs for the tested commit"
+}

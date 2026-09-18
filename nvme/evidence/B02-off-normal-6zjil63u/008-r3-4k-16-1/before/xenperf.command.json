@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "xenperf",
+    "-f"
+  ],
+  "before": {
+    "utc": "2026-09-10T17:36:16Z",
+    "monotonic_ns": 1691872327811
+  },
+  "after": {
+    "utc": "2026-09-10T17:36:16Z",
+    "monotonic_ns": 1691873710787
+  },
+  "returncode": 0
+}

@@ -1,0 +1,71 @@
+{
+  "event": "result",
+  "begin": 3235.865591976,
+  "end": 3237.967219109,
+  "flows": [
+    {
+      "flow": {
+        "id": 5,
+        "src_port": 40005,
+        "dst_port": 9005,
+        "irq_cpu": 5,
+        "server_cpu": 5,
+        "gen_cpu": 13,
+        "queue": 12,
+        "irq": 94
+      },
+      "argv": [
+        "iperf3",
+        "-4",
+        "-c",
+        "172.31.17.191",
+        "-B",
+        "172.31.18.51",
+        "-p",
+        "9005",
+        "--cport",
+        "40005",
+        "-t",
+        "2",
+        "-i",
+        "1",
+        "-J",
+        "--get-server-output",
+        "--connect-timeout",
+        "5000",
+        "--snd-timeout",
+        "10000",
+        "-u",
+        "-b",
+        "100M",
+        "-l",
+        "64",
+        "-w",
+        "4M"
+      ],
+      "launched": 3235.865631328,
+      "rc": 0,
+      "stdout": "{\n\t\"start\":\t{\n\t\t\"connected\":\t[{\n\t\t\t\t\"socket\":\t5,\n\t\t\t\t\"local_host\":\t\"172.31.18.51\",\n\t\t\t\t\"local_port\":\t40005,\n\t\t\t\t\"remote_host\":\t\"172.31.17.191\",\n\t\t\t\t\"remote_port\":\t9005\n\t\t\t}],\n\t\t\"version\":\t\"iperf 3.18\",\n\t\t\"system_info\":\t\"Linux ip-172-31-18-51 6.12.107+deb13-cloud-arm64 #1 SMP Debian 6.12.107-1 (2026-08-29) aarch64\",\n\t\t\"timestamp\":\t{\n\t\t\t\"time\":\t\"Fri, 18 Sep 2026 14:23:37 GMT\",\n\t\t\t\"timesecs\":\t1789741417\n\t\t},\n\t\t\"connecting_to\":\t{\n\t\t\t\"host\":\t\"172.31.17.191\",\n\t\t\t\"port\":\t9005\n\t\t},\n\t\t\"cookie\":\t\"znvvft3xohefayhotlksmt4td3uvh6jwecqa\",\n\t\t\"target_bitrate\":\t100000000,\n\t\t\"fq_rate\":\t0,\n\t\t\"sock_bufsize\":\t4194304,\n\t\t\"sndbuf_actual\":\t8388608,\n\t\t\"rcvbuf_actual\":\t8388608,\n\t\t\"test_start\":\t{\n\t\t\t\"protocol\":\t\"UDP\",\n\t\t\t\"num_streams\":\t1,\n\t\t\t\"blksize\":\t64,\n\t\t\t\"omit\":\t0,\n\t\t\t\"duration\":\t2,\n\t\t\t\"bytes\":\t0,\n\t\t\t\"blocks\":\t0,\n\t\t\t\"reverse\":\t0,\n\t\t\t\"tos\":\t0,\n\t\t\t\"target_bitrate\":\t100000000,\n\t\t\t\"bidir\":\t0,\n\t\t\t\"fqrate\":\t0,\n\t\t\t\"interval\":\t1\n\t\t}\n\t},\n\t\"intervals\":\t[{\n\t\t\t\"streams\":\t[{\n\t\t\t\t\t\"socket\":\t5,\n\t\t\t\t\t\"start\":\t0,\n\t\t\t\t\t\"end\":\t1.00031,\n\t\t\t\t\t\"seconds\":\t1.000309944152832,\n\t\t\t\t\t\"bytes\":\t12503808,\n\t\t\t\t\t\"bits_per_second\":\t99999469.749064967,\n\t\t\t\t\t\"packets\":\t195372,\n\t\t\t\t\t\"omitted\":\tfalse,\n\t\t\t\t\t\"sender\":\ttrue\n\t\t\t\t}],\n\t\t\t\"sum\":\t{\n\t\t\t\t\"start\":\t0,\n\t\t\t\t\"end\":\t1.00031,\n\t\t\t\t\"seconds\":\t1.000309944152832,\n\t\t\t\t\"bytes\":\t12503808,\n\t\t\t\t\"bits_per_second\":\t99999469.749064967,\n\t\t\t\t\"packets\":\t195372,\n\t\t\t\t\"omitted\":\tfalse,\n\t\t\t\t\"sender\":\ttrue\n\t\t\t}\n\t\t}, {\n\t\t\t\"streams\":\t[{\n\t\t\t\t\t\"socket\":\t5,\n\t\t\t\t\t\"start\":\t1.00031,\n\t\t\t\t\t\"end\":\t2.000453,\n\t\t\t\t\t\"seconds\":\t1.0001430511474609,\n\t\t\t\t\t\"bytes\":\t12500032,\n\t\t\t\t\t\"bits_per_second\":\t99985952.89470844,\n\t\t\t\t\t\"packets\":\t195313,\n\t\t\t\t\t\"omitted\":\tfalse,\n\t\t\t\t\t\"sender\":\ttrue\n\t\t\t\t}],\n\t\t\t\"sum\":\t{\n\t\t\t\t\"start\":\t1.00031,\n\t\t\t\t\"end\":\t2.000453,\n\t\t\t\t\"seconds\":\t1.0001430511474609,\n\t\t\t\t\"bytes\":\t12500032,\n\t\t\t\t\"bits_per_second\":\t99985952.89470844,\n\t\t\t\t\"packets\":\t195313,\n\t\t\t\t\"omitted\":\tfalse,\n\t\t\t\t\"sender\":\ttrue\n\t\t\t}\n\t\t}],\n\t\"end\":\t{\n\t\t\"streams\":\t[{\n\t\t\t\t\"udp\":\t{\n\t\t\t\t\t\"socket\":\t5,\n\t\t\t\t\t\"start\":\t0,\n\t\t\t\t\t\"end\":\t2.000453,\n\t\t\t\t\t\"seconds\":\t2.000453,\n\t\t\t\t\t\"bytes\":\t25003840,\n\t\t\t\t\t\"bits_per_second\":\t99992711.6508111,\n\t\t\t\t\t\"jitter_ms\":\t0.001830861943200305,\n\t\t\t\t\t\"lost_packets\":\t0,\n\t\t\t\t\t\"packets\":\t390685,\n\t\t\t\t\t\"lost_percent\":\t0,\n\t\t\t\t\t\"out_of_order\":\t0,\n\t\t\t\t\t\"sender\":\ttrue\n\t\t\t\t}\n\t\t\t}],\n\t\t\"sum\":\t{\n\t\t\t\"start\":\t0,\n\t\t\t\"end\":\t2.000523,\n\t\t\t\"seconds\":\t2.000523,\n\t\t\t\"bytes\":\t25003840,\n\t\t\t\"bits_per_second\":\t99992711.6508111,\n\t\t\t\"jitter_ms\":\t0.001830861943200305,\n\t\t\t\"lost_packets\":\t0,\n\t\t\t\"packets\":\t390685,\n\t\t\t\"lost_percent\":\t0,\n\t\t\t\"sender\":\ttrue\n\t\t},\n\t\t\"sum_sent\":\t{\n\t\t\t\"start\":\t0,\n\t\t\t\"end\":\t2.000453,\n\t\t\t\"seconds\":\t2.000453,\n\t\t\t\"bytes\":\t25003840,\n\t\t\t\"bits_per_second\":\t99992711.6508111,\n\t\t\t\"jitter_ms\":\t0,\n\t\t\t\"lost_packets\":\t0,\n\t\t\t\"packets\":\t390685,\n\t\t\t\"lost_percent\":\t0,\n\t\t\t\"sender\":\ttrue\n\t\t},\n\t\t\"sum_received\":\t{\n\t\t\t\"start\":\t0,\n\t\t\t\"end\":\t2.000523,\n\t\t\t\"seconds\":\t2.000523,\n\t\t\t\"bytes\":\t25003840,\n\t\t\t\"bits_per_second\":\t99989212.820847362,\n\t\t\t\"jitter_ms\":\t0.001830861943200305,\n\t\t\t\"lost_packets\":\t0,\n\t\t\t\"packets\":\t390685,\n\t\t\t\"lost_percent\":\t0,\n\t\t\t\"sender\":\tfalse\n\t\t},\n\t\t\"cpu_utilization_percent\":\t{\n\t\t\t\"host_total\":\t18.750390462372422,\n\t\t\t\"host_user\":\t2.8482137189860426,\n\t\t\t\"host_system\":\t15.902176743386379,\n\t\t\t\"remote_total\":\t21.293389191947924,\n\t\t\t\"remote_user\":\t7.03704573844792,\n\t\t\t\"remote_system\":\t14.256293466671533\n\t\t}\n\t},\n\t\"server_output_json\":\t{\n\t\t\"start\":\t{\n\t\t\t\"connected\":\t[{\n\t\t\t\t\t\"socket\":\t5,\n\t\t\t\t\t\"local_host\":\t\"172.31.17.191\",\n\t\t\t\t\t\"local_port\":\t9005,\n\t\t\t\t\t\"remote_host\":\t\"172.31.18.51\",\n\t\t\t\t\t\"remote_port\":\t40005\n\t\t\t\t}],\n\t\t\t\"version\":\t\"iperf 3.18\",\n\t\t\t\"system_info\":\t\"Linux ip-172-31-17-191 6.12.107+deb13-cloud-arm64 #1 SMP Debian 6.12.107-1 (2026-08-29) aarch64\",\n\t\t\t\"target_bitrate\":\t100000000,\n\t\t\t\"timestamp\":\t{\n\t\t\t\t\"time\":\t\"Fri, 18 Sep 2026 14:23:37 GMT\",\n\t\t\t\t\"timesecs\":\t1789741417\n\t\t\t},\n\t\t\t\"accepted_connection\":\t{\n\t\t\t\t\"host\":\t\"172.31.18.51\",\n\t\t\t\t\"port\":\t43217\n\t\t\t},\n\t\t\t\"cookie\":\t\"znvvft3xohefayhotlksmt4td3uvh6jwecqa\",\n\t\t\t\"target_bitrate\":\t100000000,\n\t\t\t\"fq_rate\":\t0,\n\t\t\t\"sock_bufsize\":\t4194304,\n\t\t\t\"sndbuf_actual\":\t8388608,\n\t\t\t\"rcvbuf_actual\":\t8388608,\n\t\t\t\"test_start\":\t{\n\t\t\t\t\"protocol\":\t\"UDP\",\n\t\t\t\t\"num_streams\":\t1,\n\t\t\t\t\"blksize\":\t64,\n\t\t\t\t\"omit\":\t0,\n\t\t\t\t\"duration\":\t2,\n\t\t\t\t\"bytes\":\t0,\n\t\t\t\t\"blocks\":\t0,\n\t\t\t\t\"reverse\":\t0,\n\t\t\t\t\"tos\":\t0,\n\t\t\t\t\"target_bitrate\":\t100000000,\n\t\t\t\t\"bidir\":\t0,\n\t\t\t\t\"fqrate\":\t0,\n\t\t\t\t\"interval\":\t1\n\t\t\t}\n\t\t},\n\t\t\"intervals\":\t[{\n\t\t\t\t\"streams\":\t[{\n\t\t\t\t\t\t\"socket\":\t5,\n\t\t\t\t\t\t\"start\":\t0,\n\t\t\t\t\t\t\"end\":\t1.001032,\n\t\t\t\t\t\t\"seconds\":\t1.0010319948196411,\n\t\t\t\t\t\t\"bytes\":\t12511296,\n\t\t\t\t\t\t\"bits_per_second\":\t99987181.7464072,\n\t\t\t\t\t\t\"jitter_ms\":\t0.0013874677267004931,\n\t\t\t\t\t\t\"lost_packets\":\t0,\n\t\t\t\t\t\t\"packets\":\t195489,\n\t\t\t\t\t\t\"lost_percent\":\t0,\n\t\t\t\t\t\t\"omitted\":\tfalse,\n\t\t\t\t\t\t\"sender\":\tfalse\n\t\t\t\t\t}],\n\t\t\t\t\"sum\":\t{\n\t\t\t\t\t\"start\":\t0,\n\t\t\t\t\t\"end\":\t1.001032,\n\t\t\t\t\t\"seconds\":\t1.0010319948196411,\n\t\t\t\t\t\"bytes\":\t12511296,\n\t\t\t\t\t\"bits_per_second\":\t99987181.7464072,\n\t\t\t\t\t\"jitter_ms\":\t0.0013874677267004931,\n\t\t\t\t\t\"lost_packets\":\t0,\n\t\t\t\t\t\"packets\":\t195489,\n\t\t\t\t\t\"lost_percent\":\t0,\n\t\t\t\t\t\"omitted\":\tfalse,\n\t\t\t\t\t\"sender\":\tfalse\n\t\t\t\t}\n\t\t\t}, {\n\t\t\t\t\"streams\":\t[{\n\t\t\t\t\t\t\"socket\":\t5,\n\t\t\t\t\t\t\"start\":\t1.001032,\n\t\t\t\t\t\t\"end\":\t2.000523,\n\t\t\t\t\t\t\"seconds\":\t0.999490976333618,\n\t\t\t\t\t\t\"bytes\":\t12492544,\n\t\t\t\t\t\t\"bits_per_second\":\t99991249.912636638,\n\t\t\t\t\t\t\"jitter_ms\":\t0.001830861943200305,\n\t\t\t\t\t\t\"lost_packets\":\t0,\n\t\t\t\t\t\t\"packets\":\t195196,\n\t\t\t\t\t\t\"lost_percent\":\t0,\n\t\t\t\t\t\t\"omitted\":\tfalse,\n\t\t\t\t\t\t\"sender\":\tfalse\n\t\t\t\t\t}],\n\t\t\t\t\"sum\":\t{\n\t\t\t\t\t\"start\":\t1.001032,\n\t\t\t\t\t\"end\":\t2.000523,\n\t\t\t\t\t\"seconds\":\t0.999490976333618,\n\t\t\t\t\t\"bytes\":\t12492544,\n\t\t\t\t\t\"bits_per_second\":\t99991249.912636638,\n\t\t\t\t\t\"jitter_ms\":\t0.001830861943200305,\n\t\t\t\t\t\"lost_packets\":\t0,\n\t\t\t\t\t\"packets\":\t195196,\n\t\t\t\t\t\"lost_percent\":\t0,\n\t\t\t\t\t\"omitted\":\tfalse,\n\t\t\t\t\t\"sender\":\tfalse\n\t\t\t\t}\n\t\t\t}],\n\t\t\"end\":\t{\n\t\t\t\"streams\":\t[{\n\t\t\t\t\t\"udp\":\t{\n\t\t\t\t\t\t\"socket\":\t5,\n\t\t\t\t\t\t\"start\":\t0,\n\t\t\t\t\t\t\"end\":\t2.000523,\n\t\t\t\t\t\t\"seconds\":\t2.000523,\n\t\t\t\t\t\t\"bytes\":\t0,\n\t\t\t\t\t\t\"bits_per_second\":\t0,\n\t\t\t\t\t\t\"jitter_ms\":\t0.001830861943200305,\n\t\t\t\t\t\t\"lost_packets\":\t0,\n\t\t\t\t\t\t\"packets\":\t390685,\n\t\t\t\t\t\t\"lost_percent\":\t0,\n\t\t\t\t\t\t\"out_of_order\":\t0,\n\t\t\t\t\t\t\"sender\":\tfalse\n\t\t\t\t\t}\n\t\t\t\t}],\n\t\t\t\"sum\":\t{\n\t\t\t\t\"start\":\t0,\n\t\t\t\t\"end\":\t2.000523,\n\t\t\t\t\"seconds\":\t2.000523,\n\t\t\t\t\"bytes\":\t0,\n\t\t\t\t\"bits_per_second\":\t0,\n\t\t\t\t\"jitter_ms\":\t0.001830861943200305,\n\t\t\t\t\"lost_packets\":\t0,\n\t\t\t\t\"packets\":\t390685,\n\t\t\t\t\"lost_percent\":\t0,\n\t\t\t\t\"sender\":\tfalse\n\t\t\t},\n\t\t\t\"sum_sent\":\t{\n\t\t\t\t\"start\":\t0,\n\t\t\t\t\"end\":\t2.000523,\n\t\t\t\t\"seconds\":\t2.000523,\n\t\t\t\t\"bytes\":\t0,\n\t\t\t\t\"bits_per_second\":\t0,\n\t\t\t\t\"jitter_ms\":\t0,\n\t\t\t\t\"lost_packets\":\t0,\n\t\t\t\t\"packets\":\t0,\n\t\t\t\t\"lost_percent\":\t0,\n\t\t\t\t\"sender\":\ttrue\n\t\t\t},\n\t\t\t\"sum_received\":\t{\n\t\t\t\t\"start\":\t0,\n\t\t\t\t\"end\":\t2.000523,\n\t\t\t\t\"seconds\":\t2.000523,\n\t\t\t\t\"bytes\":\t25003840,\n\t\t\t\t\"bits_per_second\":\t99989212.820847362,\n\t\t\t\t\"jitter_ms\":\t0.001830861943200305,\n\t\t\t\t\"lost_packets\":\t0,\n\t\t\t\t\"packets\":\t390685,\n\t\t\t\t\"lost_percent\":\t0,\n\t\t\t\t\"sender\":\tfalse\n\t\t\t},\n\t\t\t\"cpu_utilization_percent\":\t{\n\t\t\t\t\"host_total\":\t21.293389191947924,\n\t\t\t\t\"host_user\":\t7.03704573844792,\n\t\t\t\t\"host_system\":\t14.256293466671533,\n\t\t\t\t\"remote_total\":\t0,\n\t\t\t\t\"remote_user\":\t0,\n\t\t\t\t\"remote_system\":\t0\n\t\t\t}\n\t\t}\n\t}\n}\n",
+      "stderr": ""
+    }
+  ],
+  "before": null,
+  "after": null,
+  "cpu_samples": [
+    {
+      "begin": 3235.865854621,
+      "end": 3235.865915334,
+      "text": "cpu  10951 0 46097 5051021 472 0 2570 0 0 0\ncpu0 140 0 306 318144 24 0 558 0 0 0\ncpu1 25 0 28 318360 37 0 427 0 0 0\ncpu2 22 0 28 318255 21 0 486 0 0 0\ncpu3 33 0 34 318255 26 0 482 0 0 0\ncpu4 22 0 30 321657 35 0 156 0 0 0\ncpu5 39 0 34 321644 45 0 158 0 0 0\ncpu6 38 0 24 321666 22 0 156 0 0 0\ncpu7 26 0 35 321670 41 0 144 0 0 0\ncpu8 1256 0 5710 305474 45 0 0 0 0 0\ncpu9 2699 0 12258 305614 18 0 0 0 0 0\ncpu10 1435 0 6410 305514 27 0 0 0 0 0\ncpu11 1520 0 6118 305851 10 0 0 0 0 0\ncpu12 1142 0 4658 317239 24 0 0 0 0 0\ncpu13 1163 0 4663 317278 18 0 0 0 0 0\ncpu14 827 0 3676 317255 13 0 0 0 0 0\ncpu15 557 0 2077 317137 58 0 0 0 0 0\nintr 96692107 0 4791 107911 0 0 0 21 0 0 0 47328448 0 0 0 9344 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16 0 5275 3932 3579 8190119 8190264 8189927 8189792 4138942 4110022 4109887 4109834\nctxt 93880263\nbtime 1789738181\nprocesses 4012\nprocs_running 3\nprocs_blocked 0\nsoftirq 49647067 0 124910 874 49228817 17 0 226 207489 0 84734\n"
+    },
+    {
+      "begin": 3236.866465361,
+      "end": 3236.866524166,
+      "text": "cpu  10954 0 46114 5052596 472 0 2570 0 0 0\ncpu0 140 0 306 318244 24 0 558 0 0 0\ncpu1 25 0 28 318460 37 0 427 0 0 0\ncpu2 22 0 28 318355 21 0 486 0 0 0\ncpu3 33 0 34 318355 26 0 482 0 0 0\ncpu4 22 0 30 321757 35 0 156 0 0 0\ncpu5 39 0 34 321738 45 0 158 0 0 0\ncpu6 38 0 24 321766 22 0 156 0 0 0\ncpu7 26 0 35 321771 41 0 144 0 0 0\ncpu8 1256 0 5710 305574 45 0 0 0 0 0\ncpu9 2699 0 12258 305714 18 0 0 0 0 0\ncpu10 1435 0 6410 305614 27 0 0 0 0 0\ncpu11 1520 0 6118 305951 10 0 0 0 0 0\ncpu12 1142 0 4658 317339 24 0 0 0 0 0\ncpu13 1167 0 4680 317358 18 0 0 0 0 0\ncpu14 827 0 3676 317355 13 0 0 0 0 0\ncpu15 557 0 2077 317237 58 0 0 0 0 0\nintr 96722093 0 4791 107937 0 0 0 21 0 0 0 47343943 0 0 0 9344 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16 0 5275 3932 3580 8190120 8190264 8189928 8189792 4138949 4124477 4109887 4109834\nctxt 93910689\nbtime 1789738181\nprocesses 4013\nprocs_running 2\nprocs_blocked 0\nsoftirq 49661824 0 124979 874 49243281 17 0 226 207595 0 84852\n"
+    },
+    {
+      "begin": 3237.867071863,
+      "end": 3237.867154023,
+      "text": "cpu  10954 0 46117 5054171 472 0 2570 0 0 0\ncpu0 140 0 307 318344 24 0 558 0 0 0\ncpu1 25 0 28 318560 37 0 427 0 0 0\ncpu2 22 0 28 318455 21 0 486 0 0 0\ncpu3 33 0 34 318455 26 0 482 0 0 0\ncpu4 22 0 30 321858 35 0 156 0 0 0\ncpu5 39 0 34 321833 45 0 158 0 0 0\ncpu6 38 0 24 321866 22 0 156 0 0 0\ncpu7 26 0 35 321871 41 0 144 0 0 0\ncpu8 1256 0 5710 305674 45 0 0 0 0 0\ncpu9 2699 0 12258 305814 18 0 0 0 0 0\ncpu10 1435 0 6410 305715 27 0 0 0 0 0\ncpu11 1520 0 6118 306051 10 0 0 0 0 0\ncpu12 1142 0 4658 317439 24 0 0 0 0 0\ncpu13 1167 0 4683 317438 18 0 0 0 0 0\ncpu14 827 0 3676 317455 13 0 0 0 0 0\ncpu15 557 0 2077 317337 58 0 0 0 0 0\nintr 96752001 0 4791 107991 0 0 0 21 0 0 0 47359322 0 0 0 9344 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16 0 5275 3932 3581 8190120 8190264 8189928 8189792 4138949 4138953 4109887 4109834\nctxt 93941259\nbtime 1789738181\nprocesses 4013\nprocs_running 1\nprocs_blocked 0\nsoftirq 49676433 0 125022 874 49257756 17 0 226 207664 0 84874\n"
+    }
+  ]
+}

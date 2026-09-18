@@ -1,0 +1,25 @@
+{
+  "interface": "ens5",
+  "dut_ip": "172.31.17.191",
+  "gen_ip": "172.31.18.51",
+  "protocol": "udp",
+  "duration": 2,
+  "rate": "100M",
+  "udp_length": 64,
+  "tcp_window": "auto",
+  "udp_window": "4M",
+  "flows": [
+    {
+      "id": 3,
+      "src_port": 40003,
+      "dst_port": 9003,
+      "irq_cpu": 3,
+      "server_cpu": 3,
+      "gen_cpu": 11,
+      "queue": 2,
+      "irq": 84
+    }
+  ],
+  "snapshots": false,
+  "probe_rate": null
+}
